@@ -1,16 +1,26 @@
 import requests
 import os
-from ..nim_client import get_parse_client, MODELS
+import asyncio
+from concurrent.futures import ThreadPoolExecutor
+from nim_client import get_parse_client, MODELS
 
-def parser_node(state: dict):
-    print("--- Parser Agent: Fetching & Structuring ---")
-    papers = state.get("papers", [])
+async def parser_node(state: dict):
+    print("--- Parser Agent: Fetching & Structuring (Async) ---")
+    if isinstance(state, dict):
+        papers = state.get("papers", [])
+    else:
+        papers = state.papers
+    
+    # Ensure papers are dicts
+    papers = [p.model_dump() if not isinstance(p, dict) else p for p in papers]
     
     # Ensure directory
     os.makedirs("downloads", exist_ok=True)
     
-    for paper in papers:
-        # Process approved papers that haven't been parsed
+    loop = asyncio.get_running_loop()
+    
+    def download_and_mock_parse(paper):
+        # Blocking I/O operation
         if paper.get("status") == "approved" and not paper.get("content"):
             url = paper.get("url")
             
@@ -30,23 +40,35 @@ def parser_node(state: dict):
                 with open(path, "wb") as f:
                     f.write(response.content)
                 
-                # 2. Invoke Nemotron Parse
-                # Note: Nemotron Parse typically requires an image or file upload. 
-                # Since we are in a text-based workflow for now without PDF rendering tools, 
-                # we will simulate the parsing step or prepare it for the future image-based call.
-                
+                # 2. Invoke Nemotron Parse (Mocked for now)
                 print(f"Calling Nemotron Parse for {filename}...")
-                # TODO: Implement PDF-to-Image conversion here if using the Image API endpoint.
-                # For now, we mock the content extraction to proceed to writing.
                 
-                # Mocked content for prototype flow
+                # Mocked content
                 paper["content"] = f"Full content of {paper['title']} would be extracted here by nemotron-parse. Includes methods, results, and discussion."
                 paper["structure_data"] = {"sections": ["Introduction", "Methods", "Results"]}
                 
             except Exception as e:
                 print(f"Parser error for {paper['title']}: {e}")
+        return paper
+
+    with ThreadPoolExecutor(max_workers=3) as executor:
+        # Create tasks
+        tasks = []
+        for p in papers:
+            if p.get("status") == "approved" and not p.get("content"):
+                tasks.append(loop.run_in_executor(executor, download_and_mock_parse, p))
+            else:
+                # If no need to process, just return as is (wrapped in task result)
+                f = loop.create_future()
+                f.set_result(p)
+                tasks.append(f)
+                
+        processed_papers = await asyncio.gather(*tasks)
+    
+    # Re-assemble the papers list preserving order
+    # Note: processed_papers corresponds 1-to-1 with the loop tasks
     
     return {
-        "papers": papers,
+        "papers": list(processed_papers),
         "current_step": "write"
     }

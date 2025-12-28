@@ -12,3 +12,7 @@ arxiv
 openai
 graphiti-core
 neo4j
+google-search-results
+selenium
+webdriver-manager
+pydantic-ai

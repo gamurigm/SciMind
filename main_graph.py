@@ -1,107 +1,37 @@
-"""
-SciMind Main Graph - v2 with Human-in-the-Loop and Knowledge Graph
-"""
 from langgraph.graph import StateGraph, END
-from langgraph.checkpoint.memory import MemorySaver
-from typing import TypedDict, Annotated, List, Dict, Literal
-import operator
+from typing import TypedDict, List, Optional, Any
+try:
+    from schemas import ResearchState
+except ImportError:
+    from .schemas import ResearchState
 
-from .schemas import ResearchState
+# Import ASYNC agents
+from agents.supervisor_agent import supervisor_node
+from agents.search_agent import search_node
+from agents.screener_agent import screener_node
+from agents.parser_agent import parser_node
+from agents.writer_agent import writer_node
+from agents.graph_agent import graph_node
 
-# Routing function for Human-in-the-Loop
-def should_continue_after_plan(state: dict) -> Literal["search", "__interrupt__"]:
-    """
-    Determines if we should continue to search or wait for user approval.
-    Returns "__interrupt__" to pause and wait for user input.
-    """
-    if state.get("plan_approved", False):
-        return "search"
-    # Return to interrupt - the API will handle resumption
-    return "__interrupt__"
-
-
-def create_graph(with_checkpointer: bool = True):
-    """
-    Creates the SciMind research workflow graph.
-    
-    Args:
-        with_checkpointer: If True, enables state persistence for HitL workflow.
-    """
-    workflow = StateGraph(dict)
-    
-    # Import agents
-    from .agents.supervisor_agent import supervisor_node
-    from .agents.search_agent import search_node
-    from .agents.screener_agent import screener_node
-    from .agents.parser_agent import parser_node
-    from .agents.writer_agent import writer_node
-    
-    # Import graph agent (async, but we wrap it for sync usage)
-    import asyncio
-    from .agents.graph_agent import graph_node
-    
-    def graph_node_sync(state: dict) -> dict:
-        """Synchronous wrapper for the async graph_node."""
-        try:
-            loop = asyncio.get_event_loop()
-            if loop.is_running():
-                # If we're already in an async context, use run_until_complete won't work
-                # Create a new loop in a thread or use asyncio.run in a new thread
-                import concurrent.futures
-                with concurrent.futures.ThreadPoolExecutor() as executor:
-                    future = executor.submit(asyncio.run, graph_node(state))
-                    return future.result()
-            else:
-                return loop.run_until_complete(graph_node(state))
-        except RuntimeError:
-            return asyncio.run(graph_node(state))
-    
-    # Add Nodes
-    workflow.add_node("supervisor", supervisor_node)
-    workflow.add_node("search", search_node)
-    workflow.add_node("screener", screener_node)
-    workflow.add_node("parser", parser_node)
-    workflow.add_node("graph_builder", graph_node_sync)  # NEW: Knowledge Graph node
-    workflow.add_node("writer", writer_node)
-    
-    # Define Flow with Human-in-the-Loop
-    workflow.set_entry_point("supervisor")
-    
-    # Conditional edge after supervisor for plan approval
-    workflow.add_conditional_edges(
-        "supervisor",
-        should_continue_after_plan,
-        {
-            "search": "search",
-            "__interrupt__": END  # Pauses here, API can resume with approved state
-        }
-    )
-    
-    # Linear flow after approval
-    workflow.add_edge("search", "screener")
-    workflow.add_edge("screener", "parser")
-    workflow.add_edge("parser", "graph_builder")  # NEW: Build graph after parsing
-    workflow.add_edge("graph_builder", "writer")
-    workflow.add_edge("writer", END)
-    
-    # Compile with or without checkpointer
-    if with_checkpointer:
-        checkpointer = MemorySaver()
-        app = workflow.compile(checkpointer=checkpointer)
+# Conditional edge logic (can remain sync or async)
+def should_continue_after_plan(state: Any):
+    if isinstance(state, dict):
+        approved = state.get("plan_approved")
     else:
-        app = workflow.compile()
-    
-    return app
-
+        approved = state.plan_approved
+        
+    if approved:
+        return "search"
+    return "__interrupt__"
 
 def create_planning_only_graph():
     """
-    Creates a graph that ONLY runs the supervisor (for plan generation).
+    Creates a graph that runs ONLY the supervisor planning step.
     Used by the /plan endpoint.
     """
-    workflow = StateGraph(dict)
-    
-    from .agents.supervisor_agent import supervisor_node
+    # Use ResearchState schema if possible, or dict for flexibility but strict validation via agents logic
+    # LangGraph prefers we pass the state schema to StateGraph
+    workflow = StateGraph(ResearchState) # Pydantic ResearchState from schemas.py
     
     workflow.add_node("supervisor", supervisor_node)
     workflow.set_entry_point("supervisor")
@@ -114,35 +44,21 @@ def create_execution_graph():
     """
     Creates a graph that runs from search onwards (after plan is approved).
     Used by the /execute endpoint.
+    All nodes are now natively ASYNC.
     """
-    workflow = StateGraph(dict)
-    
-    from .agents.search_agent import search_node
-    from .agents.screener_agent import screener_node
-    from .agents.parser_agent import parser_node
-    from .agents.writer_agent import writer_node
-    
-    import asyncio
-    from .agents.graph_agent import graph_node
-    
-    def graph_node_sync(state: dict) -> dict:
-        try:
-            return asyncio.run(graph_node(state))
-        except RuntimeError:
-            loop = asyncio.new_event_loop()
-            asyncio.set_event_loop(loop)
-            try:
-                return loop.run_until_complete(graph_node(state))
-            finally:
-                loop.close()
+    workflow = StateGraph(ResearchState) # Using Pydantic Model
     
     workflow.add_node("search", search_node)
     workflow.add_node("screener", screener_node)
     workflow.add_node("parser", parser_node)
-    workflow.add_node("graph_builder", graph_node_sync)
+    
+    # Real async Graphiti node
+    workflow.add_node("graph_builder", graph_node)
+
     workflow.add_node("writer", writer_node)
     
     workflow.set_entry_point("search")
+    
     workflow.add_edge("search", "screener")
     workflow.add_edge("screener", "parser")
     workflow.add_edge("parser", "graph_builder")
@@ -152,38 +68,43 @@ def create_execution_graph():
     return workflow.compile()
 
 
-if __name__ == "__main__":
-    print("--- Starting SciMind Graph (v2) ---")
+def create_graph(with_checkpointer: bool = True):
+    """
+    Complete Graph (Plan + Execute).
+    Uses conditional edges to pause for user approval.
+    """
+    workflow = StateGraph(ResearchState)
     
-    # For testing, run the planning-only graph
-    planning_graph = create_planning_only_graph()
+    workflow.add_node("supervisor", supervisor_node)
+    workflow.add_node("search", search_node)
+    workflow.add_node("screener", screener_node)
+    workflow.add_node("parser", parser_node)
     
-    initial_state = {
-        "query": "Deep Learning applications in Climate Change",
-        "sub_questions": [], 
-        "papers": [],
-        "draft_sections": {},
-        "current_step": "planning",
-        "plan_approved": False,
-        "plan_markdown": "",
-        "user_feedback": None,
-        "graph_session_id": None
-    }
+    # Real async Graphiti node
+    workflow.add_node("graph_builder", graph_node)
     
-    # Step 1: Generate plan
-    plan_result = planning_graph.invoke(initial_state)
+    workflow.add_node("writer", writer_node)
     
-    print("\n=== Generated Plan ===")
-    print(plan_result.get("plan_markdown", "No plan generated"))
-    print("\n[In a real scenario, user would review and approve here]")
+    workflow.set_entry_point("supervisor")
     
-    # Step 2: Simulate approval and execute
-    plan_result["plan_approved"] = True
+    workflow.add_conditional_edges(
+        "supervisor",
+        should_continue_after_plan,
+        {
+            "search": "search",
+            "__interrupt__": END
+        }
+    )
     
-    execution_graph = create_execution_graph()
-    final_state = execution_graph.invoke(plan_result)
+    workflow.add_edge("search", "screener")
+    workflow.add_edge("screener", "parser")
+    workflow.add_edge("parser", "graph_builder")
+    workflow.add_edge("graph_builder", "writer")
+    workflow.add_edge("writer", END)
     
-    print("\n\n=== Final Result ===")
-    draft = final_state.get("draft_sections", {})
-    for section, content in draft.items():
-        print(f"\n[{section}]\n{content[:200]}...\n")
+    if with_checkpointer:
+        from langgraph.checkpoint.memory import MemorySaver
+        memory = MemorySaver()
+        return workflow.compile(checkpointer=memory)
+    
+    return workflow.compile()

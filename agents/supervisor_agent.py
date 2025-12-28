@@ -1,172 +1,84 @@
-"""
-Supervisor Agent - Research Planning with Human-in-the-Loop support
-Generates a human-readable research plan for user review and approval.
-"""
-from ..schemas import ResearchState
-from ..nim_client import get_base_client, MODELS
-import json
+from typing import List, Optional
+from pydantic import BaseModel, Field
+from pydantic_ai import Agent
+from pydantic_ai.models.openai import OpenAIModel
+from nim_client import NVIDIA_API_KEY, BASE_URL, MODELS
+from schemas import ResearchState
+import asyncio
 
-def supervisor_node(state: dict):
+class SupervisorPlan(BaseModel):
+    plan_markdown: str = Field(..., description="The research plan in markdown format")
+    sub_questions: List[str] = Field(..., description="List of specific research questions")
+    reasoning: str = Field(..., description="Reasoning behind the plan")
+
+from pydantic_ai.providers.openai import OpenAIProvider
+
+# Initialize the PydanticAI Model for NVIDIA NIM
+# Using an explicit client to avoid TypeError with base_url
+provider = OpenAIProvider(
+    base_url=BASE_URL,
+    api_key=NVIDIA_API_KEY
+)
+
+model = OpenAIModel(
+    MODELS["screening"],
+    provider=provider
+)
+
+# Create the PydanticAI Agent
+supervisor_agent_instance = Agent(
+    model,
+    output_type=SupervisorPlan,
+    system_prompt="You are an expert Research Supervisor creating a Systematic Literature Review (SLR) plan."
+)
+
+async def supervisor_node(state: ResearchState) -> dict:
     """
-    The Thinking Agent that plans the research.
-    Uses Qwen3-Next-80B-Thinking.
-    
-    Enhanced for HitL:
-    - Generates a Markdown-formatted plan for user review
-    - Can incorporate user_feedback to refine the plan
-    - Sets plan_approved=False to trigger HitL checkpoint
+    Research Supervisor Agent using PydanticAI.
+    Generates a research plan based on the user's query.
     """
-    query = state.get("query")
-    user_feedback = state.get("user_feedback")
-    
-    # If this is a refinement cycle (user provided feedback)
-    if user_feedback:
-        print(f"--- Supervisor: Refining plan based on feedback ---")
-        existing_questions = state.get("sub_questions", [])
-        return _refine_plan(query, existing_questions, user_feedback)
-    
-    print(f"--- Supervisor: Planning for '{query}' ---")
-    
-    client = get_base_client()
-    model = MODELS["thinking"]
-    
-    prompt = f"""You are the Research Supervisor for a Systematic Literature Review (SLR).
+    # Extract data from state
+    if isinstance(state, dict):
+        current_query = state.get("query", "")
+        feedback = state.get("user_feedback")
+    else:
+        current_query = state.query
+        feedback = state.user_feedback
 
-Topic: "{query}"
-
-Your task is to create a research plan. Break down the topic into 3-5 specific, search-friendly research questions.
-
-Return a JSON object with this exact structure:
-{{
-    "sub_questions": ["question 1", "question 2", ...],
-    "reasoning": "Brief explanation of why these questions cover the topic comprehensively"
-}}
-
-Make the questions specific enough to find relevant papers on arXiv, but broad enough to capture key aspects of the topic.
-"""
+    print(f"--- Supervisor (PydanticAI): Planning for '{current_query}' ---")
     
+    if feedback:
+        prompt = f"""
+        The user provided feedback on the current research plan for: "{current_query}".
+        Feedback: {feedback}
+        Please refine the plan and sub-questions accordingly.
+        """
+    else:
+        prompt = f"""
+        Research Topic: "{current_query}"
+        1. Generate 3-5 specific, search-friendly research questions.
+        2. Write a rationale/plan in Markdown.
+        """
+
     try:
-        response = client.chat.completions.create(
-            model=model,
-            messages=[{"role": "user", "content": prompt}],
-            temperature=0.6,
-            max_tokens=1024
-        )
-        
-        content = response.choices[0].message.content
-        # Clean markdown wrappers
-        clean_content = content.replace("```json", "").replace("```", "").strip()
-        data = json.loads(clean_content)
-        
-        sub_questions = data.get("sub_questions", [])
-        reasoning = data.get("reasoning", "")
-        
-        # Generate human-readable Markdown plan
-        plan_md = _generate_plan_markdown(query, sub_questions, reasoning)
-        
+        # Run the agent
+        result = await supervisor_agent_instance.run(prompt)
+        plan = result.output
+
         return {
-            "sub_questions": sub_questions,
-            "plan_markdown": plan_md,
-            "plan_approved": False,  # Requires user approval
-            "reasoning_traces": [f"Plan created: {reasoning}"],
+            "sub_questions": plan.sub_questions,
+            "plan_markdown": plan.plan_markdown,
+            "plan_approved": False,
+            "reasoning_traces": [f"Plan created using PydanticAI: {plan.reasoning}"],
             "current_step": "awaiting_approval"
         }
-        
+
     except Exception as e:
-        print(f"Supervisor Error: {e}")
+        print(f"Supervisor Error (PydanticAI): {e}")
+        # Fallback plan if Agent fails
         return {
-            "reasoning_traces": [f"Supervisor Error: {str(e)}"],
-            "plan_markdown": f"## Error\n\nFailed to generate plan: {str(e)}",
-            "plan_approved": False
-        }
-
-
-def _generate_plan_markdown(query: str, sub_questions: list, reasoning: str) -> str:
-    """
-    Generates a Markdown-formatted research plan for user review.
-    """
-    questions_md = "\n".join([f"- [ ] **Q{i+1}:** {q}" for i, q in enumerate(sub_questions)])
-    
-    plan = f"""# 📋 Research Plan
-
-## Topic
-**{query}**
-
-## Research Questions
-The following questions will guide the literature search:
-
-{questions_md}
-
-## Rationale
-{reasoning}
-
----
-
-### Instructions
-- Review the questions above
-- To **approve**: Set `plan_approved: true`
-- To **modify**: Provide feedback in `user_feedback` field
-
-*Example feedback: "Add a question about ethical considerations" or "Remove Q2, too specific"*
-"""
-    return plan
-
-
-def _refine_plan(query: str, existing_questions: list, feedback: str) -> dict:
-    """
-    Refines the research plan based on user feedback.
-    """
-    client = get_base_client()
-    model = MODELS["thinking"]
-    
-    questions_str = "\n".join([f"- Q{i+1}: {q}" for i, q in enumerate(existing_questions)])
-    
-    prompt = f"""You are refining a research plan based on user feedback.
-
-Original Topic: "{query}"
-
-Current Research Questions:
-{questions_str}
-
-User Feedback: "{feedback}"
-
-Task: Modify the research questions according to the user's feedback.
-Return a JSON object:
-{{
-    "sub_questions": ["updated question 1", "updated question 2", ...],
-    "reasoning": "Explanation of changes made based on feedback"
-}}
-"""
-    
-    try:
-        response = client.chat.completions.create(
-            model=model,
-            messages=[{"role": "user", "content": prompt}],
-            temperature=0.5,
-            max_tokens=1024
-        )
-        
-        content = response.choices[0].message.content
-        clean_content = content.replace("```json", "").replace("```", "").strip()
-        data = json.loads(clean_content)
-        
-        sub_questions = data.get("sub_questions", existing_questions)
-        reasoning = data.get("reasoning", "Plan refined based on feedback")
-        
-        plan_md = _generate_plan_markdown(query, sub_questions, reasoning)
-        
-        return {
-            "sub_questions": sub_questions,
-            "plan_markdown": plan_md,
-            "plan_approved": False,  # Still needs approval after refinement
-            "user_feedback": None,  # Clear the feedback
-            "reasoning_traces": [f"Plan refined: {reasoning}"],
+            "sub_questions": [f"What are the key aspects of {current_query}?"],
+            "plan_markdown": f"# Plan for {current_query}\n\n(Generated via fallback due to PydanticAI error: {str(e)})",
+            "plan_approved": False,
             "current_step": "awaiting_approval"
-        }
-        
-    except Exception as e:
-        print(f"Refinement Error: {e}")
-        return {
-            "reasoning_traces": [f"Refinement Error: {str(e)}"],
-            "plan_approved": False
         }

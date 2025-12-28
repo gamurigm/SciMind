@@ -22,34 +22,206 @@ NVIDIA_BASE_URL = os.getenv("NVIDIA_BASE_URL", "https://integrate.api.nvidia.com
 MODEL_CHOICE = os.getenv("MODEL_CHOICE", "nvidia/nemotron-3-nano-30b-a3b")
 
 
+
+
+
+
+
+from typing import List, Optional, Dict, Any, Union
+import os
+import sys
+import json
+
+# Define graph-related types/classes if Graphiti is not available (for static analysis)
+try:
+    from graphiti_core import Graphiti
+    from graphiti_core.llm_client import LLMClient, LLMConfig
+    from graphiti_core.embedder import EmbedderClient
+except ImportError:
+    Graphiti = Any
+    LLMClient = Any
+    LLMConfig = Any
+    EmbedderClient = Any
+
+
+class NVIDIAEmbedder(EmbedderClient):
+    """Custom Embedder for NVIDIA NIM."""
+    def __init__(self):
+        pass
+
+    async def create(self, input: Any = None, **kwargs) -> Any:
+        from nim_client import get_async_client
+        client = get_async_client()
+        # NVIDIA Embedding model
+        model = "nvidia/nv-embedqa-e5-v5"
+        
+        # Support both 'input' and 'texts' (common in different Graphiti versions)
+        text_input = input or kwargs.get("texts") or kwargs.get("input")
+        
+        if text_input is None:
+             print(f"DEBUG: NVIDIAEmbedder.create received no input. Args: {kwargs}", file=sys.stderr)
+             return None # Or raise? Graphiti might be testing connectivity.
+        
+        # Ensure input is a list if it's a single string
+        if isinstance(text_input, str):
+            text_input = [text_input]
+        
+        try:
+            response = await client.embeddings.create(
+                input=text_input,
+                model=model,
+                encoding_format="float",
+                extra_body={"input_type": "passage", "truncate": "END"}
+            )
+            # EXTRACT EMBEDDINGS - return list of lists of floats
+            embeddings = [d.embedding for d in response.data]
+            return embeddings
+        except Exception as e:
+            print(f"Embedding error: {e}")
+            raise e
+
+    async def create_batch(self, input: List[str], **kwargs) -> Any:
+        """Required by some versions of Graphiti for bulk operations."""
+        return await self.create(input=input, **kwargs)
+
+class NVIDIALLM(LLMClient):
+    """
+    Robust Custom LLM Client for NVIDIA NIM.
+    Bypasses OpenAI-compatible 400 errors and heals JSON schema mismatches.
+    """
+    def __init__(self):
+        self.max_tokens = 4096
+        self.model = os.getenv("MODEL_CHOICE", "meta/llama-3.1-70b-instruct") # meta/llama-3.1-70b-instruct or similar
+        self.cache_enabled = False
+        self.config = None 
+
+    async def _generate_response(
+        self, 
+        prompt: Union[str, List[Dict[str, str]]], 
+        *args,
+        **kwargs
+    ) -> Union[Dict[str, Any], str]:
+        import sys
+        import json
+        
+        # Determine if we should expect JSON
+        prompt_str = str(prompt).upper()
+        is_json_requested = "JSON" in prompt_str or "EXTRACTED_ENTITIES" in prompt_str
+        
+        from nim_client import get_async_client
+        client = get_async_client()
+        
+        messages = []
+        if isinstance(prompt, list):
+            # If prompt is already a list of messages, use it directly
+            messages = prompt
+        else:
+            # If prompt is a string, construct messages
+            # Check if dialogue is in args or kwargs
+            context = kwargs.get("context", None)
+            dialogue = kwargs.get("dialogue", None)
+            
+            # Fallback for positional arguments
+            if len(args) > 0 and isinstance(args[0], str) and context is None:
+                 context = args[0]
+            if len(args) > 1 and isinstance(args[1], list) and dialogue is None:
+                 dialogue = args[1]
+                 
+            if is_json_requested:
+                messages.append({
+                    "role": "system", 
+                    "content": "You are a knowledge graph extractor. You MUST return ONLY a JSON object. "
+                               "The object MUST contain a key 'extracted_entities' which is a list of extracted facts/entities. "
+                               "Do not use markdown code blocks or any introductory text."
+                })
+            
+            if context:
+                messages.append({"role": "system", "content": f"Context: {context}"})
+            
+            if dialogue:
+                try:
+                    for msg in dialogue:
+                        messages.append(msg)
+                except TypeError:
+                    pass
+                    
+            messages.append({"role": "user", "content": prompt})
+        
+        try:
+            response = await client.chat.completions.create(
+                model=self.model,
+                messages=messages,
+                temperature=0.1,
+                max_tokens=self.max_tokens
+            )
+            content = response.choices[0].message.content
+            
+            if not is_json_requested:
+                return content
+
+            # --- Robust JSON Extraction ---
+            # 1. Strip markdown
+            if "```json" in content:
+                content = content.split("```json")[1].split("```")[0].strip()
+            elif "```" in content:
+                content = content.split("```")[1].split("```")[0].strip()
+            
+            # 2. Extract first { and last } if it's still messy
+            if "{" in content and "}" in content:
+                content = content[content.find("{"):content.rfind("}")+1]
+
+            # 3. Parse and Heal
+            try:
+                data = json.loads(content)
+                
+                # If it's a list, wrap it as expected by Graphiti
+                if isinstance(data, list):
+                    data = {"extracted_entities": data}
+                
+                # If it's a dict but missing 'extracted_entities' key, try to heal it
+                if isinstance(data, dict) and "extracted_entities" not in data:
+                    healed = False
+                    for key in ["entities", "nodes", "items", "results", "facts"]:
+                        if key in data and isinstance(data[key], list):
+                            data["extracted_entities"] = data.pop(key)
+                            healed = True
+                            break
+                    
+                    if not healed:
+                        # Find the first list in the dict
+                        for key, value in data.items():
+                            if isinstance(value, list):
+                                data["extracted_entities"] = value
+                                healed = True
+                                break
+                    
+                    if not healed:
+                        # Final empty fallback for the required key
+                        data["extracted_entities"] = []
+                
+                # RETURN DICT DIRECTLY - Graphiti seems to want mapping for ** unpacking
+                return data
+
+            except json.JSONDecodeError:
+                print(f"DEBUG: JSON Parse Error in LLM response: {content[:200]}", file=sys.stderr)
+                return {"extracted_entities": []}
+
+        except Exception as e:
+            print(f"LLM Generation error: {e}", file=sys.stderr)
+            return {"extracted_entities": []} if is_json_requested else "Error generating response."
+
+# Workaround for Graphiti's internal checks if needed
+os.environ["OPENAI_API_KEY"] = NVIDIA_API_KEY
+os.environ["OPENAI_BASE_URL"] = NVIDIA_BASE_URL
+
 async def initialize_graphiti():
     """
-    Initialize the Graphiti client with NVIDIA NIM as the LLM provider.
+    Initialize the Graphiti client with a robust Custom NVIDIA adapter.
     Returns a Graphiti instance connected to Neo4j.
     """
     try:
-        from graphiti_core import Graphiti
-        from graphiti_core.llm_client import LLMClient, LLMConfig
-        from graphiti_core.embedder import EmbedderClient, EmbedderConfig
-        
-        # Configure LLM to use NVIDIA NIM (OpenAI-compatible API)
-        llm_config = LLMConfig(
-            api_key=NVIDIA_API_KEY,
-            base_url=NVIDIA_BASE_URL,
-            model=MODEL_CHOICE,
-        )
-        llm_client = LLMClient(config=llm_config)
-        
-        # For embeddings, we need a model that supports embeddings
-        # NVIDIA NIM has embedding models, but if not available, we can use a fallback
-        # Using the same endpoint but you may need to configure a specific embedding model
-        embedder_config = EmbedderConfig(
-            api_key=NVIDIA_API_KEY,
-            base_url=NVIDIA_BASE_URL,
-            # Note: You may need to use a specific embedding model from NVIDIA
-            # For now, using the same model (may not work for all models)
-        )
-        embedder_client = EmbedderClient(config=embedder_config)
+        llm_client = NVIDIALLM()
+        embedder_client = NVIDIAEmbedder()
         
         graphiti = Graphiti(
             uri=NEO4J_URI,
@@ -65,24 +237,11 @@ async def initialize_graphiti():
         return graphiti
         
     except ImportError as e:
-        print(f"Warning: graphiti-core not installed or missing dependency. Error: {e}")
-        print("Run: pip install graphiti-core")
+        print(f"Warning: graphiti-core not installed. Error: {e}")
         return None
     except Exception as e:
         print(f"Error initializing Graphiti: {e}")
-        # Fallback: Try with default configuration (will use OpenAI if OPENAI_API_KEY is set)
-        try:
-            from graphiti_core import Graphiti
-            graphiti = Graphiti(
-                uri=NEO4J_URI,
-                user=NEO4J_USER,
-                password=NEO4J_PASSWORD,
-            )
-            await graphiti.build_indices_and_constraints()
-            return graphiti
-        except Exception as fallback_error:
-            print(f"Fallback also failed: {fallback_error}")
-            return None
+        return None
 
 
 async def graph_node(state: Dict[str, Any]) -> Dict[str, Any]:
@@ -92,49 +251,58 @@ async def graph_node(state: Dict[str, Any]) -> Dict[str, Any]:
     """
     print("--- Graph Agent: Building Knowledge Graph ---")
     
-    papers = state.get("papers", [])
-    approved_papers = [p for p in papers if p.get("status") == "approved" and p.get("content")]
+    if isinstance(state, dict):
+        papers = state.get("papers", [])
+        session_id = state.get("graph_session_id")
+        reasoning_traces = state.get("reasoning_traces", [])
+    else:
+        papers = state.papers
+        session_id = state.graph_session_id
+        reasoning_traces = state.reasoning_traces
+        
+    # Ensure papers are dict-like for easy access
+    papers_dict = [p.model_dump() if not isinstance(p, dict) else p for p in papers]
+    approved_papers = [p for p in papers_dict if p.get("status") == "approved" and p.get("content")]
     
     if not approved_papers:
         print("No approved papers with content to process.")
         return {"current_step": "write"}
     
-    # Generate or retrieve session ID for this research
-    session_id = state.get("graph_session_id")
     if not session_id:
         session_id = f"research_{uuid.uuid4().hex[:8]}"
     
     graphiti = await initialize_graphiti()
     
     if graphiti is None:
-        print("Graphiti not available. Skipping graph construction.")
+        print("Graphiti not available.")
         return {
             "graph_session_id": session_id,
             "current_step": "write",
-            "reasoning_traces": state.get("reasoning_traces", []) + ["Graph Agent: Skipped (Graphiti unavailable)"]
+            "reasoning_traces": reasoning_traces + ["Graph Agent: Skipped (Graphiti unavailable)"]
         }
     
     try:
+        from datetime import datetime
+        
         for paper in approved_papers:
             # Create an episode for each paper
-            # Episodes are the primary unit of data in Graphiti
             episode_content = f"""
             Paper: {paper.get('title', 'Unknown')}
-            Authors: {', '.join(paper.get('authors', []))}
+            Authors: {', '.join(paper.get('authors', [])) if isinstance(paper.get('authors'), list) else paper.get('authors', 'Unknown')}
             Year: {paper.get('year', 'N/A')}
             
             Abstract: {paper.get('abstract', '')}
             
-            Content: {paper.get('content', '')[:5000]}  # Limit content size
+            Content: {paper.get('content', '')[:5000]}
             """
             
-            # Add episode to the graph
-            # Graphiti will automatically extract entities and relationships
+            # Add episode to the graph with reference_time
             await graphiti.add_episode(
                 name=paper.get('title', 'Untitled Paper'),
                 episode_body=episode_content,
                 source_description="Scientific Paper from SciMind Research",
-                group_id=session_id,  # Group all papers in this research together
+                reference_time=datetime.now(),
+                group_id=session_id,
             )
             
             print(f"Added paper to graph: {paper.get('title', 'Untitled')}")
@@ -145,17 +313,19 @@ async def graph_node(state: Dict[str, Any]) -> Dict[str, Any]:
         return {
             "graph_session_id": session_id,
             "current_step": "write",
-            "reasoning_traces": state.get("reasoning_traces", []) + [
+            "reasoning_traces": reasoning_traces + [
                 f"Graph Agent: Added {len(approved_papers)} papers to knowledge graph (session: {session_id})"
             ]
         }
         
     except Exception as e:
+        import traceback
+        traceback.print_exc()
         print(f"Error in graph construction: {e}")
         return {
             "graph_session_id": session_id,
             "current_step": "write",
-            "reasoning_traces": state.get("reasoning_traces", []) + [f"Graph Agent Error: {str(e)}"]
+            "reasoning_traces": reasoning_traces + [f"Graph Agent Error: {str(e)}"]
         }
 
 

@@ -1,55 +1,151 @@
-import arxiv
-from typing import List, Dict, Any
+import asyncio
+from typing import List, Dict, Any, Optional
+from pydantic import BaseModel
+from concurrent.futures import ThreadPoolExecutor
+import logging
 
-def search_node(state: Dict[str, Any]):
+from search_adapters.arxiv_adapter import ArxivAdapter
+from search_adapters.google_scholar_adapter import GoogleScholarAdapter
+from search_adapters.semantic_scholar_adapter import SemanticScholarAdapter
+from search_adapters.scopus_adapter import ScopusAdapter
+from schemas import Paper, SearchSource, PaperStatus
+
+logger = logging.getLogger("scimind")
+
+async def search_node(state: Any) -> Dict[str, Any]:
     """
-    Executes search on Arxiv based on sub-questions.
+    Executes search across multiple academic sources based on the protocol.
     """
-    print("--- Search Agent: Searching Arxiv ---")
-    sub_questions = state.get("sub_questions", [])
-    found_papers = []
+    print("--- Search Agent: Multi-Source Search ---")
     
-    client = arxiv.Client()
-    
-    for q in sub_questions:
-        # Simple query cleaning
-        search_query = arxiv.Search(
-            query = q,
-            max_results = 2, # Keep low for prototype speed
-            sort_by = arxiv.SortCriterion.Relevance
-        )
+    # Extract data from state (handles both dict and ResearchState)
+    if isinstance(state, dict):
+        protocol_dict = state.get("protocol", {})
+        existing_papers_raw = state.get("papers", [])
+        # Fallback for legacy state
+        sub_questions = state.get("sub_questions", [])
+        topic = state.get("query", protocol_dict.get("research_topic", ""))
+    else:
+        protocol = state.protocol
+        existing_papers_raw = state.papers
+        sub_questions = state.sub_questions
+        topic = protocol.research_topic
+        protocol_dict = protocol.model_dump()
+
+    # Skip if we already have papers
+    if existing_papers_raw and len(existing_papers_raw) > 0:
+        print(f"Skipping search, using {len(existing_papers_raw)} existing papers.")
         
-        try:
-            results = client.results(search_query)
-            for result in results:
-                paper = {
-                    "title": result.title,
-                    "url": result.pdf_url,
-                    "abstract": result.summary.replace("\n", " "),
-                    "authors": [a.name for a in result.authors],
-                    "year": result.published.year,
-                    "status": "pending",
-                    "relevance_score": 0.0,
-                    "relevance_reason": ""
-                }
-                
-                # Check duplicates in current batch
-                if not any(p['title'] == paper['title'] for p in found_papers):
-                    found_papers.append(paper)
-                    
-        except Exception as e:
-            print(f"Error searching for {q}: {e}")
-            continue
+        # Still need to update PRISMA for consistency
+        unique_papers_count = len(existing_papers_raw)
+        
+        if isinstance(state, dict):
+            current_prisma = state.get("prisma", {})
+        else:
+            current_prisma = state.prisma.model_dump() if hasattr(state.prisma, "model_dump") else state.prisma
 
-    # Merge with existing papers (basic de-duplication)
-    existing_papers = state.get("papers", [])
-    existing_titles = {p['title'] for p in existing_papers} if existing_papers else set()
+        if isinstance(current_prisma, dict):
+            # If we skip search, we assume identification and screening are at least the current papers count
+            if not current_prisma.get("identification") or current_prisma["identification"].get("count", 0) == 0:
+                current_prisma["identification"] = {"name": "Identification", "count": unique_papers_count}
+                current_prisma["screening"] = {"name": "Screening", "count": unique_papers_count}
+
+        return {
+            "papers": existing_papers_raw,
+            "prisma": current_prisma,
+            "current_step": "screen"
+        }
+
+    # Resolve active sources and queries
+    search_strategy = protocol_dict.get("search_strategy", {})
+    source_queries = {q.get("source"): q.get("query_string") for q in search_strategy.get("source_queries", [])}
     
-    new_papers = [p for p in found_papers if p['title'] not in existing_titles]
+    # Active sources from protocol or default
+    active_sources = protocol_dict.get("active_sources", [SearchSource.ARXIV, SearchSource.SEMANTIC_SCHOLAR])
     
-    print(f"Found {len(new_papers)} new papers.")
+    # Convert string sources to SearchSource enum if needed
+    source_enums = []
+    for s in active_sources:
+        if isinstance(s, str):
+            try:
+                source_enums.append(SearchSource(s))
+            except ValueError:
+                continue
+        else:
+            source_enums.append(s)
+
+    all_found_papers = []
+    
+    async def run_search(source: SearchSource, query: str):
+        try:
+            print(f"Searching {source.value} with query: {query}")
+            if source == SearchSource.ARXIV:
+                adapter = ArxivAdapter()
+            elif source == SearchSource.SEMANTIC_SCHOLAR:
+                adapter = SemanticScholarAdapter()
+            elif source == SearchSource.GOOGLE_SCHOLAR:
+                adapter = GoogleScholarAdapter()
+            elif source == SearchSource.SCOPUS:
+                adapter = ScopusAdapter()
+            else:
+                return []
+                
+            return await adapter.search(
+                query=query,
+                max_results=10,
+                date_range=tuple(protocol_dict.get("date_range", [2015, 2025]))
+            )
+        except Exception as e:
+            print(f"Error searching {source.value}: {e}")
+            return []
+
+    # Prepare search tasks
+    tasks = []
+    for source in source_enums:
+        # Priority: Specific query for source -> Manual topic
+        query = source_queries.get(source.value) or topic
+        if query:
+            tasks.append(run_search(source, query))
+
+    if not tasks and topic:
+        # Fallback: search everything with topic if no source-specific tasks
+        for source in [SearchSource.ARXIV, SearchSource.SEMANTIC_SCHOLAR]:
+            tasks.append(run_search(source, topic))
+
+    if tasks:
+        results_list = await asyncio.gather(*tasks)
+        for papers in results_list:
+            all_found_papers.extend(papers)
+
+    # Remove duplicates by title (case insensitive)
+    seen_titles = set()
+    unique_papers = []
+    for p in all_found_papers:
+        title_lower = p.title.lower().strip()
+        if title_lower not in seen_titles:
+            seen_titles.add(title_lower)
+            unique_papers.append(p)
+
+    print(f"Found {len(unique_papers)} unique papers total.")
+    
+    # Update PRISMA state
+    if isinstance(state, dict):
+        current_prisma = state.get("prisma", {})
+    else:
+        current_prisma = state.prisma.model_dump() if hasattr(state.prisma, "model_dump") else state.prisma
+
+    # If it's a dict, we update it
+    if isinstance(current_prisma, dict):
+        current_prisma["identification"] = {"name": "Identification", "count": len(all_found_papers)}
+        current_prisma["duplicates_removed"] = {"name": "Duplicates Removed", "count": len(all_found_papers) - len(unique_papers)}
+        current_prisma["screening"] = {"name": "Screening", "count": len(unique_papers)}
+
+    # Merge with existing
+    # Convert to dicts for state compatibility
+    final_papers = [p.model_dump() if not isinstance(p, dict) else p for p in unique_papers]
     
     return {
-        "papers": existing_papers + new_papers if existing_papers else new_papers,
+        "papers": final_papers,
+        "prisma": current_prisma,
         "current_step": "screen"
     }
