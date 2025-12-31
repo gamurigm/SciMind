@@ -537,10 +537,11 @@ IMPORTANT:
 """ + latex_draft.get("Introduction", "") + r"""
 \section{Metodología}
 """ + latex_draft.get("Metodología", latex_draft.get("Methodology", "")) + r"""
-\begin{center}
-\textbf{Diagrama PRISMA (Lógica Pydantic-Graph)} \\
-(El diagrama detallado se encuentra en el reporte interactivo adjunto)
-\end{center}
+\begin{figure*}[h]
+\centering
+""" + tikz_prisma + r"""
+\caption{Diagrama de flujo PRISMA (Identificación, Cribado, Elegibilidad e Inclusión) siguiendo la lógica de Pydantic-Graph.}
+\end{figure*}
 \section{Resultados}
 \subsection{Análisis Estadístico}
 """ + visualization_content + "\n" + latex_draft.get("Análisis estadístico", latex_draft.get("Statistical Analysis", "")) + r"""
