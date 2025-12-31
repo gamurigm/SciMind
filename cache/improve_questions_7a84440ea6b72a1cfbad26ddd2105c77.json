@@ -1,0 +1,24 @@
+{
+  "improved_questions": [
+    {
+      "original": "¿Cómo pueden las técnicas de aprendizaje automático mejorar la educación en las escuelas?",
+      "improved": "¿Cuáles son los efectos de la implementación de los algoritmos de aprendizaje automático en la calidad del aprendizaje en las instituciones educativas?",
+      "reasoning": "Se precisa una mayor precisión en la formulación de la pregunta para abordar específicamente el impacto de las técnicas de aprendizaje automático en la educación escolar.",
+      "keywords_extracted": [
+        "aprendizaje automático",
+        "educación",
+        "escuelas"
+      ],
+      "population": "estudiantes y profesores de instituciones educativas",
+      "intervention": "implementación de algoritmos de aprendizaje automático en la educación",
+      "comparison": null,
+      "outcome": "mejora en la calidad del aprendizaje",
+      "context": "instituciones educativas"
+    }
+  ],
+  "general_suggestions": "Se sugiere una mayor precisión en la formulación de la pregunta y una exploración exhaustiva de la literatura existente para abordar el tema.",
+  "suggested_secondary_questions": [
+    "¿Cuáles son las ventajas y desventajas de la implementación de los algoritmos de aprendizaje automático en la educación?",
+    "¿Cómo pueden las técnicas de aprendizaje automático ser utilizadas para personalizar el aprendizaje en las escuelas?"
+  ]
+}

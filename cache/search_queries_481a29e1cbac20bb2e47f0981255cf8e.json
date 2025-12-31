@@ -1,0 +1,50 @@
+{
+  "terms": {
+    "primary_terms": [
+      "safety",
+      "security",
+      "sustainability",
+      "science"
+    ],
+    "synonyms": {
+      "safety": [
+        "protección",
+        "seguridad"
+      ],
+      "security": [
+        "seguridad",
+        "protección"
+      ],
+      "sustainability": [
+        "sostenibilidad",
+        "desarrollo sostenible"
+      ],
+      "science": [
+        "ciencia",
+        "investigación"
+      ]
+    },
+    "related_terms": [
+      "social",
+      "science",
+      "technology",
+      "environment"
+    ],
+    "excluded_terms": [
+      "no aplicable"
+    ]
+  },
+  "queries": [
+    {
+      "source": "arxiv",
+      "query_string": "(ti:safety OR abs:safety) AND (ti:security OR abs:security) AND (ti:sustainability OR abs:sustainability) AND (ti:science OR abs:science) AND (yr:2020 TO 2025)",
+      "explanation": "Se buscan artículos en arXiv que aborden la seguridad, sostenibilidad y ciencia en el rango de 2020 a 2025."
+    },
+    {
+      "source": "semantic_scholar",
+      "query_string": "safety AND security AND sustainability AND science",
+      "explanation": "Se buscan artículos en Semantic Scholar que aborden la seguridad, sostenibilidad y ciencia."
+    }
+  ],
+  "base_boolean_query": "safety AND security AND sustainability AND science"
+}

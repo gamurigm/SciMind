@@ -1,0 +1,40 @@
+{
+  "terms": {
+    "primary_terms": [
+      "kinds",
+      "ia",
+      "artificial intelligence"
+    ],
+    "synonyms": {
+      "kinds": [
+        "types",
+        "categories"
+      ],
+      "ia": [
+        "intelligence artificiale",
+        "inteligencia artificial"
+      ]
+    },
+    "related_terms": [
+      "machine learning",
+      "natural language processing"
+    ],
+    "excluded_terms": [
+      "review",
+      "survey"
+    ]
+  },
+  "queries": [
+    {
+      "source": "arxiv",
+      "query_string": "(ti:\"kinds\" OR abs:\"kinds\") AND (ti:\"ia\" OR abs:\"ia\") AND (ti:\"artificial intelligence\" OR abs:\"artificial intelligence\") AND yr:2020-2025",
+      "explanation": "Se buscan artículos en arXiv que contengan la palabra \"kinds\" en el título o resumen, y la palabra \"ia\" en el título o resumen. Se incluyen artículos sobre inteligencia artificial. La búsqueda se limita a los años 2020-2025."
+    },
+    {
+      "source": "semantic_scholar",
+      "query_string": "\"kinds\" \"ia\" \"artificial intelligence\"",
+      "explanation": "Se buscan artículos en Semantic Scholar que contengan las palabras \"kinds\", \"ia\" y \"artificial intelligence\". La búsqueda es simple y busca coincidencias exactas."
+    }
+  ],
+  "base_boolean_query": "(ti:\"kinds\" OR abs:\"kinds\") AND (ti:\"ia\" OR abs:\"ia\") AND (ti:\"artificial intelligence\" OR abs:\"artificial intelligence\")"
+}

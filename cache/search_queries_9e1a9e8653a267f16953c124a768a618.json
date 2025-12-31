@@ -1,0 +1,39 @@
+{
+  "terms": {
+    "primary_terms": [
+      "biotechnology",
+      "artificial intelligence"
+    ],
+    "synonyms": {
+      "biotechnology": [
+        "biotecnologia",
+        "genetic engineering"
+      ],
+      "artificial intelligence": [
+        "IA",
+        "machine learning"
+      ]
+    },
+    "related_terms": [
+      "genómica",
+      "análisis de datos"
+    ],
+    "excluded_terms": [
+      "review",
+      "survey"
+    ]
+  },
+  "queries": [
+    {
+      "source": "arxiv",
+      "query_string": "(ti:biotechnology OR abs:biotechnology) AND (ti:artificial intelligence OR abs:artificial intelligence) AND (yr:2020 TO 2025)",
+      "explanation": "Esta búsqueda en ArXiv busca artículos que contengan la palabra 'biotecnología' en el título o resumen, y también artículos que contengan la palabra 'inteligencia artificial' en el título o resumen, dentro del rango de fechas 2020-2025."
+    },
+    {
+      "source": "semantic_scholar",
+      "query_string": "biotechnology artificial intelligence",
+      "explanation": "Esta búsqueda en Semantic Scholar busca artículos que contengan las palabras 'biotecnología' e 'inteligencia artificial' en cualquier parte del texto."
+    }
+  ],
+  "base_boolean_query": "biotechnology AND artificial intelligence AND (yr:2020 TO 2025)"
+}

@@ -1,0 +1,235 @@
+\begin{thebibliography}{10}
+\providecommand{\url}[1]{#1}
+\csname url@rmstyle\endcsname
+\providecommand{\newblock}{\relax}
+\providecommand{\bibinfo}[2]{#2}
+\providecommand\BIBentrySTDinterwordspacing{\spaceskip=0pt\relax}
+\providecommand\BIBentryALTinterwordstretchfactor{4}
+\providecommand\BIBentryALTinterwordspacing{\spaceskip=\fontdimen2\font plus
+\BIBentryALTinterwordstretchfactor\fontdimen3\font minus
+  \fontdimen4\font\relax}
+\providecommand\BIBforeignlanguage[2]{{%
+\expandafter\ifx\csname l@#1\endcsname\relax
+\typeout{** WARNING: IEEEtran.bst: No hyphenation pattern has been}%
+\typeout{** loaded for the language `#1'. Using the pattern for}%
+\typeout{** the default language instead.}%
+\else
+\language=\csname l@#1\endcsname
+\fi
+#2}}
+
+\bibitem{J2020_0}
+\BIBentryALTinterwordspacing
+J.~Kazil, D.~Masad, and A.~Crooks. (2020) {Utilizing python for agent-based
+  modeling: The mesa framework}. [Online]. Available:
+  \url{https://link.springer.com/chapter/10.1007/978-3-030-61255-9_30}
+\BIBentrySTDinterwordspacing
+
+\bibitem{B2022_1}
+\BIBentryALTinterwordspacing
+B.~Ribeiro, H.~Pereira, L.~Gomes, and Z.~Vale. (2022) {Python-based ecosystem
+  for agent communities simulation}. [Online]. Available:
+  \url{https://link.springer.com/chapter/10.1007/978-3-031-18050-7_7}
+\BIBentrySTDinterwordspacing
+
+\bibitem{B2025_2}
+\BIBentryALTinterwordspacing
+B.~Ribeiro, D.~Dias, L.~Gomes, and Z.~Vale. (2025) {PEAK: Python-based
+  framework for heterogeneous agent communities}. [Online]. Available:
+  \url{https://www.sciencedirect.com/science/article/pii/S2352711025001578}
+\BIBentrySTDinterwordspacing
+
+\bibitem{B2023_3}
+\BIBentryALTinterwordspacing
+B.~Qiao, L.~Li, X.~Zhang, S.~He, Y.~Kang, and C.~Zhang. (2023) {Taskweaver: A
+  code-first agent framework}. [Online]. Available:
+  \url{https://arxiv.org/abs/2311.17541}
+\BIBentrySTDinterwordspacing
+
+\bibitem{Y2023_4}
+\BIBentryALTinterwordspacing
+Y.~Li, H.~Zhu, K.~Braught, K.~Shen, and S.~Mitra. (2023) {Verse: A python
+  library for reasoning about multi-agent hybrid system scenarios}. [Online].
+  Available:
+  \url{https://link.springer.com/chapter/10.1007/978-3-031-37706-8_18}
+\BIBentrySTDinterwordspacing
+
+\bibitem{J2021_5}
+\BIBentryALTinterwordspacing
+J.~Foramitti. (2021) {AgentPy: A package for agent-based modeling in Python}.
+  [Online]. Available:
+  \url{https://joss.theoj.org/papers/10.21105/joss.03065.pdf}
+\BIBentrySTDinterwordspacing
+
+\bibitem{CV2007_6}
+\BIBentryALTinterwordspacing
+C.~Pal, F.~Leon, M.~Paprzycki, and M.~Ganzha. (2007) {A review of platforms for
+  the development of agent systems}. [Online]. Available:
+  \url{https://arxiv.org/abs/2007.08961}
+\BIBentrySTDinterwordspacing
+
+\bibitem{D2022_7}
+\BIBentryALTinterwordspacing
+D.~Biagioni, X.~Zhang, D.~Wald, and D.~Vaidhynathan. (2022) {Powergridworld: A
+  framework for multi-agent reinforcement learning in power systems}. [Online].
+  Available: \url{https://dl.acm.org/doi/abs/10.1145/3538637.3539616}
+\BIBentrySTDinterwordspacing
+
+\bibitem{J2021_8}
+\BIBentryALTinterwordspacing
+J.~Terry, B.~Black, and N.~Grammel. (2021) {Pettingzoo: Gym for multi-agent
+  reinforcement learning}. [Online]. Available:
+  \url{https://proceedings.neurips.cc/paper/2021/hash/7ed2d3454c5eea71148b11d0c25104ff-Abstract.html}
+\BIBentrySTDinterwordspacing
+
+\bibitem{T2023_9}
+\BIBentryALTinterwordspacing
+T.~Xie, F.~Zhou, Z.~Cheng, P.~Shi, L.~Weng, and Y.~Liu. (2023) {Openagents: An
+  open platform for language agents in the wild}. [Online]. Available:
+  \url{https://arxiv.org/abs/2310.10634}
+\BIBentrySTDinterwordspacing
+
+\bibitem{D2024_10}
+\BIBentryALTinterwordspacing
+D.~Gao, Z.~Li, X.~Pan, W.~Kuang, Z.~Ma, and B.~Qian. (2024) {Agentscope: A
+  flexible yet robust multi-agent platform}. [Online]. Available:
+  \url{https://arxiv.org/abs/2402.14034}
+\BIBentrySTDinterwordspacing
+
+\bibitem{S2023_11}
+\BIBentryALTinterwordspacing
+S.~Hong, M.~Zhuge, J.~Chen, and X.~Zheng. (2023) {MetaGPT: Meta programming for
+  a multi-agent collaborative framework}. [Online]. Available:
+  \url{https://openreview.net/forum?id=VtmBAGCN7o&utm_source=chatgpt.com}
+\BIBentrySTDinterwordspacing
+
+\bibitem{G2023_12}
+\BIBentryALTinterwordspacing
+G.~Chen, S.~Dong, Y.~Shu, G.~Zhang, and J.~Sesay. (2023) {Autoagents: A
+  framework for automatic agent generation}. [Online]. Available:
+  \url{https://arxiv.org/abs/2309.17288}
+\BIBentrySTDinterwordspacing
+
+\bibitem{X2025_13}
+\BIBentryALTinterwordspacing
+X.~Yin, X.~Wang, L.~Pan, L.~Lin, and X.~Wan. (2025) {Gödel agent: A
+  self-referential agent framework for recursively self-improvement}. [Online].
+  Available: \url{https://aclanthology.org/2025.acl-long.1354/}
+\BIBentrySTDinterwordspacing
+
+\bibitem{Y2024_14}
+\BIBentryALTinterwordspacing
+Y.~Ishibashi and Y.~Nishimura. (2024) {Self-organized agents: A llm multi-agent
+  framework toward ultra large-scale code generation and optimization}.
+  [Online]. Available: \url{https://arxiv.org/abs/2404.02183}
+\BIBentrySTDinterwordspacing
+
+\bibitem{IS2024_15}
+\BIBentryALTinterwordspacing
+I.~Mohsin, A.~Mohammed, and M.~Ismael. (2024) {Enhancing Solutions by
+  Implementing Nash Equilibrium Strategies Using Python}. [Online]. Available:
+  \url{https://link.springer.com/chapter/10.1007/978-981-97-4228-8_10}
+\BIBentrySTDinterwordspacing
+
+\bibitem{Z2023_16}
+\BIBentryALTinterwordspacing
+Z.~Wrona, W.~Buchwald, M.~Ganzha, M.~Paprzycki, and F.~Leon. (2023) {Overview
+  of software agent platforms available in 2023}. [Online]. Available:
+  \url{https://www.mdpi.com/2078-2489/14/6/348}
+\BIBentrySTDinterwordspacing
+
+\bibitem{M2025_17}
+\BIBentryALTinterwordspacing
+M.~Elrefaie, J.~Qian, and R.~Wu. (2025) {AI agents in engineering design: a
+  multi-agent framework for aesthetic and aerodynamic car design}. [Online].
+  Available:
+  \url{https://asmedigitalcollection.asme.org/IDETC-CIE/proceedings-abstract/IDETC-CIE2025/1226007}
+\BIBentrySTDinterwordspacing
+
+\bibitem{M2023_18}
+\BIBentryALTinterwordspacing
+M.~Abbasian, I.~Azimi, A.~Rahmani, and R.~Jain. (2023) {Conversational health
+  agents: A personalized llm-powered agent framework}. [Online]. Available:
+  \url{https://arxiv.org/abs/2310.02374}
+\BIBentrySTDinterwordspacing
+
+\bibitem{S2025_19}
+\BIBentryALTinterwordspacing
+S.~Vijayvargiya, A.~Soni, X.~Zhou, and Z.~Wang. (2025) {Openagentsafety: A
+  comprehensive framework for evaluating real-world ai agent safety}. [Online].
+  Available: \url{https://arxiv.org/abs/2507.06134}
+\BIBentrySTDinterwordspacing
+
+\bibitem{Rico2023_20}
+\BIBentryALTinterwordspacing
+R.~Schrage, J.~Sager, J.~P. Hörding, and S.~Holly. (2023) {mango: A Modular
+  Python-Based Agent Simulation Framework}. [Online]. Available:
+  \url{https://arxiv.org/pdf/2311.17688v1}
+\BIBentrySTDinterwordspacing
+
+\bibitem{Jaakko2024_21}
+\BIBentryALTinterwordspacing
+J.~Sauvola, S.~Tarkoma, M.~Klemettinen, J.~Riekki, and D.~S. Doermann. (2024)
+  {Future of software development with generative AI}. [Online]. Available:
+  \url{https://www.semanticscholar.org/paper/Future-of-software-development-with-generative-AI-Sauvola-Tarkoma/8b910aaa410dd1a5b3c0be5134394af23bc6b848}
+\BIBentrySTDinterwordspacing
+
+\bibitem{Cheng2023_22}
+\BIBentryALTinterwordspacing
+C.~Qian, W.~Liu, and M.~Sun. (2023) {ChatDev: Communicative Agents for Software
+  Development}. [Online]. Available:
+  \url{https://www.semanticscholar.org/paper/ChatDev%3A-Communicative-Agents-for-Software-Qian-Liu/9474b463654fd92a62c103b21f95aed94b087907}
+\BIBentrySTDinterwordspacing
+
+\bibitem{Minh2025_23}
+\BIBentryALTinterwordspacing
+M.~H. Nguyen, T.~P. Chau, P.~X. Nguyen, and N.~D.~Q. Bui. (2025) {AgileCoder:
+  Dynamic Collaborative Agents for Software Development based on Agile
+  Methodology}. [Online]. Available:
+  \url{https://www.semanticscholar.org/paper/AgileCoder%3A-Dynamic-Collaborative-Agents-for-based-Nguyen-Chau/502d27f7034157cf80c3c9a08a6fd073f0811fb4}
+\BIBentrySTDinterwordspacing
+
+\bibitem{A2024_24}
+\BIBentryALTinterwordspacing
+A.~I. Champa, M.~F. Rabbi, C.~Nachuma, and M.~Zibran. (2024) {ChatGPT in
+  Action: Analyzing Its Use in Software Development}. [Online]. Available:
+  \url{https://www.semanticscholar.org/paper/ChatGPT-in-Action%3A-Analyzing-Its-Use-in-Software-Champa-Rabbi/6f8f35aea416b2542d55a638ad20497f38181384}
+\BIBentrySTDinterwordspacing
+
+\bibitem{Wannita2025_25}
+\BIBentryALTinterwordspacing
+W.~Takerngsaksiri, J.~Pasuksmit, and M.~Wu. (2025) {Human-In-The-Loop Software
+  Development Agents}. [Online]. Available:
+  \url{https://www.semanticscholar.org/paper/Human-In-The-Loop-Software-Development-Agents-Takerngsaksiri-Pasuksmit/36dd0509f4f14cc0643d37d5a89e1ff6063bcdcc}
+\BIBentrySTDinterwordspacing
+
+\bibitem{Sai2024_26}
+\BIBentryALTinterwordspacing
+S.~Zhang, Z.~Xing, and Z.~Zhuang. (2024) {Empowering Agile-Based Generative
+  Software Development through Human-AI Teamwork}. [Online]. Available:
+  \url{https://www.semanticscholar.org/paper/Empowering-Agile-Based-Generative-Software-through-Zhang-Xing/bdb97f6f85eba3a9786216fa4de033cf82385b60}
+\BIBentrySTDinterwordspacing
+
+\bibitem{Haoran2024_27}
+\BIBentryALTinterwordspacing
+H.~Yang, Y.~Nong, S.~Wang, and H.~Cai. (2024) {Multi-Language Software
+  Development: Issues, Challenges, and Solutions}. [Online]. Available:
+  \url{https://www.semanticscholar.org/paper/Multi-Language-Software-Development%3A-Issues%2C-and-Yang-Nong/90cb65a7708cf94e75ce6b48c000ba3e2bfa2ab7}
+\BIBentrySTDinterwordspacing
+
+\bibitem{Steven2023_28}
+\BIBentryALTinterwordspacing
+S.~I. Ross, F.~Martinez, S.~Houde, M.~J. Muller, and J.~D. Weisz. (2023) {The
+  Programmer’s Assistant: Conversational Interaction with a Large Language
+  Model for Software Development}. [Online]. Available:
+  \url{https://www.semanticscholar.org/paper/The-Programmer%E2%80%99s-Assistant%3A-Conversational-with-a-Ross-Martinez/f5d93cf5d81575aeee61faeddde4437fbcb74cd0}
+\BIBentrySTDinterwordspacing
+
+\bibitem{Chen2023_29}
+\BIBentryALTinterwordspacing
+C.~Qian, W.~Liu, and M.~Sun. (2023) {Communicative Agents for Software
+  Development}. [Online]. Available:
+  \url{https://www.semanticscholar.org/paper/Communicative-Agents-for-Software-Development-Qian-Liu/4747e72c5bc706c50e76953188f0144df18992d0}
+\BIBentrySTDinterwordspacing
+
+\end{thebibliography}

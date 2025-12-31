@@ -1,0 +1,25 @@
+{
+  "improved_questions": [
+    {
+      "original": "¿cómo?",
+      "improved": "¿Cuál es el impacto de la exposición temprana a la tecnología de Inteligencia Artificial (IA) en el desarrollo cognitivo y emocional de los niños?",
+      "reasoning": "Para mejorar la pregunta, debemos considerar la población (niños), la intervención (tecnología de IA), el resultado deseado (desarrollo cognitivo y emocional) y el contexto (exposición temprana).",
+      "keywords_extracted": [
+        "tecnología de Inteligencia Artificial",
+        "desarrollo cognitivo",
+        "desarrollo emocional",
+        "niños"
+      ],
+      "population": "niños",
+      "intervention": "tecnología de Inteligencia Artificial",
+      "comparison": null,
+      "outcome": "desarrollo cognitivo y emocional",
+      "context": "exposición temprana"
+    }
+  ],
+  "general_suggestions": "Es importante considerar variables como la edad, el género y el nivel socioeconómico de los niños en la investigación. Además, se deben definir claramente los objetivos y los resultados esperados.",
+  "suggested_secondary_questions": [
+    "¿Cuál es el efecto de la duración de la exposición a la tecnología de IA en el desarrollo cognitivo y emocional de los niños?",
+    "¿Cómo influye la edad de los niños en la relación entre la exposición a la tecnología de IA y el desarrollo cognitivo y emocional?"
+  ]
+}

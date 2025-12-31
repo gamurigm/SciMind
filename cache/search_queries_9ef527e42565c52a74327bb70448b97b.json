@@ -1,0 +1,39 @@
+{
+  "terms": {
+    "primary_terms": [
+      "children",
+      "ai"
+    ],
+    "synonyms": {
+      "children": [
+        "kids",
+        "minors"
+      ],
+      "ai": [
+        "artificial intelligence",
+        "machine learning"
+      ]
+    },
+    "related_terms": [
+      "education",
+      "development"
+    ],
+    "excluded_terms": [
+      "review",
+      "survey"
+    ]
+  },
+  "queries": [
+    {
+      "source": "arxiv",
+      "query_string": "(ti:children OR abs:children) AND (ti:ai OR abs:ai) AND (yr:2020 OR yr:2021 OR yr:2022 OR yr:2023 OR yr:2024 OR yr:2025)",
+      "explanation": "Se busca en ArXiv artículos publicados entre 2020 y 2025 que contengan la palabra 'children' en el título o resumen, y la palabra 'ai' en el título o resumen."
+    },
+    {
+      "source": "semantic_scholar",
+      "query_string": "children ai",
+      "explanation": "Se busca en Semantic Scholar artículos que contengan la palabra 'children' y la palabra 'ai' en el título o resumen, publicados entre 2020 y 2025."
+    }
+  ],
+  "base_boolean_query": "(children AND ai) AND (yr:2020 OR yr:2021 OR yr:2022 OR yr:2023 OR yr:2024 OR yr:2025)"
+}

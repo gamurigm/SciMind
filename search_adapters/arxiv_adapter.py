@@ -6,7 +6,7 @@ import asyncio
 from typing import List, Optional
 from concurrent.futures import ThreadPoolExecutor
 from search_adapters.base_adapter import SearchSourceAdapter
-from schemas import Paper, SearchSource, PaperStatus
+from app.schemas import Paper, SearchSource, PaperStatus
 import uuid
 
 
@@ -48,6 +48,12 @@ class ArxivAdapter(SearchSourceAdapter):
                         if year < date_range[0] or year > date_range[1]:
                             continue
                     
+                    structure = {
+                        "categories": result.categories,
+                        "primary_category": result.primary_category,
+                        "comment": result.comment
+                    }
+                    
                     paper = Paper(
                         id=str(uuid.uuid4())[:8],
                         title=result.title,
@@ -58,6 +64,7 @@ class ArxivAdapter(SearchSourceAdapter):
                         doi=result.doi,
                         source=SearchSource.ARXIV,
                         status=PaperStatus.PENDING,
+                        structure_data=structure
                     )
                     papers.append(paper)
                     

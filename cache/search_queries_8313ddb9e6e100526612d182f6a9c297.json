@@ -1,0 +1,36 @@
+{
+  "terms": {
+    "primary_terms": [
+      "sd",
+      "software defined",
+      "networking"
+    ],
+    "synonyms": {
+      "sd": [
+        "software defined networking",
+        "sdn"
+      ]
+    },
+    "related_terms": [
+      "network function virtualization",
+      "network slicing"
+    ],
+    "excluded_terms": [
+      "survey",
+      "review"
+    ]
+  },
+  "queries": [
+    {
+      "source": "arxiv",
+      "query_string": "(ti:software defined OR abs:software defined) AND (ti:networking OR abs:networking) AND yr:2020-2025",
+      "explanation": "Se busca en ArXiv artículos publicados entre 2020 y 2025 que contengan la expresión 'software defined' en el título o resumen, y que también contengan la expresión 'networking' en el título o resumen."
+    },
+    {
+      "source": "semantic_scholar",
+      "query_string": "software defined networking",
+      "explanation": "Se busca en Semantic Scholar artículos que contengan la expresión 'software defined networking' como parte de su título, resumen o contenido."
+    }
+  ],
+  "base_boolean_query": "(ti:software defined OR abs:software defined) AND (ti:networking OR abs:networking)"
+}

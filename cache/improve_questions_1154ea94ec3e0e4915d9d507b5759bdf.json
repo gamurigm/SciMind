@@ -1,0 +1,25 @@
+{
+  "improved_questions": [
+    {
+      "original": "¿Cómo puede la biotecnología influir en la mejora de la salud humana?",
+      "improved": "¿Cuál es el impacto de la biotecnología en la mejora de la salud humana en términos de eficacia y seguridad?",
+      "reasoning": "La pregunta original es demasiado amplia y no especifica los resultados deseados. La versión mejorada incluye los resultados deseados (eficacia y seguridad) y establece un contexto claro.",
+      "keywords_extracted": [
+        "biotecnología",
+        "salud humana",
+        "eficacia",
+        "seguridad"
+      ],
+      "population": "Población humana en general",
+      "intervention": "La aplicación de la biotecnología en la salud humana",
+      "comparison": null,
+      "outcome": "Mejora de la salud humana en términos de eficacia y seguridad",
+      "context": "Contexto clínico y sanitario"
+    }
+  ],
+  "general_suggestions": "Es recomendable hacer preguntas de investigación más específicas y enfocadas en resultados concretos. Además, es importante considerar la calidad de la evidencia disponible y la relevancia de la investigación para la práctica clínica.",
+  "suggested_secondary_questions": [
+    "¿Cuáles son los beneficios y riesgos de la aplicación de la biotecnología en la salud humana?",
+    "¿Cómo puede la biotecnología influir en la mejora de la atención sanitaria en términos de eficiencia y eficacia?"
+  ]
+}

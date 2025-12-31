@@ -1,0 +1,231 @@
+\begin{thebibliography}{10}
+\providecommand{\url}[1]{#1}
+\csname url@rmstyle\endcsname
+\providecommand{\newblock}{\relax}
+\providecommand{\bibinfo}[2]{#2}
+\providecommand\BIBentrySTDinterwordspacing{\spaceskip=0pt\relax}
+\providecommand\BIBentryALTinterwordstretchfactor{4}
+\providecommand\BIBentryALTinterwordspacing{\spaceskip=\fontdimen2\font plus
+\BIBentryALTinterwordstretchfactor\fontdimen3\font minus
+  \fontdimen4\font\relax}
+\providecommand\BIBforeignlanguage[2]{{%
+\expandafter\ifx\csname l@#1\endcsname\relax
+\typeout{** WARNING: IEEEtran.bst: No hyphenation pattern has been}%
+\typeout{** loaded for the language `#1'. Using the pattern for}%
+\typeout{** the default language instead.}%
+\else
+\language=\csname l@#1\endcsname
+\fi
+#2}}
+
+\bibitem{D2025_0}
+\BIBentryALTinterwordspacing
+D.~Efimova. (2025) {Design and implementation of artificial intelligence-driven
+  platform for programming and development education}. [Online]. Available:
+  \url{https://www.theseus.fi/handle/10024/886500}
+\BIBentrySTDinterwordspacing
+
+\bibitem{A2025_1}
+\BIBentryALTinterwordspacing
+A.~Sharma, Y.~Fu, V.~Ansari, R.~Iyer, and F.~Kuang. (2025) {AI Agents for
+  Photonic Integrated Circuit Design Automation}. [Online]. Available:
+  \url{https://arxiv.org/abs/2508.14123}
+\BIBentrySTDinterwordspacing
+
+\bibitem{Z2024_2}
+\BIBentryALTinterwordspacing
+Z.~Chen. (2024) {Time Series Forecasting: Developing an AI-Integrated Web
+  Server for Forecasting}. [Online]. Available:
+  \url{https://www.theseus.fi/handle/10024/877086}
+\BIBentrySTDinterwordspacing
+
+\bibitem{D2025_3}
+\BIBentryALTinterwordspacing
+D.~Kostunin, V.~Sotnikov, and S.~Golovachev. (2025) {Ai agents for ground-based
+  gamma astronomy}. [Online]. Available: \url{https://arxiv.org/abs/2503.00821}
+\BIBentrySTDinterwordspacing
+
+\bibitem{B2025_4}
+\BIBentryALTinterwordspacing
+B.~Ammanath. (2025) {Sunil Mallya on Small Language Models}. [Online].
+  Available: \url{https://ieeexplore.ieee.org/abstract/document/11024079/}
+\BIBentrySTDinterwordspacing
+
+\bibitem{A2025_5}
+\BIBentryALTinterwordspacing
+A.~Gullí. (2025) {Guardrails/Safety Patterns}. [Online]. Available:
+  \url{https://link.springer.com/chapter/10.1007/978-3-032-01402-3_18}
+\BIBentrySTDinterwordspacing
+
+\bibitem{GH2025_6}
+\BIBentryALTinterwordspacing
+G.~Meraz, A.~Moon, and N.~Akter. (2025) {Automated Summarization of Educational
+  Videos}. [Online]. Available:
+  \url{https://www.theseus.fi/handle/10024/907311}
+\BIBentrySTDinterwordspacing
+
+\bibitem{Z2025_7}
+\BIBentryALTinterwordspacing
+Z.~Abedi, R.~van Dijk, and G.~Wijnholds. (2025) {Enriching Historical Records:
+  An OCR and AI-Driven Approach for Database Integration}. [Online]. Available:
+  \url{https://clinjournal.org/clinj/article/view/208}
+\BIBentrySTDinterwordspacing
+
+\bibitem{KG2025_8}
+\BIBentryALTinterwordspacing
+K.~Rajagopal, P.~Mendes, and A.~Rabinovich. (2025) {From Black Box to Data
+  Contract: Engineering Accountable AI Agents with UpFormat}. [Online].
+  Available: \url{https://ceur-ws.org/Vol-4093/Invited1hai.pdf}
+\BIBentrySTDinterwordspacing
+
+\bibitem{P2025_9}
+\BIBentryALTinterwordspacing
+P.~Mroczek, J.~Mańturz, and M.~Miłosz. (2025) {Comparative analysis of Python
+  and Rust: evaluating their combined impact on performance}. [Online].
+  Available: \url{https://ph.pollub.pl/index.php/jcsi/article/view/7050}
+\BIBentrySTDinterwordspacing
+
+\bibitem{AQ2025_10}
+\BIBentryALTinterwordspacing
+A.~Khan. (2025) {HireIQ: AI-powered Aptitude Test Generator For Corporate
+  Recruitment}. [Online]. Available:
+  \url{https://ir.iba.edu.pk/research-projects-mscs/61/}
+\BIBentrySTDinterwordspacing
+
+\bibitem{MI2025_11}
+M.~Sajid. (2025) {Multi-Agentic Automation for Evaluating Property Claims in
+  Underwriting}.
+
+\bibitem{T2025_12}
+\BIBentryALTinterwordspacing
+T.~Miller, I.~Durlik, A.~Nowy, and E.~Kostecka. (2025) {SmartBuildSim: An
+  Open-Source Synthetic-Twin Framework for Reproducible AI Benchmarking in
+  Smart-Building Analytics}. [Online]. Available:
+  \url{https://www.mdpi.com/1424-8220/25/23/7263}
+\BIBentrySTDinterwordspacing
+
+\bibitem{M2024_13}
+\BIBentryALTinterwordspacing
+M.~Kivelä. (2024) {Wainu: Automated Data Analysis and Reporting System for
+  Enhancing Educational Funding}. [Online]. Available:
+  \url{https://www.theseus.fi/handle/10024/877085}
+\BIBentrySTDinterwordspacing
+
+\bibitem{E2024_14}
+\BIBentryALTinterwordspacing
+E.~Lensky. (2024) {SocioSim: A Framework for Rapid, Policy-Relevant Audience
+  Simulation}. [Online]. Available:
+  \url{https://openreview.net/forum?noteId=KyPdFk4DrB}
+\BIBentrySTDinterwordspacing
+
+\bibitem{E2024_15}
+\BIBentryALTinterwordspacing
+E.~Friberg. (2024) {Smart Extraction of Structured Data from Unstructured
+  Documents}. [Online]. Available:
+  \url{https://amslaurea.unibo.it/id/eprint/33404/}
+\BIBentrySTDinterwordspacing
+
+\bibitem{A2025_16}
+\BIBentryALTinterwordspacing
+A.~Chivukula and J.~Somasundaram. (2025) {Agint: Agentic Graph Compilation for
+  Software Engineering Agents}. [Online]. Available:
+  \url{https://arxiv.org/abs/2511.19635}
+\BIBentrySTDinterwordspacing
+
+\bibitem{DP2025_17}
+\BIBentryALTinterwordspacing
+D.~Goldstein, L.~Balhorn, and A.~Alimin. (2025) {pyDEXPI: A Python framework
+  for piping and instrumentation diagrams (P\&IDs) using the DEXPI information
+  model}. [Online]. Available: \url{https://psecommunity.org/LAPSE:2025.0371}
+\BIBentrySTDinterwordspacing
+
+\bibitem{S2025_18}
+\BIBentryALTinterwordspacing
+S.~Joshi. (2025) {A Comprehensive Survey of AI Agent Frameworks and Their
+  Applications in Financial Services}. [Online]. Available:
+  \url{https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5252182}
+\BIBentrySTDinterwordspacing
+
+\bibitem{V2025_19}
+\BIBentryALTinterwordspacing
+V.~Litmanen. (2025) {Developing a Platform for Nokia Radio Product's Functional
+  Testing}. [Online]. Available:
+  \url{https://www.theseus.fi/bitstream/handle/10024/884014/Valtteri_Litmanen.pdf?sequence=4}
+\BIBentrySTDinterwordspacing
+
+\bibitem{Alexandra2025_20}
+\BIBentryALTinterwordspacing
+A.~Yost, S.~Jain, S.~Raval, G.~Corser, A.~Roush, N.~Xu, J.~Hammack,
+  R.~Shwartz-Ziv, and A.~Abdullah. (2025) {Measure what Matters: Psychometric
+  Evaluation of AI with Situational Judgment Tests}. [Online]. Available:
+  \url{https://arxiv.org/pdf/2510.22170v1}
+\BIBentrySTDinterwordspacing
+
+\bibitem{Sundaravaradan2025_21}
+\BIBentryALTinterwordspacing
+S.~R. Chackrvarti. (2025) {Optimizing AI-Powered Workflows for Seamless
+  Automation: An Integrated Framework Using LangGraph, Pydantic, and React}.
+  [Online]. Available:
+  \url{https://www.semanticscholar.org/paper/Optimizing-AI-Powered-Workflows-for-Seamless-An-and-Chackrvarti/a107ee7519c02ca5cea9d2501471f31211adf34a}
+\BIBentrySTDinterwordspacing
+
+\bibitem{MohammedKhalil2024_22}
+\BIBentryALTinterwordspacing
+M.-K. Ghali, A.~Farrag, H.~Sakai, H.~E. Baz, Y.~Jin, and S.~S. Lam. (2024)
+  {GAMedX: Generative AI-based Medical Entity Data Extractor Using Large
+  Language Models}. [Online]. Available:
+  \url{https://www.semanticscholar.org/paper/GAMedX%3A-Generative-AI-based-Medical-Entity-Data-Ghali-Farrag/38471230797d4cb79ffcf6cb1181773224ea170a}
+\BIBentrySTDinterwordspacing
+
+\bibitem{Sanika2025_23}
+\BIBentryALTinterwordspacing
+S.~Patankar, P.~Purandare, and K.~Rajput. (2025) {AI-Driven Energy Optimization
+  in Smart Manufacturing: A Comprehensive Machine Learning Framework}.
+  [Online]. Available:
+  \url{https://www.semanticscholar.org/paper/AI-Driven-Energy-Optimization-in-Smart-A-Machine-Patankar-Purandare/f9506f64a3306798fd67d41bfdc54dd12f6690a3}
+\BIBentrySTDinterwordspacing
+
+\bibitem{Dharshni2025_24}
+\BIBentryALTinterwordspacing
+D.~P and V.~A. (2025) {Ainutrify: Ai-Driven Personalized Nutrition Planning
+  Using the Crewai Framework}. [Online]. Available:
+  \url{https://www.semanticscholar.org/paper/Ainutrify%3A-Ai-Driven-Personalized-Nutrition-Using-Dharshni-Velayudham/726c2e579214b543be28fdd3c5f2d98aa7ea03e6}
+\BIBentrySTDinterwordspacing
+
+\bibitem{Raghhul2025_25}
+\BIBentryALTinterwordspacing
+R.~O. (2025) {Data Insights to Machine Learning Model}. [Online]. Available:
+  \url{https://www.semanticscholar.org/paper/Data-Insights-to-Machine-Learning-Model-Raghhul/49bc8ab22c95cbf7fff67d363dfdb4f97f716da0}
+\BIBentrySTDinterwordspacing
+
+\bibitem{Michael2024_26}
+\BIBentryALTinterwordspacing
+M.~Feffer, A.~Sinha, Z.~C. Lipton, and H.~Heidari. (2024) {Red-Teaming for
+  Generative AI: Silver Bullet or Security Theater?} [Online]. Available:
+  \url{https://www.semanticscholar.org/paper/Red-Teaming-for-Generative-AI%3A-Silver-Bullet-or-Feffer-Sinha/4fda99880cdbf8f178f01eb4c8dbdae7f959ea94}
+\BIBentrySTDinterwordspacing
+
+\bibitem{Adriana2024_27}
+\BIBentryALTinterwordspacing
+A.~Placani. (2024) {Anthropomorphism in AI: hype and fallacy}. [Online].
+  Available:
+  \url{https://www.semanticscholar.org/paper/Anthropomorphism-in-AI%3A-hype-and-fallacy-Placani/19e60f81aed3c0e10757860cd31e54b1f374e337}
+\BIBentrySTDinterwordspacing
+
+\bibitem{Bojan2024_28}
+\BIBentryALTinterwordspacing
+B.~Obrenovic, X.~Gu, G.~Wang, D.~Godinic, and I.~J. Jakhongirov. (2024)
+  {Generative AI and human–robot interaction: implications and future agenda
+  for business, society and ethics}. [Online]. Available:
+  \url{https://www.semanticscholar.org/paper/Generative-AI-and-human%E2%80%93robot-interaction%3A-and-for-Obrenovic-Gu/cedb9896241e88bd72bc8582846b4e9c758af555}
+\BIBentrySTDinterwordspacing
+
+\bibitem{Rikard2024_29}
+\BIBentryALTinterwordspacing
+R.~Rosenbacke, Åsa Melhus, M.~Mckee, and D.~Stuckler. (2024) {How Explainable
+  Artificial Intelligence Can Increase or Decrease Clinicians’ Trust in AI
+  Applications in Health Care: Systematic Review}. [Online]. Available:
+  \url{https://www.semanticscholar.org/paper/How-Explainable-Artificial-Intelligence-Can-or-in-Rosenbacke-Melhus/d65f067e3472afeea839af229a513fea333896d5}
+\BIBentrySTDinterwordspacing
+
+\end{thebibliography}

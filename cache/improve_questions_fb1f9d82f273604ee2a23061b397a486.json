@@ -1,0 +1,24 @@
+{
+  "improved_questions": [
+    {
+      "original": "¿Qué efecto tiene la exposición a la Inteligencia Artificial en la infancia?",
+      "improved": "¿Cuál es el impacto de la exposición a la Inteligencia Artificial en el desarrollo cognitivo de los niños?",
+      "reasoning": "Se requiere una pregunta más específica que aborde el impacto en el desarrollo cognitivo, ya que la exposición a la IA puede tener efectos positivos o negativos en diferentes áreas.",
+      "keywords_extracted": [
+        "exposición a la IA",
+        "infancia",
+        "desarrollo cognitivo"
+      ],
+      "population": "niños",
+      "intervention": "exposición a la Inteligencia Artificial",
+      "comparison": null,
+      "outcome": "impacto en el desarrollo cognitivo",
+      "context": "entorno familiar y educativo"
+    }
+  ],
+  "general_suggestions": "Se sugiere que las preguntas de investigación se enfoquen en aspectos específicos del impacto de la IA en la infancia, como su efecto en la cognición, la motivación o la socialización.",
+  "suggested_secondary_questions": [
+    "¿Qué características de la exposición a la IA (duracion, frecuencia, tipo de contenido) tienen un impacto significativo en el desarrollo cognitivo de los niños?",
+    "¿Cuál es el papel de los padres y los educadores en la gestión de la exposición a la IA y su impacto en el desarrollo cognitivo de los niños?"
+  ]
+}

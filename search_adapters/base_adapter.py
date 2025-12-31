@@ -3,7 +3,7 @@ Base Search Adapter - Abstract interface for all search sources.
 """
 from abc import ABC, abstractmethod
 from typing import List, Optional, Dict, Any
-from schemas import Paper, SearchSource
+from app.schemas import Paper, SearchSource
 
 
 class SearchSourceAdapter(ABC):

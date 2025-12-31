@@ -1,8 +1,7 @@
 from typing import List, Dict, Any, Optional
 from pydantic import BaseModel, Field
-from pydantic_ai import Agent
-from pydantic_ai.models.openai import OpenAIModel
-from nim_client import NVIDIA_API_KEY, BASE_URL, MODELS
+from app.utils.pydantic_ai_shim import Agent, OpenAIModel, OpenAIProvider
+from nim_client import KEY_NEMOTRON, BASE_URL, MODELS
 import asyncio
 
 # --- Result Schemas ---
@@ -16,12 +15,10 @@ class QualityResult(BaseModel):
     total: int = Field(..., description="Sum of all scores")
     normalized: float = Field(..., description="Score normalized to 0.0-1.0")
 
-from pydantic_ai.providers.openai import OpenAIProvider
-
-# Initialize the PydanticAI Model for NVIDIA NIM
+# Initialize the (shim) OpenAI provider/model for NVIDIA NIM
 provider = OpenAIProvider(
     base_url=BASE_URL,
-    api_key=NVIDIA_API_KEY
+    api_key=KEY_NEMOTRON
 )
 
 model = OpenAIModel(

@@ -1,0 +1,44 @@
+{
+  "improved_questions": [
+    {
+      "original": "¿Cómo se utiliza la inteligencia artificial en la medicina?",
+      "improved": "¿Qué aplicaciones de la inteligencia artificial se han implementado en la práctica médica para mejorar los resultados de salud?",
+      "reasoning": "La pregunta original es demasiado general y no especifica el contexto o el tipo de resultados de salud. La versión mejorada busca identificar específicamente las aplicaciones de la IA en la medicina.",
+      "keywords_extracted": [
+        "inteligencia artificial",
+        "medicina",
+        "aplicaciones",
+        "práctica médica",
+        "resultados de salud"
+      ],
+      "population": "pacientes y profesionales de la salud",
+      "intervention": "implementación de la inteligencia artificial en la práctica médica",
+      "comparison": null,
+      "outcome": "mejora de los resultados de salud",
+      "context": "entorno clínico"
+    },
+    {
+      "original": "¿Qué beneficios tiene el uso de la inteligencia artificial en la atención médica?",
+      "improved": "¿Qué efectos positivos tiene la implementación de la inteligencia artificial en la atención médica sobre la eficiencia, la precisión y la satisfacción del paciente?",
+      "reasoning": "La pregunta original busca identificar los beneficios generales del uso de la IA en la atención médica. La versión mejorada busca identificar específicamente los efectos positivos sobre la eficiencia, la precisión y la satisfacción del paciente.",
+      "keywords_extracted": [
+        "beneficios",
+        "inteligencia artificial",
+        "atención médica",
+        "eficiencia",
+        "precisión",
+        "satisfacción del paciente"
+      ],
+      "population": "pacientes y profesionales de la salud",
+      "intervention": "implementación de la inteligencia artificial en la atención médica",
+      "comparison": null,
+      "outcome": "efectos positivos sobre la eficiencia, la precisión y la satisfacción del paciente",
+      "context": "entorno clínico"
+    }
+  ],
+  "general_suggestions": "Las preguntas de investigación deben ser específicas, claras y relevantes para la temática. Es importante definir claramente la población, la intervención, el resultado y el contexto para asegurar una búsqueda sistemática efectiva.",
+  "suggested_secondary_questions": [
+    "¿Cuáles son los desafíos y limitaciones de la implementación de la inteligencia artificial en la medicina?",
+    "¿Cómo se puede evaluar la efectividad de la inteligencia artificial en la mejora de los resultados de salud en la práctica médica?"
+  ]
+}

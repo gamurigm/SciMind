@@ -1,0 +1,24 @@
+{
+  "improved_questions": [
+    {
+      "original": "a",
+      "improved": "¿Qué tipos de inteligencia artificial (IA) están siendo utilizados en diferentes industrias y aplicaciones?",
+      "reasoning": "La pregunta original es demasiado vaga, por lo que se ha reformulado para incluir la definición de IA y el contexto de aplicación",
+      "keywords_extracted": [
+        "inteligencia artificial",
+        "industrias",
+        "aplicaciones"
+      ],
+      "population": "diferentes industrias y aplicaciones",
+      "intervention": "tipos de inteligencia artificial (IA)",
+      "comparison": null,
+      "outcome": "evaluación de diferentes tipos de IA",
+      "context": "industrias y aplicaciones diversas"
+    }
+  ],
+  "general_suggestions": "Para mejorar las preguntas de investigación, es recomendable incluir una definición clara de los conceptos clave, el contexto de aplicación y los resultados esperados",
+  "suggested_secondary_questions": [
+    "¿Cuáles son los beneficios y desventajas de utilizar IA en diferentes industrias y aplicaciones?",
+    "¿Cómo se están utilizando las diferentes tipos de IA en la resolución de problemas complejos?"
+  ]
+}

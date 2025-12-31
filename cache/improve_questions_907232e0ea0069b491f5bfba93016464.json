@@ -1,0 +1,41 @@
+{
+  "improved_questions": [
+    {
+      "original": "Cómo han transformado los LLMs el proceso de escritura científica?",
+      "improved": "¿En qué medida los modelos de lenguaje de aprendizaje profundo (LLMs) han modificado la práctica de la escritura científica en la comunidad académica?",
+      "reasoning": "Se debe agregar el contexto de la comunidad académica para delimitar el alcance de la investigación y enfatizar la importancia de la escritura científica en este entorno.",
+      "keywords_extracted": [
+        "LLMs",
+        "escritura científica",
+        "aprendizaje profundo",
+        "comunidad académica"
+      ],
+      "population": "La comunidad académica que utiliza modelos de lenguaje de aprendizaje profundo (LLMs)",
+      "intervention": "Los modelos de lenguaje de aprendizaje profundo (LLMs)",
+      "comparison": null,
+      "outcome": "La modificación del proceso de escritura científica",
+      "context": "La comunidad académica"
+    },
+    {
+      "original": "¿Cuáles son las principales limitaciones éticas reportadas?",
+      "improved": "¿Cuáles son las principales preocupaciones éticas asociadas con el uso de modelos de lenguaje de aprendizaje profundo (LLMs) en la investigación científica y la publicación de resultados?",
+      "reasoning": "Se debe enfatizar la importancia de la investigación ética y la publicación de resultados en la investigación científica, y agregar el contexto del uso de LLMs en este entorno.",
+      "keywords_extracted": [
+        "limitaciones éticas",
+        "modelos de lenguaje de aprendizaje profundo",
+        "investigación científica",
+        "publicación de resultados"
+      ],
+      "population": "La comunidad académica que utiliza modelos de lenguaje de aprendizaje profundo (LLMs)",
+      "intervention": "Los modelos de lenguaje de aprendizaje profundo (LLMs)",
+      "comparison": null,
+      "outcome": "Las preocupaciones éticas asociadas con el uso de LLMs",
+      "context": "La investigación científica y la publicación de resultados"
+    }
+  ],
+  "general_suggestions": "Se recomienda realizar una búsqueda sistemática de la literatura para identificar los artículos y estudios que se centren en la investigación de la escritura científica y la ética en la comunidad académica que utiliza LLMs.",
+  "suggested_secondary_questions": [
+    "¿Cómo han afectado los LLMs la confiabilidad y la replicabilidad de los resultados en la investigación científica?",
+    "¿Cuáles son las implicaciones éticas del uso de LLMs en la publicación de resultados en la investigación científica?"
+  ]
+}

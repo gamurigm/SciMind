@@ -5,7 +5,7 @@ import os
 from typing import List, Optional
 from serpapi import GoogleSearch
 from search_adapters.base_adapter import SearchSourceAdapter
-from schemas import Paper, SearchSource, PaperStatus
+from app.schemas import Paper, SearchSource, PaperStatus
 import uuid
 
 class GoogleScholarAdapter(SearchSourceAdapter):

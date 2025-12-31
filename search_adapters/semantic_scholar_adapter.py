@@ -13,7 +13,7 @@ from selenium.webdriver.support import expected_conditions as EC
 from webdriver_manager.chrome import ChromeDriverManager
 
 from search_adapters.base_adapter import SearchSourceAdapter
-from schemas import Paper, SearchSource, PaperStatus
+from app.schemas import Paper, SearchSource, PaperStatus
 
 logger = logging.getLogger("scimind")
 

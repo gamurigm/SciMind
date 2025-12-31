@@ -2,7 +2,14 @@ from nim_client import get_async_client, MODELS
 import asyncio
 import os
 import datetime
+import shutil
+import re
 from typing import Any
+from app.services.latex_service import generate_and_compile_pdf, sanitize_markdown_to_latex
+from app.services.visualization_service import VisualizationService
+from app.services.title_service import generate_enhanced_title, get_previous_titles_from_session
+from app.schemas import DocumentArtifact
+import pandas as pd
 
 async def writer_node(state: Any):
     print("--- Writer Agent: Drafting Comprehensive SLR (Async) ---")
@@ -18,9 +25,55 @@ async def writer_node(state: Any):
     query = get_val(state, "query", "")
     protocol = get_val(state, "protocol", None)
     prisma = get_val(state, "prisma", None)
-    session_id = get_val(state, "graph_session_id") or get_val(state, "graph_session_id", "latest_review")
+    session_id = get_val(state, "graph_session_id") or get_val(state, "session_id", "latest_review")
     sub_questions = get_val(state, "sub_questions", [])
+    existing_documents = get_val(state, "documents", [])
+    
+    new_documents = []
 
+    # 1.1 GENERATE VISUALIZATIONS (Restricted to Yearly Trend only)
+    print(f"--- Generating Visualizations for session: {session_id} ---")
+    viz_service = VisualizationService()
+    
+    # Normalize papers to dict for visualization service
+    def paper_to_dict(p):
+        if isinstance(p, dict): return p
+        if hasattr(p, "model_dump"): return p.model_dump()
+        if hasattr(p, "dict"): return p.dict()
+        return {}
+    
+    all_papers_dict = [paper_to_dict(p) for p in all_papers]
+    
+    # We use identify/screening/included counts from prisma if available
+    prisma_data = {}
+    if prisma:
+        if hasattr(prisma, "model_dump"): prisma_data = prisma.model_dump()
+        elif hasattr(prisma, "dict"): prisma_data = prisma.dict()
+        elif isinstance(prisma, dict): prisma_data = prisma
+    
+    # Generate Only Yearly Trend
+    viz_results = {}
+    try:
+        yearly_path = viz_service.plot_yearly_trend(viz_service._ensure_dir(session_id), pd.DataFrame(all_papers_dict))
+        if yearly_path:
+            viz_results["yearly_trend"] = yearly_path
+    except Exception as e:
+        print(f"Error generating yearly trend: {e}")
+    
+    # Copy images to template directory for LaTeX
+    template_dir = os.path.join(os.getcwd(), "Latex_IEEE_template")
+    viz_files = []
+    
+    # Process only the yearly trend
+    if "yearly_trend" in viz_results and viz_results["yearly_trend"]:
+        try:
+            path = viz_results["yearly_trend"]
+            target = os.path.join(template_dir, os.path.basename(path))
+            shutil.copy(path, target)
+            viz_files.append(os.path.basename(path))
+        except Exception as e:
+            print(f"Warning: Failed to copy yearly_trend: {e}")
+    
     # 2. PROTOCOL & CRITERIA EXTRACTION
     if protocol is None:
         protocol_dict = {}
@@ -54,13 +107,15 @@ async def writer_node(state: Any):
     sources = protocol_dict.get("active_sources", ["ArXiv", "Semantic Scholar"])
     
     # 3. PAPERS PROCESSING
-    def paper_to_dict(p):
+    # Define paper_to_dict again if needed by scope (it was inside the viz block before, better to keep it accessible or avoid scoping issues)
+    # Re-using the same function from earlier block if Python scope allows, but re-defining to be safe in this large function
+    def paper_to_dict_safe(p):
         if isinstance(p, dict): return p
         if hasattr(p, "model_dump"): return p.model_dump()
         if hasattr(p, "dict"): return p.dict()
         return {}
 
-    all_papers_dict = [paper_to_dict(p) for p in all_papers]
+    all_papers_dict = [paper_to_dict_safe(p) for p in all_papers]
     approved_papers = [p for p in all_papers_dict if p.get("status") == "approved"]
     
     if not approved_papers:
@@ -70,12 +125,23 @@ async def writer_node(state: Any):
             "current_step": "complete"
         }
     
-    client = get_async_client()
+    client = get_async_client("writing")
     model = MODELS["writing"]
     
-    # Prepare References String
+    # Helper function to extract paper ID
+    def get_paper_id(paper):
+        """Extract ID from paper object (dict or object with id attribute)."""
+        if hasattr(paper, "id"):
+            return paper.id
+        if isinstance(paper, dict):
+            return paper.get("id")
+        return str(id(paper))
+
+    # Prepare Citation Map and References String
+    paper_id_to_citation = {get_paper_id(p): f"[{i+1}]" for i, p in enumerate(approved_papers)}
+    
     references_list = []
-    for p in approved_papers:
+    for i, p in enumerate(approved_papers):
         authors = p.get("authors", [])
         authors_str = ", ".join(authors) if isinstance(authors, list) else str(authors)
         year = p.get("year") or "n.d."
@@ -84,15 +150,17 @@ async def writer_node(state: Any):
         src_raw = p.get("source", "ArXiv")
         source = str(src_raw).split('.')[-1].capitalize() if '.' in str(src_raw) else str(src_raw).capitalize()
         url = p.get("url", "")
-        references_list.append(f"- {authors_str} ({year}). *{title}*. {source}. [Link]({url})")
+        references_list.append(f"{i+1}. {authors_str} ({year}). *{title}*. {source}. [Link]({url})")
     references_text = "\n".join(references_list)
 
     # Prepare Context for AI
     papers_context = ""
     for p in approved_papers:
+        p_id = get_paper_id(p)
+        citation = paper_id_to_citation.get(p_id, "[?]")
         authors = p.get("authors", [])
         authors_str = ", ".join(authors) if isinstance(authors, list) else str(authors)
-        papers_context += f"PAPER ID: {p.get('id')}\nTitle: {p.get('title')}\nAuthors: {authors_str}\nYear: {p.get('year')}\nAbstract: {p.get('abstract')}\nContent Snippet: {str(p.get('content', ''))[:1000]}\n\n"
+        papers_context += f"CITACION: {citation} (ID: {p_id})\nTitle: {p.get('title')}\nAuthors: {authors_str}\nYear: {p.get('year')}\nAbstract: {p.get('abstract')}\nContent Snippet: {str(p.get('content', ''))[:1000]}\n\n"
 
     # 4. STATISTICAL ANALYSIS
     stats_data = {"years": {}, "sources": {}, "quality_scores": [], "total_approved": len(approved_papers)}
@@ -140,15 +208,22 @@ async def writer_node(state: Any):
         elif hasattr(prisma, "dict"): p_dict = prisma.dict()
         else: p_dict = prisma if isinstance(prisma, dict) else {}
         
-        for s in ["identification", "screening", "excluded_screening", "eligibility", "excluded_eligibility", "included"]:
+        for s in ["identification", "duplicates_removed", "screening", "excluded_screening", "eligibility", "excluded_eligibility", "included"]:
             stage_data = p_dict.get(s, {})
             name = stage_data.get("name", s.capitalize()) if isinstance(stage_data, dict) else s.capitalize()
             count = stage_data.get("count", 0) if isinstance(stage_data, dict) else 0
             prisma_table += f"| {name} | {count} |\n"
             prisma_counts[s] = count
+            
+    # PRISMA Mermaid Diagram using pydantic-graph
+    # Import the service that uses pydantic-graph structure
+    from app.services.prisma_graph_service import generate_prisma_mermaid
+    
+    # Generate Mermaid diagram using pydantic-graph structure
+    # The graph structure ensures the diagram matches the logical PRISMA flow
+    mermaid_prisma = generate_prisma_mermaid(prisma_counts)
 
-    # PRISMA Mermaid Diagram (More attractive with subgraphs and colors)
-    mermaid_prisma = "```mermaid\nflowchart TD\n"
+    # Extract PRISMA counts for TikZ diagram (same as in prisma_graph_service)
     id_count = prisma_counts.get("identification", 0)
     dup_count = prisma_counts.get("duplicates_removed", 0)
     screen_count = prisma_counts.get("screening", 0)
@@ -156,36 +231,9 @@ async def writer_node(state: Any):
     elig_count = prisma_counts.get("eligibility", 0)
     excl_elig = prisma_counts.get("excluded_eligibility", 0)
     inc_count = prisma_counts.get("included", 0)
-
-    mermaid_prisma += "    subgraph Identification\n"
-    mermaid_prisma += f'        A["Records identified from databases\\n(n = {id_count})"]\n'
-    mermaid_prisma += "    end\n\n"
     
-    mermaid_prisma += "    subgraph Screening\n"
-    mermaid_prisma += f'        B["Records after duplicates removed\\n(n = {id_count - dup_count})"] --> C["Records screened\\n(n = {screen_count})"]\n'
-    mermaid_prisma += f'        C --> D["Records excluded\\n(n = {excl_screen})"]\n'
-    mermaid_prisma += "    end\n\n"
-    
-    mermaid_prisma += "    subgraph Eligibility\n"
-    mermaid_prisma += f'        C --> E["Full-text articles assessed for eligibility\\n(n = {elig_count})"]\n'
-    mermaid_prisma += f'        E --> F["Full-text articles excluded\\n(n = {excl_elig})"]\n'
-    mermaid_prisma += "    end\n\n"
-    
-    mermaid_prisma += "    subgraph Included\n"
-    mermaid_prisma += f'        E --> G["Studies included in qualitative synthesis\\n(n = {inc_count})"]\n'
-    mermaid_prisma += "    end\n\n"
-
-    mermaid_prisma += "    A --> B\n"
-    mermaid_prisma += "    style A fill:#e1f5fe,stroke:#01579b\n"
-    mermaid_prisma += "    style G fill:#e8f5e9,stroke:#2e7d32,stroke-width:2px\n"
-    mermaid_prisma += "    style D fill:#ffebee,stroke:#c62828\n"
-    mermaid_prisma += "    style D fill:#ffebee,stroke:#c62828\n"
-    mermaid_prisma += "    style F fill:#ffebee,stroke:#c62828\n"
-    mermaid_prisma += "```"
-
     # TikZ PRISMA Diagram for LaTeX
     tikz_prisma = r"""
-\begin{center}
 \begin{tikzpicture}[node distance=1.2cm, auto,
     block/.style={rectangle, draw, fill=blue!10, text width=6cm, text centered, rounded corners, minimum height=3em, font=\small},
     excl/.style={rectangle, draw, fill=red!5, text width=4cm, text centered, rounded corners, minimum height=3em, font=\footnotesize},
@@ -207,27 +255,10 @@ async def writer_node(state: Any):
     \path [line] (elig) -- (excl_elig);
     \path [line] (elig) -- (inc);
 \end{tikzpicture}
-\end{center}
 """
 
-    # 4. STATISTICAL ANALYSIS (Refined)
-    stats_data = {"years": {}, "sources": {}, "quality_scores": [], "total_approved": len(approved_papers)}
-    for p in approved_papers:
-        y = str(p.get("year", "Unknown"))
-        stats_data["years"][y] = stats_data["years"].get(y, 0) + 1
-        src_raw = p.get("source", "Unknown")
-        s = str(src_raw).split('.')[-1].capitalize() if '.' in str(src_raw) else str(src_raw).capitalize()
-        stats_data["sources"][s] = stats_data["sources"].get(s, 0) + 1
-        q = p.get("quality", {})
-        if isinstance(q, dict):
-            if q.get("normalized_score") is not None:
-                stats_data["quality_scores"].append(q.get("normalized_score"))
-        elif hasattr(q, "normalized_score"):
-            stats_data["quality_scores"].append(q.normalized_score)
-
-    avg_quality = (sum(stats_data["quality_scores"]) / len(stats_data["quality_scores"])) if stats_data["quality_scores"] else 0
-    
     # 5. ASYNC SECTION GENERATION
+    # Note: stats_data and avg_quality are already computed above (lines 154-171)
     sections = ["Abstract", "Introduction", "Methodology", "Statistical Analysis", "Results: Thematic Synthesis", "Discussion: Research Gaps and Implications", "Conclusion"]
     draft = {}
 
@@ -244,85 +275,112 @@ async def writer_node(state: Any):
         instr_item = {
             "Abstract": f"Abstract for '{query}'. Total papers: {stats_data['total_approved']}.",
             "Introduction": f"Introduction for '{query}'. RQs: {research_questions}.",
-            "Methodology": f"Methodology details. Citation of PRISMA Flow Diagram (Fig 1).",
+            "Methodology": f"Methodology details. Review process followed PRISMA guidelines.",
             "Statistical Analysis": f"""Discuss the following metrics for '{query}':
 1. Publication Year Distribution.
 2. Source/Database Distribution.
 3. Quality Assessment Summary - Discuss Min, Max, and Avg ({avg_quality:.2f}).
-4. Thematic Distribution: Mention the main research themes found in the 48 papers.""",
+4. Thematic Distribution: Mention the main research themes found in the {len(approved_papers)} papers.""",
             "Results: Thematic Synthesis": "Deep thematic synthesis. Group findings into categories. Use 'Author (Year)' citations.",
             "Discussion: Research Gaps and Implications": "Critical discussion of gaps, future directions, and threats to validity.",
             "Conclusion": "Final summary and verdict of the SLR."
         }.get(name)
         
-        prompt = f"Role: Senior Researcher. Task: Write {name} for SLR '{query}'. Source data: {papers_context}. Instructions: {instr_item}. Constraints: No headers, no hallucination, academic style, Spanish language."
-        
-        # Try primary model
-        for model_key in ["writing", "screening", "thinking"]:
-            current_model = MODELS[model_key]
-            try:
-                resp = await client.chat.completions.create(model=current_model, messages=[{"role": "user", "content": prompt}], timeout=15, temperature=0.1)
-                return name, resp.choices[0].message.content.strip()
-            except Exception:
-                await asyncio.sleep(0.5)
-        # Hard Fallback
-        return name, f"Debido a una inestabilidad técnica, esta sección se presenta como un resumen automático. El estudio sobre '{query}' analiza {len(approved_papers)} artículos aprobados."
+        prompt = f"""
+Role: Senior Research Writer. 
+Task: Write {name} for SLR '{query}'. 
+Source data: {papers_context}
 
-    # 5.1 Generate Contribution Table rows programmatically (Batched for robustness)
+IMPORTANT: 
+
+1. DO NOT use raw IDs like "PAPERID:xxx".
+2. Write in academic professional SPANISH.
+3. Instructions: {instr_item}
+4. Constraints: No headers, no hallucination.
+"""
+        
+        # Parallel-friendly client calls
+        # User requested Llama. We use 70b (faster) then 405b (default)
+        priority_models = ["meta/llama-3.1-70b-instruct", MODELS["writing"]]
+        
+        for current_model in priority_models:
+            try:
+                # Reduced timeout and better retry for parallelism -> Increased for robust long generation
+                resp = await client.chat.completions.create(
+                    model=current_model, 
+                    messages=[{"role": "user", "content": prompt}], 
+                    timeout=180, # Increased to 180s to prevent timeouts on long sections (Conclusion, etc.)
+                    temperature=0.2
+                )
+                text = resp.choices[0].message.content.strip()
+                # Final cleanup: Replace any missed PAPERID markers
+                for p_id, cite in paper_id_to_citation.items():
+                    text = text.replace(f"PAPERID:{p_id}", cite)
+                    text = text.replace(f"ID:{p_id}", cite)
+                    text = text.replace(p_id, cite)
+                return name, text
+            except Exception as e:
+                print(f"Error in {name} with {current_model}: {e}")
+                # Wait briefly before retry
+                await asyncio.sleep(1)
+        # Hard Fallback
+        return name, f"Debido a una inestabilidad técnica (Timeout/Error API), esta sección se presenta como un resumen automático. El estudio sobre '{query}' analiza {len(approved_papers)} artículos aprobados."
+
+    # 5.1 Generate Contribution Table rows programmatically (Parallel Batches)
     async def get_contributions():
-        print(f"--- Generating Contributions for {len(approved_papers)} papers in batches ---")
+        print(f"--- Generating Contributions for {len(approved_papers)} papers in parallel batches ---")
         batch_size = 5
         all_items = {}
         
-        def get_id(paper):
-            if hasattr(paper, "id"): return paper.id
-            if isinstance(paper, dict): return paper.get("id")
-            return str(id(paper))
-
-        for i in range(0, len(approved_papers), batch_size):
-            batch = approved_papers[i:i+batch_size]
-            batch_context = "\n".join([f"- ID: {get_id(p)} | Title: {p.title if hasattr(p, 'title') else p.get('title')} | Abstract: {p.abstract[:200] if hasattr(p, 'abstract') else p.get('abstract', '')[:200]}" for p in batch])
+        async def process_batch(batch_index, batch_papers):
+            batch_context = "\n".join([f"- ID: {get_paper_id(p)} | Title: {p.title if hasattr(p, 'title') else p.get('title')} | Abstract: {p.abstract[:200] if hasattr(p, 'abstract') else p.get('abstract', '')[:200]}" for p in batch_papers])
+            prompt = f"Role: Senior Researcher. Task: For each of these {len(batch_papers)} papers, write a 1-sentence 'Aporte' (key contribution) in Spanish. Return ONLY a JSON object with key 'papers' as a list: [{{\"id\": \"...\", \"aporte\": \"...\"}}].\n\nContext:\n{batch_context}"
             
-            prompt = f"Role: Senior Researcher. Task: For each of these {len(batch)} papers, write a 1-sentence 'Aporte' (key contribution) in Spanish. Return ONLY a JSON object with key 'papers' as a list: [{{\"id\": \"...\", \"aporte\": \"...\"}}].\n\nContext:\n{batch_context}"
-            
-            success = False
             for model_key in ["screening", "writing"]:
                 try:
-                    resp = await client.chat.completions.create(model=MODELS[model_key], messages=[{"role": "user", "content": prompt}], response_format={"type": "json_object"}, timeout=15, temperature=0.1)
+                    resp = await client.chat.completions.create(model=MODELS[model_key], messages=[{"role": "user", "content": prompt}], response_format={"type": "json_object"}, timeout=20, temperature=0.1)
                     import json
                     data = json.loads(resp.choices[0].message.content)
                     items = data.get("papers") or data.get("contributions") or list(data.values())[0]
+                    
+                    batch_results = {}
                     for item in items:
-                        all_items[item.get("id")] = item.get("aporte")
-                    success = True
-                    break
+                        batch_results[item.get("id")] = item.get("aporte")
+                    return batch_results
                 except Exception as e:
                     continue
             
-            if not success:
-                print(f"!!! Batch {i//batch_size} FAILED to generate via API. Using local fallback (Abstract).")
-                for p in batch:
-                    p_id = get_id(p)
-                    abs_val = p.abstract if hasattr(p, "abstract") else p.get("abstract", "")
-                    title_val = p.title if hasattr(p, "title") else p.get("title", "")
-                    if abs_val and "Summary from previous" not in abs_val and len(abs_val) > 50:
-                        all_items[p_id] = f"(Resumen): {abs_val[:300]}..."
-                    else:
-                        all_items[p_id] = f"Resumen ejecutivo: {title_val}. El estudio aporta soluciones técnicas avanzadas para la detección de amenazas."
+            # Fallback for this batch
+            fallback_results = {}
+            print(f"!!! Batch {batch_index} FAILED to generate via API. Using local fallback.")
+            for p in batch_papers:
+                p_id = get_paper_id(p)
+                abs_val = p.abstract if hasattr(p, "abstract") else p.get("abstract", "")
+                title_val = p.title if hasattr(p, "title") else p.get("title", "")
+                fallback_results[p_id] = f"(Resumen): {abs_val[:300]}..." if abs_val else f"Estudio sobre: {title_val}"
+            return fallback_results
+
+        tasks = []
+        for i in range(0, len(approved_papers), batch_size):
+            batch = approved_papers[i:i+batch_size]
+            tasks.append(process_batch(i//batch_size, batch))
+        
+        results = await asyncio.gather(*tasks)
+        for res in results:
+            all_items.update(res)
+            
         return all_items
 
     results = await asyncio.gather(*[write_section(s) for s in sections])
     for n, c in results: draft[n] = c
     
     paper_contributions = await get_contributions()
-    import re
 
     float_stats = {k: {sk: float(sv) for sk, sv in v.items()} for k, v in stats_data.items() if isinstance(v, dict)}
     
     def sanitize_latex(text):
         if not text: return ""
-        # UTF-8 handles accents. Escape only LaTeX structural characters.
-        # Order matters: replace backslash first if we wanted to escape it, but we avoid it.
+        # Escape only LaTeX structural characters.
         chars = [
             ('&', r'\&'), ('$', r'\$'), ('%', r'\%'), ('_', r'\_'), 
             ('#', r'\#'), ('{', r'\{'), ('}', r'\}'), ('~', r'\textasciitilde{}')
@@ -369,13 +427,21 @@ async def writer_node(state: Any):
     for s, c in sorted(stats_data["sources"].items()):
         sources_rows += f"{s} & {c} & {(c/len(approved_papers)*100):.1f}\\% \\\\ \\hline\n"
 
-    quality_latex = r"""\begin{table}[h]
+    # LaTeX Charts (Only Yearly Trend + TikZ PRISMA)
+    visualization_content = r"""
+\begin{table}[h]
 \centering
 \caption{Distribución por Año de Publicación.}
 \begin{tabular}{|c|c|c|}
 \hline \textbf{Año} & \textbf{Cantidad} & \textbf{Porcentaje} \\ \hline
 """ + years_rows + r"""\end{tabular}
 \end{table}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.8\linewidth]{yearly_trend.png}
+\caption{Tendencia de publicación acumulada por año.}
+\end{figure}
 
 \begin{table}[h]
 \centering
@@ -388,10 +454,6 @@ async def writer_node(state: Any):
 
     # Build Contribution Table
     table_rows = ""
-    def get_id(paper):
-        if hasattr(paper, "id"): return paper.id
-        if isinstance(paper, dict): return paper.get("id")
-        return ""
 
     for i, p in enumerate(approved_papers):
         num = i + 1
@@ -402,7 +464,7 @@ async def writer_node(state: Any):
         else:
             autores = sanitize_latex(str(autores_raw))
         year = p.year if hasattr(p, "year") else p.get("year", "")
-        p_id = get_id(p)
+        p_id = get_paper_id(p)
         aporte = sanitize_latex(paper_contributions.get(p_id, "Error en procesamiento de aporte."))
         table_rows += f"{num} & {titulo} & {autores} & {year} & {aporte} \\\\ \\hline\n"
 
@@ -420,6 +482,7 @@ async def writer_node(state: Any):
 \hline \multicolumn{5}{|r|}{{Sigue en la siguiente página...}} \\ \hline
 \endfoot
 \hline \endlastfoot
+\hline
 """ + table_rows + r"\end{longtable}" + "\n\\endgroup"
 
     latex_content = r"""
@@ -430,65 +493,101 @@ async def writer_node(state: Any):
 \section{Introducción}
 """ + latex_draft.get("Introduction", "") + r"""
 \section{Metodología}
-""" + latex_draft.get("Methodology", "") + r"""
+""" + latex_draft.get("Metodología", latex_draft.get("Methodology", "")) + r"""
 \begin{figure*}[t]
+\centering
 """ + tikz_prisma + r"""
-\caption{Diagrama de flujo PRISMA.} \label{fig:prisma}
+\caption{Diagrama de flujo PRISMA de selección de estudios (TikZ Render).} \label{fig:prisma}
 \end{figure*}
 \section{Resultados}
 \subsection{Análisis Estadístico}
-""" + quality_latex + "\n" + latex_draft.get("Statistical Analysis", "") + r"""
+""" + visualization_content + "\n" + latex_draft.get("Análisis estadístico", latex_draft.get("Statistical Analysis", "")) + r"""
 \subsection{Síntesis Temática}
-""" + latex_draft.get("Results: Thematic Synthesis", "") + r"""
+""" + latex_draft.get("Resultados: Síntesis temática", latex_draft.get("Results: Thematic Synthesis", "")) + r"""
 \section{Discusión}
-""" + latex_draft.get("Discussion: Research Gaps and Implications", "") + r"""
+""" + latex_draft.get("Discusión: Brechas de investigación e implicaciones", latex_draft.get("Discussion: Research Gaps and Implications", "")) + r"""
 \clearpage \onecolumn
 \section{Tabla de Contribuciones}
 """ + latex_contribution_table + r"""
 \clearpage \twocolumn \section{Conclusión}
-""" + latex_draft.get("Conclusion", "") + r"""
+""" + latex_draft.get("Conclusión", latex_draft.get("Conclusion", "")) + r"""
 """
 
     # 6. ASSEMBLE & SAVE
     final_report_md = f"# SLR: {query}\n\n**Date:** {datetime.datetime.now().strftime('%Y-%m-%d')}\n**Session:** {session_id}\n\n"
-    for s in sections: 
-        final_report_md += f"## {s}\n\n{draft.get(s, '')}\n\n"
     
+    # Insert PRISMA Mermaid right after headers or Introduction/Methodology
+    # But usually MD follows linear structure. We'll append it where Methodology is.
+    
+    for s in sections:
+        final_report_md += f"## {s}\n\n{draft.get(s, '')}\n\n"
+        if s == "Methodology":
+             final_report_md += "### PRISMA Flow Diagram\n\n" + mermaid_prisma + "\n\n"
+
     # Add references to markdown
     final_report_md += md_references
 
     try:
-        base_dir = os.path.join(os.getcwd(), "Latex_IEEE_template")
-        os.makedirs(base_dir, exist_ok=True)
-        with open(os.path.join(base_dir, "SLR_Content.tex"), "w", encoding="utf-8") as f: f.write(latex_content)
-        with open(os.path.join(base_dir, "Bibliography.bib"), "w", encoding="utf-8") as f: f.write(bib_content)
+        # Generate enhanced title using AI
+        research_topic = protocol_dict.get("research_topic", query or "Systematic Literature Review")
         
+        # Get previous titles from existing documents to avoid duplication
+        state_dict = state if isinstance(state, dict) else state.model_dump() if hasattr(state, "model_dump") else {}
+        previous_titles = get_previous_titles_from_session(state_dict)
+        
+        print(f"--- Generating enhanced title for session: {session_id} ---")
+        title_result = await generate_enhanced_title(
+            research_topic=research_topic,
+            research_questions=research_questions,
+            previous_titles=previous_titles,
+            session_id=session_id
+        )
+        
+        enhanced_title = title_result.get("title", query or "SLR Report")
+        print(f"--- Generated title: {enhanced_title} ---")
+        if title_result.get("reasoning"):
+            print(f"--- Title reasoning: {title_result.get('reasoning')} ---")
+        
+        # Use Latex service to write template files and compile
         os.makedirs("outputs", exist_ok=True)
         fname_md = f"SLR_Report_{session_id}_{datetime.datetime.now().strftime('%H%M%S')}.md"
-        with open(os.path.join("outputs", fname_md), "w", encoding="utf-8") as f: f.write(final_report_md)
+        md_path = os.path.join("outputs", fname_md)
+        with open(md_path, "w", encoding="utf-8") as f: f.write(final_report_md)
         
-        import subprocess
-        print(f"--- Compiling PDF ---")
-        now_ts = datetime.datetime.now().strftime('%H%M%S')
-        job_name = f"SLR_Final_{now_ts}"
-        main_tex = "MTT_IEEE_Final.tex"
-        
-        subprocess.run(["pdflatex", f"-jobname={job_name}", "-interaction=nonstopmode", main_tex], cwd=base_dir, capture_output=True)
-        subprocess.run(["bibtex", job_name], cwd=base_dir, capture_output=True)
-        subprocess.run(["pdflatex", f"-jobname={job_name}", "-interaction=nonstopmode", main_tex], cwd=base_dir, capture_output=True)
-        subprocess.run(["pdflatex", f"-jobname={job_name}", "-interaction=nonstopmode", main_tex], cwd=base_dir, capture_output=True)
-        
-        generated_pdf = os.path.join(base_dir, f"{job_name}.pdf")
-        if os.path.exists(generated_pdf):
-            target_pdf = os.path.join("outputs", fname_md.replace(".md", ".pdf"))
-            import shutil
-            shutil.copy(generated_pdf, target_pdf)
-            print(f"--- PDF Success: {target_pdf} ---")
+        # Track MD document
+        new_documents.append(DocumentArtifact(
+            id=f"doc_md_{datetime.datetime.now().strftime('%H%M%S')}",
+            type="markdown",
+            title=f"SLR Report (Markdown) - {enhanced_title}",
+            path=md_path,
+            created_at=datetime.datetime.now().isoformat()
+        ))
+
+        # Use original latex_content directly as it is already LaTeX-ready
+        latex_content_conv = latex_content
+
+        res = generate_and_compile_pdf(session_id=session_id or "session", title=enhanced_title, author="SciMind SLR Generator", latex_content=latex_content_conv, bib_content=bib_content)
+        if res.get("status") == "ok":
+            print(f"--- PDF Success: {res.get('pdf')} ---")
+            # Track PDF document
+            new_documents.append(DocumentArtifact(
+                id=f"doc_pdf_{datetime.datetime.now().strftime('%H%M%S')}",
+                type="pdf",
+                title=f"SLR Report (PDF) - {enhanced_title}",
+                path=res.get("pdf"),
+                created_at=datetime.datetime.now().isoformat()
+            ))
         else:
-            print(f"--- PDF Failed to generate: {job_name}.pdf ---")
+            print("--- PDF generation failed via LatexService ---")
     except Exception as e: 
         print(f"Save error: {e}")
         import traceback
         traceback.print_exc()
 
-    return {"draft_sections": draft, "result_synthesis": final_report_md, "pdf_status": "generated", "current_step": "complete"}
+    return {
+        "draft_sections": draft, 
+        "result_synthesis": final_report_md, 
+        "pdf_status": "generated", 
+        "current_step": "complete",
+        "documents": existing_documents + new_documents
+    }

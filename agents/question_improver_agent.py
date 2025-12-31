@@ -8,6 +8,7 @@ from typing import List, Optional
 import os
 import json
 from pathlib import Path
+from utils.cache_manager import get_cached, save_to_cache
 
 # Load .env from the SciMind directory
 env_path = Path(__file__).parent.parent / ".env"
@@ -50,14 +51,10 @@ class QuestionImprovementResult(BaseModel):
 # NVIDIA NIM Client
 # =============================================================================
 
-NVIDIA_BASE_URL = os.getenv("NVIDIA_BASE_URL", "https://integrate.api.nvidia.com/v1")
-NVIDIA_API_KEY = os.getenv("NVIDIA_API_KEY", "")
-
 # Create async client
-async_client = AsyncOpenAI(
-    base_url=NVIDIA_BASE_URL,
-    api_key=NVIDIA_API_KEY,
-)
+from nim_client import get_async_client, MODELS
+async_client = get_async_client("screening")
+MODEL_NAME = MODELS["screening"]
 
 SYSTEM_PROMPT = """You are an expert in scientific research methodology and Systematic Literature Reviews (SLR).
 
@@ -106,6 +103,13 @@ async def improve_questions(
     Returns:
         QuestionImprovementResult with improved questions
     """
+    # Check Cache
+    cache_input = {"topic": research_topic, "questions": questions}
+    cached_data = get_cached("improve_questions", cache_input)
+    if cached_data:
+        print("[CACHE] Using cached improved questions.")
+        return QuestionImprovementResult(**cached_data)
+
     user_prompt = f"""Tema de Investigacion: "{research_topic}"
 
 Preguntas de investigacion actuales:
@@ -116,13 +120,13 @@ Responde SOLO con JSON valido."""
 
     try:
         response = await async_client.chat.completions.create(
-            model="nvidia/nemotron-3-nano-30b-a3b",
+            model=MODEL_NAME,
             messages=[
                 {"role": "system", "content": SYSTEM_PROMPT},
                 {"role": "user", "content": user_prompt}
             ],
             temperature=0.7,
-            max_tokens=4096,
+            max_tokens=1024,
         )
         
         content = response.choices[0].message.content
@@ -146,24 +150,12 @@ Responde SOLO con JSON valido."""
         # Parse JSON
         data = json.loads(content)
         
-        # Ensure required fields exist
-        if "improved_questions" not in data:
-            # Try to construct from what we have
-            data = {
-                "improved_questions": [
-                    {
-                        "original": q,
-                        "improved": q,
-                        "reasoning": "No se pudo procesar",
-                        "keywords_extracted": []
-                    }
-                    for q in questions
-                ],
-                "general_suggestions": "",
-                "suggested_secondary_questions": []
-            }
+        result = QuestionImprovementResult(**data)
         
-        return QuestionImprovementResult(**data)
+        # Save to Cache
+        save_to_cache("improve_questions", cache_input, result)
+        
+        return result
         
     except json.JSONDecodeError as e:
         print(f"JSON parse error: {e}")

@@ -1,0 +1,56 @@
+{
+  "improved_questions": [
+    {
+      "original": "¿Cuál es la efectividad de los métodos de cifrado avanzados en la detección de malware?",
+      "improved": "¿Cuál es la efectividad de los métodos de cifrado avanzados en la detección de malware en comparación con los métodos tradicionales?",
+      "reasoning": "La pregunta original no especifica la comparativa, por lo que se ha agregado para mejorar la claridad y el alcance del estudio.",
+      "keywords_extracted": [
+        "cifrado",
+        "deteción de malware",
+        "metodos avanzados"
+      ],
+      "population": "sistemas de información y redes de computadoras",
+      "intervention": "métodos de cifrado avanzados",
+      "comparison": "métodos tradicionales de detección de malware",
+      "outcome": "efectividad en la detección de malware",
+      "context": "sistemas de información y redes de computadoras"
+    },
+    {
+      "original": "¿Cómo se pueden mejorar los métodos de análisis forense en redes de computadoras?",
+      "improved": "¿Cómo se pueden mejorar los métodos de análisis forense en redes de computadoras utilizando herramientas de cifrado y detección de malware?",
+      "reasoning": "Se ha agregado el contexto de herramientas de cifrado y detección de malware para mejorar la especificidad y el alcance del estudio.",
+      "keywords_extracted": [
+        "análisis forense",
+        "redes de computadoras",
+        "herramientas de cifrado",
+        "detección de malware"
+      ],
+      "population": "especialistas en análisis forense y seguridad de redes",
+      "intervention": "herramientas de cifrado y detección de malware",
+      "comparison": null,
+      "outcome": "mejora en los métodos de análisis forense",
+      "context": "redes de computadoras y seguridad"
+    },
+    {
+      "original": "¿Qué impacto tiene la criptografía en la detección de malware?",
+      "improved": "¿Qué impacto tiene la criptografía en la detección de malware en términos de eficiencia y precisión?",
+      "reasoning": "Se ha agregado la especificación de eficiencia y precisión para mejorar la claridad y el alcance del estudio.",
+      "keywords_extracted": [
+        "criptografía",
+        "detección de malware",
+        "eficiencia",
+        "precisión"
+      ],
+      "population": "sistemas de información y redes de computadoras",
+      "intervention": "criptografía",
+      "comparison": null,
+      "outcome": "impacto en la detección de malware",
+      "context": "sistemas de información y redes de computadoras"
+    }
+  ],
+  "general_suggestions": "Las preguntas de investigación deben ser claras, específicas y relevantes. Es importante especificar la población, la intervención, la comparativa y el resultado esperado. Se recomienda utilizar palabras clave relevantes y agregar contexto para mejorar la especificidad y el alcance del estudio.",
+  "suggested_secondary_questions": [
+    "¿Cuáles son los desafíos y limitaciones de los métodos de cifrado avanzados en la detección de malware?",
+    "¿Cómo se pueden integrar los métodos de análisis forense en redes de computadoras con las herramientas de cifrado y detección de malware?"
+  ]
+}

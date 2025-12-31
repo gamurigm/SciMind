@@ -8,7 +8,7 @@ from search_adapters.arxiv_adapter import ArxivAdapter
 from search_adapters.google_scholar_adapter import GoogleScholarAdapter
 from search_adapters.semantic_scholar_adapter import SemanticScholarAdapter
 from search_adapters.scopus_adapter import ScopusAdapter
-from schemas import Paper, SearchSource, PaperStatus
+from app.schemas import Paper, SearchSource, PaperStatus
 
 logger = logging.getLogger("scimind")
 

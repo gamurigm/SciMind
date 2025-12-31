@@ -1,0 +1,248 @@
+\begin{thebibliography}{10}
+\providecommand{\url}[1]{#1}
+\csname url@rmstyle\endcsname
+\providecommand{\newblock}{\relax}
+\providecommand{\bibinfo}[2]{#2}
+\providecommand\BIBentrySTDinterwordspacing{\spaceskip=0pt\relax}
+\providecommand\BIBentryALTinterwordstretchfactor{4}
+\providecommand\BIBentryALTinterwordspacing{\spaceskip=\fontdimen2\font plus
+\BIBentryALTinterwordstretchfactor\fontdimen3\font minus
+  \fontdimen4\font\relax}
+\providecommand\BIBforeignlanguage[2]{{%
+\expandafter\ifx\csname l@#1\endcsname\relax
+\typeout{** WARNING: IEEEtran.bst: No hyphenation pattern has been}%
+\typeout{** loaded for the language `#1'. Using the pattern for}%
+\typeout{** the default language instead.}%
+\else
+\language=\csname l@#1\endcsname
+\fi
+#2}}
+
+\bibitem{AIM2023_0}
+\BIBentryALTinterwordspacing
+A.~Vinuesa and G.~Tresenza. (2023) {Estenosis coronaria iatrogénica y
+  aneurisma ventricular tras tratamiento quirúrgico como causa de
+  miocardiopatia isquemico necrótica no aterosclerótica}. [Online].
+  Available:
+  \url{https://www.scielo.org.ar/scielo.php?pid=S1850-37482023000500375&script=sci_arttext}
+\BIBentrySTDinterwordspacing
+
+\bibitem{E2023_1}
+\BIBentryALTinterwordspacing
+E.~Croigverg, P.~Baselga, and S.~Campos. (2023) {Afección coronaria en
+  síndrome inflamatorio multisistémico post-COVID. Reporte de un caso: pp.
+  374-375}. [Online]. Available:
+  \url{http://www.rac.sac.org.ar/index.php/rac/article/download/250/732}
+\BIBentrySTDinterwordspacing
+
+\bibitem{IH2023_2}
+\BIBentryALTinterwordspacing
+I.~Inanc, M.~Cilingiroglu, C.~Iliescu, and V.~NInios. (2023) {Comparison of
+  American and European guidelines for the management of patients with valvular
+  heart disease}. [Online]. Available:
+  \url{https://www.sciencedirect.com/science/article/pii/S1553838922008223}
+\BIBentrySTDinterwordspacing
+
+\bibitem{GE2025_3}
+\BIBentryALTinterwordspacing
+G.~Papadopoulos and I.~Ninios. (2025) {Transcatheter Edge-to-Edge Repair of
+  Tricuspid Regurgitation With TriClip: A Step-by-Step Guide}. [Online].
+  Available: \url{https://pmc.ncbi.nlm.nih.gov/articles/PMC12681013/}
+\BIBentrySTDinterwordspacing
+
+\bibitem{2021_4}
+\BIBentryALTinterwordspacing
+and M~Fredriksson-Ahomaa and R.~Laukkanen-Ninios. (2021) {Prerequisites of
+  inspection conditions for uniform post-mortem inspection in broiler chicken
+  slaughterhouses in Finland}. [Online]. Available:
+  \url{https://www.sciencedirect.com/science/article/pii/S0956713521005223}
+\BIBentrySTDinterwordspacing
+
+\bibitem{2024_5}
+\BIBentryALTinterwordspacing
+------. (2024) {Visible hygienic quality of broiler chicken carcasses and the
+  impact on quality of a change to post-mortem inspection}. [Online].
+  Available:
+  \url{https://www.sciencedirect.com/science/article/pii/S0956713523005200}
+\BIBentrySTDinterwordspacing
+
+\bibitem{L2024_6}
+\BIBentryALTinterwordspacing
+L.~Mendieta. (2024) {Las teorías sociológicas sobre la población y los
+  problemas demográficos}. [Online]. Available:
+  \url{https://www.revistamexicanadesociologia.unam.mx/index.php/rms/article/view/61821}
+\BIBentrySTDinterwordspacing
+
+\bibitem{M2024_7}
+\BIBentryALTinterwordspacing
+M.~GÓMEZ-FERRER. (2024) {Devoción y piedad. Sebastiano del Piombo y el
+  Tríptico de don Jerónimo de Vich y Valterra en Valencia.} [Online].
+  Available:
+  \url{https://search.ebscohost.com/login.aspx?direct=true&profile=ehost&scope=site&authtype=crawler&jrnl=00172715&AN=183556199&h=74Ob7NpcIP12b4Yi7GRJRM7PDYhD2hNdFKrnbUSUyfeNqtiYiQaDPxJhz0SGH5hSW0pvR1YOISeTMUYbyM%2FS2A%3D%3D&crl=c}
+\BIBentrySTDinterwordspacing
+
+\bibitem{P2024_8}
+\BIBentryALTinterwordspacing
+P.~Ala. (2024) {nti: i.-tr}. [Online]. Available:
+  \url{https://www.dspace.espol.edu.ec/retrieve/4fd473a4-a334-4d62-b3b0-bdbddb71a101/T-6634%20PACHECO%20ALVAREZ.pdf}
+\BIBentrySTDinterwordspacing
+
+\bibitem{V2020_9}
+\BIBentryALTinterwordspacing
+V.~Moreira, J.~Gutiérrez, B.~Lomonte, and M.~Vinolo. (2020) {12-HETE is a
+  regulator of PGE2 production via COX-2 expression induced by a snake venom
+  group IIA phospholipase A2 in isolated peritoneal macrophages}. [Online].
+  Available:
+  \url{https://www.sciencedirect.com/science/article/pii/S0009279719312086}
+\BIBentrySTDinterwordspacing
+
+\bibitem{G2022_10}
+\BIBentryALTinterwordspacing
+G.~S. Narinian. (2022) {Escuela de agricultura en Tepic, Nayarit}. [Online].
+  Available:
+  \url{https://ru.dgb.unam.mx/bitstreams/413de959-f05b-43b7-8bf0-179ed58206ca/download}
+\BIBentrySTDinterwordspacing
+
+\bibitem{JEG2024_11}
+\BIBentryALTinterwordspacing
+J.~Gil. (2024) {De romania a rossell. Una semblança sobre els rossellans
+  d'origen romanès en el darrer quart de segle}. [Online]. Available:
+  \url{https://www.raco.cat/index.php/Dialectologia/article/view/435076}
+\BIBentrySTDinterwordspacing
+
+\bibitem{JE2024_12}
+\BIBentryALTinterwordspacing
+J.~G. Gil. (2024) {De Romania a Rossell. Una semblança sobre els rossellans
+  d¡ origen romanès en el darrer quart de segle.} [Online]. Available:
+  \url{https://diposit.ub.edu/dspace/handle/2445/216942}
+\BIBentrySTDinterwordspacing
+
+\bibitem{SC2023_13}
+\BIBentryALTinterwordspacing
+S.~Campos. (2023) {Emilia Croigverg, Patricia Baselga, Susana Chicco Campos,
+  Valeria Hasbani, Eliana Santillán}. [Online]. Available:
+  \url{https://www.rac.sac.org.ar/index.php/rac/article/download/253/743/3825}
+\BIBentrySTDinterwordspacing
+
+\bibitem{A2020_14}
+\BIBentryALTinterwordspacing
+A.~I. Soto-Cabrera. (2020) {Impacto ambiental de la operación del Centro de
+  faenamiento de la ciudad de Puyo, Pastaza, Ecuador.} [Online]. Available:
+  \url{https://pdfs.semanticscholar.org/fc01/909040e3378e7fff3d4ead04e6bc059fe183.pdf}
+\BIBentrySTDinterwordspacing
+
+\bibitem{ALG2022_15}
+\BIBentryALTinterwordspacing
+A.~de~Faria and S.~Mello. (2022) {O mundo da escrita no universo da pequena
+  infância}. [Online]. Available:
+  \url{https://books.google.com/books?hl=en&lr=&id=qNOCEAAAQBAJ&oi=fnd&pg=PT5&dq=ninios+e+ia&ots=uvO22mdN5j&sig=3VxCgoza6V15K0iGHAwzWUfMSaU}
+\BIBentrySTDinterwordspacing
+
+\bibitem{C2020_16}
+\BIBentryALTinterwordspacing
+C.~R. Hoogsteder. (2020) {La competència comunicativa en les persones amb
+  afàsia: traducció i adaptació de la prova Communication Activities of
+  Daily Living 3rd Edition (CADL-3) en llengua …}. [Online]. Available:
+  \url{https://www.tdx.cat/handle/10803/669989}
+\BIBentrySTDinterwordspacing
+
+\bibitem{JJ2022_17}
+\BIBentryALTinterwordspacing
+J.~N. Alejandria and E.~Q. Chavarri. (2022) {Análisis predictivo en el control
+  de nutrición de los niños menores de 5 años del puesto de salud de
+  Agocucho, de Cajamarca 2020}. [Online]. Available:
+  \url{https://repositorio.upn.edu.pe/handle/11537/30029}
+\BIBentrySTDinterwordspacing
+
+\bibitem{F2022_18}
+\BIBentryALTinterwordspacing
+F.~Halcón. (2022) {Juan Gaspar Enriquez de Cabrera, X Almirante de Castilla:
+  coleccionista, celebérrimo jinete y tratadista taurómaco.} [Online].
+  Available:
+  \url{https://search.ebscohost.com/login.aspx?direct=true&profile=ehost&scope=site&authtype=crawler&jrnl=00172715&AN=160157295&h=EzzuBPHA2iswqypd6S0X%2BG46eGBFqbNSY7uUnQZalKK4Cjp3l4xbau9uMs2OMFOljCiGQLn1AhBkcWTV48PRHw%3D%3D&crl=c}
+\BIBentrySTDinterwordspacing
+
+\bibitem{MA2024_19}
+\BIBentryALTinterwordspacing
+M.~S. Moragues. (2024) {Efectes del vincle afectiu en el desenvolupament del
+  llenguatge infantil}. [Online]. Available:
+  \url{https://dspace.uib.es/xmlui/handle/11201/156061}
+\BIBentrySTDinterwordspacing
+
+\bibitem{Johannes2024_20}
+\BIBentryALTinterwordspacing
+J.~Schneider, L.~C. Kruse, and I.~Seeber. (2024) {Validity Claims in
+  Children-AI Discourse: Experiment with ChatGPT}. [Online]. Available:
+  \url{https://www.semanticscholar.org/paper/Validity-Claims-in-Children-AI-Discourse%3A-with-Schneider-Kruse/1fee3c59e3465199fee202eaa3160ee574ce91f5}
+\BIBentrySTDinterwordspacing
+
+\bibitem{Pool2024_21}
+\BIBentryALTinterwordspacing
+P.~I. Dong. (2024) {Exploring posthuman young children-AI creativity: A new
+  perspective on young children, AI, and creativity}. [Online]. Available:
+  \url{https://www.semanticscholar.org/paper/Exploring-posthuman-young-children-AI-creativity%3A-A-Dong/168bbfa0e1bd2115491cc85c5784753f53967a47}
+\BIBentrySTDinterwordspacing
+
+\bibitem{Professor2023_22}
+\BIBentryALTinterwordspacing
+P.~P.~T. Roos, M.~Kytöharju, J.~Lundin, M.~Ponti, and P.~student
+  Katarina~Sperling. (2023) {AI, Education and Children AI, Education and Chil
+  dren}. [Online]. Available:
+  \url{https://www.semanticscholar.org/paper/AI%2C-Education-and-Children-AI%2C-Education-and-Chil-Roos-Kyt%C3%B6harju/24d9138499989d1a2cc75f01e2cc01e0fd8a3dc7}
+\BIBentrySTDinterwordspacing
+
+\bibitem{Karolina2022_23}
+\BIBentryALTinterwordspacing
+K.~L. Fors. (2022) {Toward children-centric AI: a case for a growth model in
+  children-AI interactions}. [Online]. Available:
+  \url{https://www.semanticscholar.org/paper/Toward-children-centric-AI%3A-a-case-for-a-growth-in-Fors/1a9f8b4855bd63bebcdb7b6e1a46a7bb1dc25dff}
+\BIBentrySTDinterwordspacing
+
+\bibitem{Mohan2025_24}
+\BIBentryALTinterwordspacing
+M.~Zhang, C.~Ran, and B.~Li. (2025) {Hello!AI: An Interactive Rhyme-Based Game
+  for Children AI Literacy Education}. [Online]. Available:
+  \url{https://www.semanticscholar.org/paper/Hello!AI%3A-An-Interactive-Rhyme-Based-Game-for-AI-Zhang-Ran/d1f0a1c84a58c2565ac0e64b173b6f43b6f17312}
+\BIBentrySTDinterwordspacing
+
+\bibitem{Nomisha2024_25}
+\BIBentryALTinterwordspacing
+N.~Kurian. (2024) {‘No, Alexa, no!’: designing child-safe AI and protecting
+  children from the risks of the ‘empathy gap’ in large language models}.
+  [Online]. Available:
+  \url{https://www.semanticscholar.org/paper/%E2%80%98No%2C-Alexa%2C-no!%E2%80%99%3A-designing-child-safe-AI-and-from-Kurian/07ec54f8afcc28b5b6c957e4ead9371ab0299230}
+\BIBentrySTDinterwordspacing
+
+\bibitem{Liuqing2024_26}
+\BIBentryALTinterwordspacing
+L.~Chen, S.~Xiao, Y.~Chen, Y.~Song, R.~Wu, and L.~Sun. (2024) {ChatScratch: An
+  AI-Augmented System Toward Autonomous Visual Programming Learning for
+  Children Aged 6-12}. [Online]. Available:
+  \url{https://www.semanticscholar.org/paper/ChatScratch%3A-An-AI-Augmented-System-Toward-Visual-Chen-Xiao/dcdc899fdbfe882a941528c0512bd840b68e8645}
+\BIBentrySTDinterwordspacing
+
+\bibitem{Ge2024_27}
+\BIBentryALTinterwordspacing
+G.~Wang, J.~Zhao, M.~V. Kleek, and N.~Shadbolt. (2024) {Challenges and
+  opportunities in translating ethical AI principles into practice for
+  children}. [Online]. Available:
+  \url{https://www.semanticscholar.org/paper/Challenges-and-opportunities-in-translating-ethical-Wang-Zhao/72b50ec0220a81e436fe69e059c23193abacb6c9}
+\BIBentrySTDinterwordspacing
+
+\bibitem{J2024_28}
+\BIBentryALTinterwordspacing
+J.~Kahila, H.~Vartiainen, and T.~Valtonen. (2024) {Pedagogical framework for
+  cultivating children's data agency and creative abilities in the age of AI}.
+  [Online]. Available:
+  \url{https://www.semanticscholar.org/paper/Pedagogical-framework-for-cultivating-children's-in-Kahila-Vartiainen/9e3946c72061ff71bc762afd178fd8e3cce2f480}
+\BIBentrySTDinterwordspacing
+
+\bibitem{Min2024_29}
+\BIBentryALTinterwordspacing
+M.~Fan, X.~Cui, and M.~Li. (2024) {StoryPrompt: Exploring the Design Space of
+  an AI-Empowered Creative Storytelling System for Elementary Children}.
+  [Online]. Available:
+  \url{https://www.semanticscholar.org/paper/StoryPrompt%3A-Exploring-the-Design-Space-of-an-for-Fan-Cui/c5f2256e6cb48e518ff27110a3de8726e5ba0e7d}
+\BIBentrySTDinterwordspacing
+
+\end{thebibliography}

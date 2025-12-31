@@ -1,0 +1,25 @@
+{
+  "improved_questions": [
+    {
+      "original": "¿Cuál es el impacto de la biotecnología en la producción de alimentos?",
+      "improved": "¿Cuál es el impacto de la aplicación de la biotecnología en la producción y calidad de alimentos?",
+      "reasoning": "La pregunta original es demasiado amplia y no especifica qué tipo de alimentos se están produciendo. La versión mejorada agrega 'aplicación' y 'producción y calidad de alimentos' para mejorar la claridad y especificidad.",
+      "keywords_extracted": [
+        "biotecnología",
+        "producción de alimentos",
+        "aplicación",
+        "calidad de alimentos"
+      ],
+      "population": "productores y consumidores de alimentos",
+      "intervention": "aplicación de la biotecnología",
+      "comparison": null,
+      "outcome": "impacto en la producción y calidad de alimentos",
+      "context": "entorno agrícola y alimentario"
+    }
+  ],
+  "general_suggestions": "Las preguntas de investigación deben ser específicas, claras y relevantes para la temática de biotecnología. Es importante considerar la población objetivo, la intervención, el resultado esperado y el contexto en el que se aplicará la investigación.",
+  "suggested_secondary_questions": [
+    "¿Cuáles son las ventajas y desventajas de la aplicación de la biotecnología en la producción de alimentos?",
+    "¿Cómo puede la biotecnología mejorar la seguridad alimentaria en diferentes contextos?"
+  ]
+}

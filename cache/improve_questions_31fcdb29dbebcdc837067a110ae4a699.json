@@ -1,0 +1,24 @@
+{
+  "improved_questions": [
+    {
+      "original": "¿Cuál es el impacto de la biotecnología en la eficiencia de las redes?",
+      "improved": "¿Cuál es el impacto de la aplicación de la biotecnología en la mejora de la eficiencia de las redes de comunicación?",
+      "reasoning": "Se ha identificado una relación entre la biotecnología y la mejora de la eficiencia de las redes, por lo que es necesario profundizar en este tema. La pregunta original es demasiado vaga y no se especifica qué tipo de biotecnología se está considerando.",
+      "keywords_extracted": [
+        "biotecnología",
+        "eficiencia",
+        "redes de comunicación"
+      ],
+      "population": "Técnicos y especialistas en redes de comunicación y biotecnología",
+      "intervention": "Aplicación de la biotecnología en las redes de comunicación",
+      "comparison": null,
+      "outcome": "Impacto en la eficiencia de las redes",
+      "context": "Entornos de redes de comunicación modernos"
+    }
+  ],
+  "general_suggestions": "Se recomienda especificar el tipo de biotecnología y el contexto en el que se está aplicando para obtener resultados más precisos.",
+  "suggested_secondary_questions": [
+    "¿Cuáles son las ventajas y desventajas de la aplicación de la biotecnología en las redes de comunicación?",
+    "¿Cómo se puede implementar la biotecnología para mejorar la seguridad de las redes de comunicación?"
+  ]
+}

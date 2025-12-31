@@ -1,0 +1,46 @@
+{
+  "terms": {
+    "primary_terms": [
+      "transgender medicine",
+      "transgender healthcare",
+      "gender-affirming care"
+    ],
+    "synonyms": {
+      "transgender medicine": [
+        "transgender health",
+        "gender-affirming medicine",
+        "transgender care"
+      ],
+      "transgender healthcare": [
+        "gender-affirming healthcare",
+        "transgender medical care"
+      ],
+      "gender-affirming care": [
+        "transgender care",
+        "gender-affirming treatment"
+      ]
+    },
+    "related_terms": [
+      "gender dysphoria",
+      "hormone therapy",
+      "sex reassignment surgery"
+    ],
+    "excluded_terms": [
+      "review",
+      "survey"
+    ]
+  },
+  "queries": [
+    {
+      "source": "arxiv",
+      "query_string": "(ti:\"transgender medicine\" OR abs:\"transgender medicine\") AND (ti:healthcare OR abs:healthcare)",
+      "explanation": "Se busca en el título y resumen de los artículos publicados en arXiv sobre medicina transgénero, con un enfoque en la atención médica y la atención de salud. La búsqueda se limita a los años 2020-2025."
+    },
+    {
+      "source": "semantic_scholar",
+      "query_string": "\"transgender medicine\" healthcare",
+      "explanation": "Se busca en Semantic Scholar sobre medicina transgénero, con un enfoque en la atención médica. La búsqueda se limita a los años 2020-2025."
+    }
+  ],
+  "base_boolean_query": "(\"transgender medicine\" OR \"transgender health\") AND (healthcare OR medical care)"
+}

@@ -1,0 +1,40 @@
+{
+  "terms": {
+    "primary_terms": [
+      "Pydantic",
+      "AI",
+      "Artificial Intelligence"
+    ],
+    "synonyms": {
+      "Pydantic": [
+        "Pydantic library",
+        "Pydantic model"
+      ],
+      "AI": [
+        "Artificial Intelligence",
+        "Machine Learning"
+      ]
+    },
+    "related_terms": [
+      "Deep Learning",
+      "Natural Language Processing"
+    ],
+    "excluded_terms": [
+      "Review",
+      "Survey"
+    ]
+  },
+  "queries": [
+    {
+      "source": "arxiv",
+      "query_string": "(ti:Pydantic OR abs:Pydantic) AND (ti:AI OR abs:AI) AND (yr:2020 TO 2025)",
+      "explanation": "Esta búsqueda en arXiv busca documentos que contengan la palabra 'Pydantic' en el título o resumen, y que también contengan la palabra 'AI' en el título o resumen. La búsqueda se limita a los años 2020 a 2025."
+    },
+    {
+      "source": "semantic_scholar",
+      "query_string": "Pydantic AI",
+      "explanation": "Esta búsqueda en Semantic Scholar busca documentos que contengan las palabras 'Pydantic' y 'AI' en cualquier parte del texto."
+    }
+  ],
+  "base_boolean_query": "(ti:Pydantic OR abs:Pydantic) AND (ti:AI OR abs:AI)"
+}

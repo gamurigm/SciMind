@@ -1,0 +1,36 @@
+{
+  "terms": {
+    "primary_terms": [
+      "biotechnology",
+      "biotecnología"
+    ],
+    "synonyms": {
+      "biotechnology": [
+        "biotecnología",
+        "genética",
+        "microbiología"
+      ]
+    },
+    "related_terms": [
+      "genómica",
+      "inmunología"
+    ],
+    "excluded_terms": [
+      "review",
+      "survey"
+    ]
+  },
+  "queries": [
+    {
+      "source": "arxiv",
+      "query_string": "(ti:biotechnology OR abs:biotechnology) AND (ti:genética OR abs:genética) AND PUBDATE > 2019 AND PUBDATE < 2026",
+      "explanation": "Esta búsqueda en arXiv busca artículos que contengan la palabra 'biotecnología' en el título o resumen, y también incluye la palabra 'genética' en el título o resumen. La fecha de publicación se ajusta a la fecha de 2020 a 2025."
+    },
+    {
+      "source": "semantic_scholar",
+      "query_string": "biotechnology genetics",
+      "explanation": "Esta búsqueda en Semantic Scholar busca artículos que contengan las palabras 'biotecnología' y 'genética'."
+    }
+  ],
+  "base_boolean_query": "biotecnología AND genética"
+}

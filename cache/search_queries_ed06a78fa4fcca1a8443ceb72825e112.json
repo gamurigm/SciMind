@@ -1,0 +1,36 @@
+{
+  "terms": {
+    "primary_terms": [
+      "medicine",
+      "ia",
+      "ai"
+    ],
+    "synonyms": {
+      "ia": [
+        "artificial intelligence",
+        "machine learning"
+      ]
+    },
+    "related_terms": [
+      "healthcare",
+      "biomedical"
+    ],
+    "excluded_terms": [
+      "review",
+      "survey"
+    ]
+  },
+  "queries": [
+    {
+      "source": "arxiv",
+      "query_string": "(ti:medicine OR abs:medicine) AND (ti:ia OR abs:ia OR ti:ai OR abs:ai)",
+      "explanation": "Se buscan artículos de medicina y inteligencia artificial en el repositorio de arXiv, específicamente en el título y resumen."
+    },
+    {
+      "source": "semantic_scholar",
+      "query_string": "\"medicine\" AND (\"ia\" OR \"ai\")",
+      "explanation": "Se buscan artículos de medicina y inteligencia artificial en Semantic Scholar, utilizando la búsqueda de palabras clave."
+    }
+  ],
+  "base_boolean_query": "medicine AND (ia OR ai)"
+}

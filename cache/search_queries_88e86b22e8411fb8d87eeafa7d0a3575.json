@@ -1,0 +1,44 @@
+{
+  "terms": {
+    "primary_terms": [
+      "medicine",
+      "ia",
+      "uso",
+      "de",
+      "ia"
+    ],
+    "synonyms": {
+      "ia": [
+        "artificial intelligence",
+        "machine learning",
+        "deep learning"
+      ],
+      "uso": [
+        "aplicación",
+        "implementación"
+      ]
+    },
+    "related_terms": [
+      "sanidad",
+      "salud",
+      "informática"
+    ],
+    "excluded_terms": [
+      "review",
+      "survey"
+    ]
+  },
+  "queries": [
+    {
+      "source": "arxiv",
+      "query_string": "(ti:medicine OR abs:medicine) AND (ti:ia OR abs:ia) AND (ti:uso OR abs:uso)",
+      "explanation": "Se buscan artículos de medicina que utilicen inteligencia artificial, con un enfoque en su aplicación y uso."
+    },
+    {
+      "source": "semantic_scholar",
+      "query_string": "medicine ia",
+      "explanation": "Se buscan artículos de medicina que utilicen inteligencia artificial, con un enfoque en su aplicación y uso."
+    }
+  ],
+  "base_boolean_query": "medicine AND ia AND (uso OR aplicacion OR implementacion)"
+}

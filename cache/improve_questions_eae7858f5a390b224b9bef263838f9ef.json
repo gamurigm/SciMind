@@ -1,0 +1,100 @@
+{
+  "improved_questions": [
+    {
+      "original": "¿Cuál es el impacto de los tratamientos hormonales en la salud física y mental de los transgéneros?",
+      "improved": "¿Qué efectos tienen los tratamientos hormonales en la salud física y mental de personas transgénero?",
+      "reasoning": "Se ha mejorado la pregunta para incluir un enfoque más claro en el tema de la salud y se ha eliminado el uso de signos de interrogación adicionales.",
+      "keywords_extracted": [
+        "tratamientos hormonales",
+        "salud física",
+        "salud mental",
+        "personas transgénero"
+      ],
+      "population": "personas transgénero",
+      "intervention": "tratamientos hormonales",
+      "comparison": null,
+      "outcome": "impacto en la salud física y mental",
+      "context": "entorno médico"
+    },
+    {
+      "original": "¿Qué efectos tienen los tratamientos de reasignación de género en la salud de las personas transgénero?",
+      "improved": "¿Qué efectos tienen los tratamientos de reasignación de género en la salud de las personas que se identifican como transgénero?",
+      "reasoning": "Se ha mejorado la pregunta para incluir un enfoque más claro en la identidad de género y se ha agregado un contexto de salud.",
+      "keywords_extracted": [
+        "tratamientos de reasignación de género",
+        "salud",
+        "personas transgénero"
+      ],
+      "population": "personas que se identifican como transgénero",
+      "intervention": "tratamientos de reasignación de género",
+      "comparison": null,
+      "outcome": "impacto en la salud",
+      "context": "entorno médico"
+    },
+    {
+      "original": "¿Cuál es el impacto de la terapia de conversión en la salud mental de las personas transgénero?",
+      "improved": "¿Qué efectos tiene la terapia de conversión en la salud mental de las personas que se identifican como transgénero?",
+      "reasoning": "Se ha mejorado la pregunta para incluir un enfoque más claro en la terapia de conversión y se ha agregado un contexto de salud mental.",
+      "keywords_extracted": [
+        "terapia de conversión",
+        "salud mental",
+        "personas transgénero"
+      ],
+      "population": "personas que se identifican como transgénero",
+      "intervention": "terapia de conversión",
+      "comparison": null,
+      "outcome": "impacto en la salud mental",
+      "context": "entorno médico"
+    },
+    {
+      "original": "¿Qué efectos tienen los tratamientos de salud mental en la calidad de vida de las personas transgénero?",
+      "improved": "¿Qué efectos tienen los tratamientos de salud mental en la calidad de vida de las personas que se identifican como transgénero?",
+      "reasoning": "Se ha mejorado la pregunta para incluir un enfoque más claro en la identidad de género y se ha agregado un contexto de calidad de vida.",
+      "keywords_extracted": [
+        "tratamientos de salud mental",
+        "calidad de vida",
+        "personas transgénero"
+      ],
+      "population": "personas que se identifican como transgénero",
+      "intervention": "tratamientos de salud mental",
+      "comparison": null,
+      "outcome": "impacto en la calidad de vida",
+      "context": "entorno médico"
+    },
+    {
+      "original": "¿Cuál es el impacto de los servicios de apoyo en la salud emocional de las personas transgénero?",
+      "improved": "¿Qué efectos tienen los servicios de apoyo en la salud emocional de las personas que se identifican como transgénero?",
+      "reasoning": "Se ha mejorado la pregunta para incluir un enfoque más claro en la identidad de género y se ha agregado un contexto de salud emocional.",
+      "keywords_extracted": [
+        "servicios de apoyo",
+        "salud emocional",
+        "personas transgénero"
+      ],
+      "population": "personas que se identifican como transgénero",
+      "intervention": "servicios de apoyo",
+      "comparison": null,
+      "outcome": "impacto en la salud emocional",
+      "context": "entorno médico"
+    },
+    {
+      "original": "¿Qué efectos tienen las intervenciones psicológicas en la salud mental de las personas transgénero?",
+      "improved": "¿Qué efectos tienen las intervenciones psicológicas en la salud mental de las personas que se identifican como transgénero?",
+      "reasoning": "Se ha mejorado la pregunta para incluir un enfoque más claro en la identidad de género y se ha agregado un contexto de salud mental.",
+      "keywords_extracted": [
+        "intervenciones psicológicas",
+        "salud mental",
+        "personas transgénero"
+      ],
+      "population": "personas que se identifican como transgénero",
+      "intervention": "intervenciones psicológicas",
+      "comparison": null,
+      "outcome": "impacto en la salud mental",
+      "context": "entorno médico"
+    }
+  ],
+  "general_suggestions": "Se sugiere que se realicen investigaciones que aborden la salud y el bienestar de las personas transgénero, considerando su identidad de género y las intervenciones que pueden afectar su salud. Es importante considerar la diversidad de experiencias y necesidades de las personas transgénero.",
+  "suggested_secondary_questions": [
+    "¿Qué factores contribuyen a la salud y el bienestar de las personas transgénero?",
+    "¿Cómo pueden los servicios de apoyo y las intervenciones psicológicas mejorar la salud mental de las personas transgénero?"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "terms": {
+    "primary_terms": [
+      "LLMs",
+      "ciencia",
+      "escritura",
+      "limitaciones",
+      "etica"
+    ],
+    "synonyms": {
+      "LLMs": [
+        "large language models",
+        "modelos de lenguaje grande"
+      ],
+      "ciencia": [
+        "science",
+        "investigacion cientifica"
+      ],
+      "escritura": [
+        "writing",
+        "redaccion"
+      ],
+      "limitaciones": [
+        "constraints",
+        "limitaciones"
+      ],
+      "etica": [
+        "ethics",
+        "etica"
+      ]
+    },
+    "related_terms": [
+      "transformacion",
+      "impacto",
+      "transformed"
+    ],
+    "excluded_terms": [
+      "review",
+      "survey"
+    ]
+  },
+  "queries": [
+    {
+      "source": "arxiv",
+      "query_string": "(ti:\"large language models\" OR abs:\"large language models\") AND (ti:\"science\" OR abs:\"science\") AND (ti:\"writing\" OR abs:\"writing\") AND (ti:\"constraints\" OR abs:\"constraints\") AND (ti:\"ethics\" OR abs:\"ethics\")",
+      "explanation": "Se buscan artículos en arXiv que exploren el impacto de los modelos de lenguaje grande en la escritura científica y las limitaciones éticas asociadas."
+    },
+    {
+      "source": "semantic_scholar",
+      "query_string": "\"large language models\" AND \"science\" AND \"writing\" AND \"constraints\" AND \"ethics\"",
+      "explanation": "Se buscan artículos en Semantic Scholar que exploren el impacto de los modelos de lenguaje grande en la escritura científica y las limitaciones éticas asociadas."
+    }
+  ],
+  "base_boolean_query": "(\"large language models\" OR \"modelos de lenguaje grande\") AND (\"science\" OR \"investigacion cientifica\") AND (\"writing\" OR \"redaccion\") AND (\"constraints\" OR \"limitaciones\") AND (\"ethics\" OR \"etica\")"
+}

@@ -8,6 +8,7 @@ from typing import List, Dict, Optional
 import os
 import json
 from pathlib import Path
+from utils.cache_manager import get_cached, save_to_cache
 
 # Load .env from the SciMind directory
 env_path = Path(__file__).parent.parent / ".env"
@@ -52,14 +53,12 @@ class MultiSourceQueryResult(BaseModel):
 # Load config from environment
 NVIDIA_BASE_URL = os.getenv("NVIDIA_BASE_URL", "https://integrate.api.nvidia.com/v1")
 NVIDIA_API_KEY = os.getenv("NVIDIA_API_KEY", "")
-# Default to writing model for search queries (better at following JSON structure)
-MODEL_NAME = os.getenv("MODEL_WRITING", "mistralai/devstral-2-123b-instruct-2512")
+# Default to screening model for search queries (faster)
+MODEL_NAME = os.getenv("MODEL_SCREENING", "nvidia/nemotron-3-nano-30b-a3b")
 
 # Create async client
-async_client = AsyncOpenAI(
-    base_url=NVIDIA_BASE_URL,
-    api_key=NVIDIA_API_KEY,
-)
+from nim_client import get_async_client
+async_client = get_async_client("screening")
 
 
 SYSTEM_PROMPT = """You are an expert in academic searches and scientific databases.
@@ -72,7 +71,7 @@ Your task is to generate search queries optimized for multiple academic sources.
 - Use TITLE-ABS-KEY("term") to search in title, abstract, and keywords
 - Operators: AND, OR, AND NOT
 - Wildcards: * for truncation, ? for one character
-- Example: TITLE-ABS-KEY("machine learning" AND "cybersecurity") AND PUBYEAR > 2019
+- Example: TITLE-ABS-KEY("machine learning" AND "cybersecurity")
 
 ### GOOGLE SCHOLAR
 - Exact phrases in quotes: "machine learning"
@@ -85,25 +84,22 @@ Your task is to generate search queries optimized for multiple academic sources.
 - Simple syntax
 - Phrases in quotes
 - Example: "machine learning" cybersecurity
+- **NO DATES**: Do not include years in the query string.
 
 ### ARXÍV
 - Usa ti: (título), abs: (resumen)
 - Operadores: AND, OR
 - Mantenlo simple, evita anidamiento excesivo.
+- **NO DATES**: Do not include years in the query string.
 - Ejemplo: (ti:"machine learning" OR abs:"machine learning") AND (ti:security OR abs:security)
 
-### SEMANTIC SCHOLAR
-- Búsqueda simple por palabras clave.
-- NO uses operadores booleanos complejos (AND, OR, NOT).
-- Usa frases entre comillas para conceptos específicos.
-- Ejemplo: "machine learning" cybersecurity "intrusion detection"
+### COMMON RULES
+1. **NO DATES**: DO NOT include years (e.g., "2023", "2020-2025") in the `query_string`. The date filtering is handled by the API client code separately. Including dates here will break the search.
+2. **ENGLISH TERMS**: The queries must use English terms.
+3. **SPANISH EXPLANATIONS**: The `explanation` field must be in Spanish.
 
 CRITICAL INSTRUCTION: Although these instructions are in English, your FINAL EXPLANATIONS AND TERM LISTS MUST BE IN SPANISH. 
 However, the queries themselves must use ENGLISH TERMS as most scientific literature is in English.
-So:
-- Explanation: SPANISH
-- Search Queries: ENGLISH TERMS
-- Synonyms: ENGLISH TERMS
 
 IMPORTANT: Respond ONLY with a valid JSON with this exact structure (use 'query_string', not 'query'):
 {
@@ -146,6 +142,18 @@ async def generate_search_queries(
     Returns:
         MultiSourceQueryResult with queries for each source
     """
+    # Check Cache
+    cache_input = {
+        "topic": research_topic, 
+        "questions": research_questions, 
+        "sources": active_sources,
+        "date_range": date_range
+    }
+    cached_data = get_cached("search_queries", cache_input)
+    if cached_data:
+        print("[CACHE] Using cached search queries.")
+        return MultiSourceQueryResult(**cached_data)
+
     if active_sources is None:
         active_sources = ["scopus", "google_scholar", "semantic_scholar", "arxiv"]
     
@@ -199,27 +207,13 @@ REMEMBER: Queries in English, Explanations in Spanish."""
             print(f"[DEBUG] Failed content: {content}")
             raise
 
-        # Ensure required fields exist
-        if "queries" not in data:
-             data = {
-                "terms": {
-                    "primary_terms": research_topic.split(),
-                    "synonyms": {},
-                    "related_terms": [],
-                    "excluded_terms": []
-                },
-                "queries": [
-                    {
-                        "source": s,
-                        "query_string": research_topic,
-                        "explanation": "Generación básica por fallo de estructura JSON"
-                    }
-                    for s in active_sources
-                ],
-                "base_boolean_query": research_topic
-            }
             
-        return MultiSourceQueryResult(**data)
+        result = MultiSourceQueryResult(**data)
+        
+        # Save to Cache
+        save_to_cache("search_queries", cache_input, result)
+        
+        return result
         
     except Exception as e:
         print(f"Query generation error: {e}")

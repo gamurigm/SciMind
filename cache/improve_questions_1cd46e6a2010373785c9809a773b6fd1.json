@@ -1,0 +1,24 @@
+{
+  "improved_questions": [
+    {
+      "original": "a",
+      "improved": "¿Qué características y beneficios ofrecen los marcos de agentes de Python en comparación con otros frameworks de inteligencia artificial?",
+      "reasoning": "Se necesita mejorar la pregunta para incluir una población específica (desarrolladores de Python), una intervención (marcos de agentes de Python), una comparación con otros frameworks de inteligencia artificial y un resultado específico (características y beneficios).",
+      "keywords_extracted": [
+        "marcos de agentes de Python",
+        "inteligencia artificial",
+        "frameworks de IA"
+      ],
+      "population": "desarrolladores de Python",
+      "intervention": "marcos de agentes de Python",
+      "comparison": "otros frameworks de inteligencia artificial",
+      "outcome": "características y beneficios",
+      "context": "entorno de desarrollo de software"
+    }
+  ],
+  "general_suggestions": "Las preguntas de investigación deben ser específicas, claramente delimitadas y relevantes para la investigación. Es importante identificar la población objetivo, la intervención, la comparación, el resultado y el contexto de la investigación.",
+  "suggested_secondary_questions": [
+    "¿Cuáles son las ventajas y desventajas de utilizar marcos de agentes de Python en comparación con otros frameworks de inteligencia artificial?",
+    "¿Cómo se pueden aplicar los marcos de agentes de Python en diferentes áreas de la inteligencia artificial, como la aprendizaje automático o la visión artificial?"
+  ]
+}

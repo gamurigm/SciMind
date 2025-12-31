@@ -1,9 +1,8 @@
 from typing import List, Optional
 from pydantic import BaseModel, Field
-from pydantic_ai import Agent
-from pydantic_ai.models.openai import OpenAIModel
-from nim_client import NVIDIA_API_KEY, BASE_URL, MODELS
-from schemas import ResearchState
+from app.utils.pydantic_ai_shim import Agent, OpenAIModel, OpenAIProvider
+from nim_client import KEY_NEMOTRON, BASE_URL, MODELS
+from app.schemas import ResearchState
 import asyncio
 
 class SupervisorPlan(BaseModel):
@@ -11,13 +10,10 @@ class SupervisorPlan(BaseModel):
     sub_questions: List[str] = Field(..., description="List of specific research questions")
     reasoning: str = Field(..., description="Reasoning behind the plan")
 
-from pydantic_ai.providers.openai import OpenAIProvider
-
-# Initialize the PydanticAI Model for NVIDIA NIM
-# Using an explicit client to avoid TypeError with base_url
+# Initialize the (shim) OpenAI provider/model for NVIDIA NIM
 provider = OpenAIProvider(
     base_url=BASE_URL,
-    api_key=NVIDIA_API_KEY
+    api_key=KEY_NEMOTRON
 )
 
 model = OpenAIModel(

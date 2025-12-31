@@ -1,0 +1,27 @@
+{
+  "improved_questions": [
+    {
+      "original": "¿Qué impacto tiene la integración de la inteligencia artificial en la biotecnología?",
+      "improved": "¿Cuál es el impacto de la integración de la inteligencia artificial en la biotecnología en términos de eficiencia, seguridad y precisión?",
+      "reasoning": "Se precisa una mayor precisión y claridad en la pregunta de investigación para facilitar la búsqueda y análisis de la literatura existente.",
+      "keywords_extracted": [
+        "biotecnología",
+        "inteligencia artificial",
+        "impacto",
+        "eficiencia",
+        "seguridad",
+        "precisión"
+      ],
+      "population": "Investigadores y profesionales de la biotecnología y la inteligencia artificial",
+      "intervention": "Integración de la inteligencia artificial en la biotecnología",
+      "comparison": null,
+      "outcome": "Impacto en términos de eficiencia, seguridad y precisión",
+      "context": "Entornos de investigación y desarrollo de la biotecnología y la inteligencia artificial"
+    }
+  ],
+  "general_suggestions": "Es recomendable especificar el contexto y la población objetivo para facilitar la búsqueda y análisis de la literatura existente. Además, se sugiere utilizar un lenguaje más formal y técnico en la pregunta de investigación.",
+  "suggested_secondary_questions": [
+    "¿Cuáles son los beneficios y desventajas de la integración de la inteligencia artificial en la biotecnología?",
+    "¿Cómo puede la inteligencia artificial mejorar la eficiencia y seguridad en la biotecnología?"
+  ]
+}

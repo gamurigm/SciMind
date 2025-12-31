@@ -1,0 +1,237 @@
+{
+  "scrape_date": "2025-12-29 21:16:44",
+  "total_pages": 2,
+  "pages": [
+    {
+      "url": "https://ai.pydantic.dev/graph/",
+      "title": "Overview - Pydantic AI",
+      "filename": "index.md",
+      "structure": {
+        "title": "Overview - Pydantic AI",
+        "headings": [
+          {
+            "level": 1,
+            "text": "Graphs",
+            "id": "graphs"
+          },
+          {
+            "level": 2,
+            "text": "Installation",
+            "id": "installation"
+          },
+          {
+            "level": 2,
+            "text": "Graph Types",
+            "id": "graph-types"
+          },
+          {
+            "level": 3,
+            "text": "GraphRunContext",
+            "id": "graphruncontext"
+          },
+          {
+            "level": 3,
+            "text": "End",
+            "id": "end"
+          },
+          {
+            "level": 3,
+            "text": "Nodes",
+            "id": "nodes"
+          },
+          {
+            "level": 3,
+            "text": "Graph",
+            "id": "graph"
+          },
+          {
+            "level": 2,
+            "text": "Stateful Graphs",
+            "id": "stateful-graphs"
+          },
+          {
+            "level": 2,
+            "text": "GenAI Example",
+            "id": "genai-example"
+          },
+          {
+            "level": 2,
+            "text": "Iterating Over a Graph",
+            "id": "iterating-over-a-graph"
+          },
+          {
+            "level": 3,
+            "text": "Using Graph.iter for async for iteration",
+            "id": "using-graphiter-for-async-for-iteration"
+          },
+          {
+            "level": 3,
+            "text": "Using GraphRun.next(node) manually",
+            "id": "using-graphrunnextnode-manually"
+          },
+          {
+            "level": 2,
+            "text": "State Persistence",
+            "id": "state-persistence"
+          },
+          {
+            "level": 3,
+            "text": "Example: Human in the loop.",
+            "id": "example-human-in-the-loop"
+          },
+          {
+            "level": 2,
+            "text": "Dependency Injection",
+            "id": "dependency-injection"
+          },
+          {
+            "level": 2,
+            "text": "Mermaid Diagrams",
+            "id": "mermaid-diagrams"
+          },
+          {
+            "level": 3,
+            "text": "Setting Direction of the State Diagram",
+            "id": "setting-direction-of-the-state-diagram"
+          }
+        ]
+      },
+      "code_blocks_count": 25,
+      "mermaid_diagrams_count": 0,
+      "links": [
+        "https://ai.pydantic.dev/api/pydantic_graph/graph/",
+        "https://ai.pydantic.dev/api/pydantic_graph/graph/",
+        "https://ai.pydantic.dev/api/pydantic_graph/graph/",
+        "https://ai.pydantic.dev/api/pydantic_graph/graph/",
+        "https://ai.pydantic.dev/api/pydantic_graph/graph/",
+        "https://ai.pydantic.dev/api/pydantic_graph/graph/",
+        "https://ai.pydantic.dev/api/pydantic_graph/graph/",
+        "https://ai.pydantic.dev/api/pydantic_graph/graph/",
+        "https://ai.pydantic.dev/api/pydantic_graph/graph/",
+        "https://ai.pydantic.dev/api/pydantic_graph/graph/",
+        "https://ai.pydantic.dev/api/pydantic_graph/graph/",
+        "https://ai.pydantic.dev/api/pydantic_graph/graph/",
+        "https://ai.pydantic.dev/api/pydantic_graph/graph/",
+        "https://ai.pydantic.dev/api/pydantic_graph/graph/",
+        "https://ai.pydantic.dev/api/pydantic_graph/graph/",
+        "https://ai.pydantic.dev/api/pydantic_graph/graph/",
+        "https://ai.pydantic.dev/api/pydantic_graph/graph/",
+        "https://ai.pydantic.dev/api/pydantic_graph/graph/",
+        "https://ai.pydantic.dev/api/pydantic_graph/graph/",
+        "https://ai.pydantic.dev/api/pydantic_graph/graph/",
+        "https://ai.pydantic.dev/api/pydantic_graph/graph/",
+        "https://ai.pydantic.dev/api/pydantic_graph/graph/"
+      ],
+      "links_count": 22
+    },
+    {
+      "url": "https://ai.pydantic.dev/api/pydantic_graph/graph/",
+      "title": "pydantic_graph - Pydantic AI",
+      "filename": "api_pydantic_graph_graph.md",
+      "structure": {
+        "title": "pydantic_graph - Pydantic AI",
+        "headings": [
+          {
+            "level": 1,
+            "text": "pydantic_graph",
+            "id": "pydantic_graph"
+          },
+          {
+            "level": 3,
+            "text": "Graph\n\ndataclass",
+            "id": "pydantic_graph.graph.Graph"
+          },
+          {
+            "level": 4,
+            "text": "__init__",
+            "id": "pydantic_graph.graph.Graph.__init__"
+          },
+          {
+            "level": 4,
+            "text": "run\n\nasync",
+            "id": "pydantic_graph.graph.Graph.run"
+          },
+          {
+            "level": 4,
+            "text": "run_sync",
+            "id": "pydantic_graph.graph.Graph.run_sync"
+          },
+          {
+            "level": 4,
+            "text": "iter\n\nasync",
+            "id": "pydantic_graph.graph.Graph.iter"
+          },
+          {
+            "level": 4,
+            "text": "iter_from_persistence\n\nasync",
+            "id": "pydantic_graph.graph.Graph.iter_from_persistence"
+          },
+          {
+            "level": 4,
+            "text": "initialize\n\nasync",
+            "id": "pydantic_graph.graph.Graph.initialize"
+          },
+          {
+            "level": 4,
+            "text": "mermaid_code",
+            "id": "pydantic_graph.graph.Graph.mermaid_code"
+          },
+          {
+            "level": 4,
+            "text": "mermaid_image",
+            "id": "pydantic_graph.graph.Graph.mermaid_image"
+          },
+          {
+            "level": 4,
+            "text": "mermaid_save",
+            "id": "pydantic_graph.graph.Graph.mermaid_save"
+          },
+          {
+            "level": 4,
+            "text": "get_nodes",
+            "id": "pydantic_graph.graph.Graph.get_nodes"
+          },
+          {
+            "level": 3,
+            "text": "GraphRun",
+            "id": "pydantic_graph.graph.GraphRun"
+          },
+          {
+            "level": 4,
+            "text": "__init__",
+            "id": "pydantic_graph.graph.GraphRun.__init__"
+          },
+          {
+            "level": 4,
+            "text": "next_node\n\nproperty",
+            "id": "pydantic_graph.graph.GraphRun.next_node"
+          },
+          {
+            "level": 4,
+            "text": "result\n\nproperty",
+            "id": "pydantic_graph.graph.GraphRun.result"
+          },
+          {
+            "level": 4,
+            "text": "next\n\nasync",
+            "id": "pydantic_graph.graph.GraphRun.next"
+          },
+          {
+            "level": 4,
+            "text": "__anext__\n\nasync",
+            "id": "pydantic_graph.graph.GraphRun.__anext__"
+          },
+          {
+            "level": 3,
+            "text": "GraphRunResult\n\ndataclass",
+            "id": "pydantic_graph.graph.GraphRunResult"
+          }
+        ]
+      },
+      "code_blocks_count": 53,
+      "mermaid_diagrams_count": 0,
+      "links": [],
+      "links_count": 0
+    }
+  ]
+}

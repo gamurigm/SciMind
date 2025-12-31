@@ -1,0 +1,42 @@
+{
+  "terms": {
+    "primary_terms": [
+      "artificial intelligence",
+      "medicine",
+      "medical techniques"
+    ],
+    "synonyms": {
+      "artificial intelligence": [
+        "ia",
+        "machine learning",
+        "deep learning"
+      ],
+      "medicine": [
+        "medicina",
+        "healthcare"
+      ]
+    },
+    "related_terms": [
+      "medical imaging",
+      "predictive analytics",
+      "clinical decision support"
+    ],
+    "excluded_terms": [
+      "review",
+      "survey"
+    ]
+  },
+  "queries": [
+    {
+      "source": "arxiv",
+      "query_string": "(ti:artificial intelligence OR abs:artificial intelligence) AND (ti:medicine OR abs:medicine) AND (ti:2020 OR abs:2020 OR ti:2021 OR abs:2021 OR ti:2022 OR abs:2022 OR ti:2023 OR abs:2023 OR ti:2024 OR abs:2024 OR ti:2025 OR abs:2025)",
+      "explanation": "Esta búsqueda en ArXiv busca artículos que contengan términos relacionados con la inteligencia artificial y la medicina, publicados entre 2020 y 2025."
+    },
+    {
+      "source": "semantic scholar",
+      "query_string": "artificial intelligence AND medicine AND (\"2020\" OR \"2021\" OR \"2022\" OR \"2023\" OR \"2024\" OR \"2025\")",
+      "explanation": "Esta búsqueda en Semantic Scholar busca artículos que contengan términos relacionados con la inteligencia artificial y la medicina, publicados entre 2020 y 2025."
+    }
+  ],
+  "base_boolean_query": "(artificial intelligence OR machine learning OR deep learning) AND (medicine OR healthcare) AND (2020 OR 2021 OR 2022 OR 2023 OR 2024 OR 2025)"
+}

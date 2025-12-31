@@ -1,0 +1,41 @@
+{
+  "terms": {
+    "primary_terms": [
+      "Python agent framework",
+      "agent framework",
+      "Python framework"
+    ],
+    "synonyms": {
+      "Python agent framework": [
+        "Python agent-based framework",
+        "Python multi-agent framework"
+      ],
+      "agent framework": [
+        "multi-agent framework",
+        "agent-based framework"
+      ]
+    },
+    "related_terms": [
+      "artificial intelligence",
+      "machine learning",
+      "software development"
+    ],
+    "excluded_terms": [
+      "review",
+      "survey"
+    ]
+  },
+  "queries": [
+    {
+      "source": "arxiv",
+      "query_string": "(ti:\"Python agent framework\" OR abs:\"Python agent framework\") AND (ti:framework OR abs:framework)",
+      "explanation": "Se buscan artículos en arXiv que contengan el término \"Python agent framework\" en el título o resumen, y que también mencionen \"framework\" en el título o resumen. La búsqueda se limita a los años 2020-2025."
+    },
+    {
+      "source": "semantic_scholar",
+      "query_string": "\"Python agent framework\" software development",
+      "explanation": "Se buscan artículos en Semantic Scholar que contengan el término \"Python agent framework\" y que también mencionen \"software development\". La búsqueda se limita a los años 2020-2025."
+    }
+  ],
+  "base_boolean_query": "(\"Python agent framework\" OR agent framework OR Python framework) AND (artificial intelligence OR machine learning OR software development) AND PUBYEAR > 2019"
+}
