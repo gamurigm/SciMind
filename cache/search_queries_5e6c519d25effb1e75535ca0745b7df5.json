@@ -1,0 +1,36 @@
+{
+  "terms": {
+    "primary_terms": [
+      "climate change",
+      "renewable energy",
+      "impact"
+    ],
+    "synonyms": {
+      "climate change": [
+        "global warming",
+        "greenhouse effect"
+      ],
+      "renewable energy": [
+        "solar energy",
+        "wind energy",
+        "geothermal energy"
+      ]
+    },
+    "related_terms": [
+      "sustainability",
+      "energy policy"
+    ],
+    "excluded_terms": [
+      "review",
+      "survey"
+    ]
+  },
+  "queries": [
+    {
+      "source": "arxiv",
+      "query_string": "(ti:\"climate change\" OR abs:\"climate change\") AND (ti:\"renewable energy\" OR abs:\"renewable energy\")",
+      "explanation": "Se buscan artículos que aborden el impacto de la energía renovable en el cambio climático. La búsqueda se realiza en el título y resumen de los artículos en el repositorio arXiv."
+    }
+  ],
+  "base_boolean_query": "climate change AND renewable energy"
+}

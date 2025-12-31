@@ -1,0 +1,43 @@
+{
+  "terms": {
+    "primary_terms": [
+      "artificial intelligence",
+      "medicine",
+      "ai in medicine"
+    ],
+    "synonyms": {
+      "artificial intelligence": [
+        "machine learning",
+        "deep learning",
+        "neural networks"
+      ],
+      "medicine": [
+        "medical",
+        "healthcare",
+        "biomedical"
+      ]
+    },
+    "related_terms": [
+      "health informatics",
+      "medical imaging",
+      "predictive analytics"
+    ],
+    "excluded_terms": [
+      "review",
+      "survey"
+    ]
+  },
+  "queries": [
+    {
+      "source": "arxiv",
+      "query_string": "(ti:artificial intelligence OR ti:machine learning OR ti:deep learning OR ti:neural networks) AND (ti:medicine OR ti:medical OR ti:healthcare OR ti:biomedical)",
+      "explanation": "Se buscan artículos que exploren el uso de inteligencia artificial en medicina. Se incluyen términos relacionados con la inteligencia artificial y la medicina, y se excluyen artículos de revisión y encuestas."
+    },
+    {
+      "source": "semantic_scholar",
+      "query_string": "artificial intelligence medicine",
+      "explanation": "Se buscan artículos que exploren el uso de inteligencia artificial en medicina. Se incluyen términos relacionados con la inteligencia artificial y la medicina."
+    }
+  ],
+  "base_boolean_query": "artificial intelligence AND medicine"
+}

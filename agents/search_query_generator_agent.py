@@ -94,7 +94,7 @@ Your task is to generate search queries optimized for multiple academic sources.
 - Ejemplo: (ti:"machine learning" OR abs:"machine learning") AND (ti:security OR abs:security)
 
 ### COMMON RULES
-1. **NO DATES**: DO NOT include years (e.g., "2023", "2020-2025") in the `query_string`. The date filtering is handled by the API client code separately. Including dates here will break the search.
+1. **NO DATES**: DO NOT include years, dates, or year prefixes (e.g., "2023", "2020-2025", "y:2024", "year:2022") in the `query_string`. This is CRITICAL. The date filtering is handled automatically by the backend. Including dates in the query string WILL cause the search to fail.
 2. **ENGLISH TERMS**: The queries must use English terms.
 3. **SPANISH EXPLANATIONS**: The `explanation` field must be in Spanish.
 
@@ -120,6 +120,7 @@ IMPORTANT: Respond ONLY with a valid JSON with this exact structure (use 'query_
 }
 
 CRITICAL: The 'explanation' field must be in Spanish. All search terms and queries must be in English.
+STRICTLY NO DATES OR YEARS IN THE query_string.
 Do not include any text outside the JSON block.
 """
 
@@ -163,7 +164,6 @@ Research Questions:
 {chr(10).join(f'- {q}' for q in research_questions)}
 
 Target Sources: {', '.join(active_sources)}
-Date Range: {date_range[0]}-{date_range[1]}
 
 Please generate optimized search queries for these sources.
 REMEMBER: Queries in English, Explanations in Spanish."""

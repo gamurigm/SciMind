@@ -1389,5 +1389,3098 @@
       "Términos de búsqueda generados con éxito."
     ],
     "progress": 70
+  },
+  "slr_01510bf8": {
+    "protocol": {
+      "research_topic": "Artificial Intelligence in Medicine",
+      "research_title": "SLR: Artificial Intelligence in Medicine",
+      "research_questions": [
+        {
+          "id": "RQ1",
+          "question": "How is AI used?",
+          "question_type": "primary",
+          "objective": "",
+          "keywords": [],
+          "population": null,
+          "intervention": null,
+          "comparison": null,
+          "outcome": null,
+          "context": null
+        }
+      ],
+      "objectives": [],
+      "criteria": {
+        "inclusion": [
+          {
+            "id": "IC1",
+            "description": "Artículos publicados en los últimos 5 años (2020-2025)"
+          },
+          {
+            "id": "IC2",
+            "description": "Trabajos académicos de fuentes primarias"
+          }
+        ],
+        "exclusion": [
+          {
+            "id": "EC1",
+            "description": "Artículos previos a 2020"
+          },
+          {
+            "id": "EC2",
+            "description": "Literatura gris o no académica"
+          }
+        ]
+      },
+      "quality_criteria": {
+        "criteria": [
+          {
+            "id": "Q1",
+            "question": "Is the research objective clearly stated?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q2",
+            "question": "Is the methodology adequately described?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q3",
+            "question": "Are the results clearly presented?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q4",
+            "question": "Are limitations discussed?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q5",
+            "question": "Are conclusions supported by data?",
+            "max_score": 1,
+            "weight": 1.0
+          }
+        ],
+        "min_score_threshold": 0.6
+      },
+      "search_strategy": {
+        "primary_terms": [
+          "artificial intelligence",
+          "medicine",
+          "ai in medicine"
+        ],
+        "synonyms": {
+          "artificial intelligence": [
+            "machine learning",
+            "deep learning",
+            "neural networks"
+          ],
+          "medicine": [
+            "medical",
+            "healthcare",
+            "biomedical"
+          ]
+        },
+        "boolean_query": "artificial intelligence AND medicine",
+        "source_queries": [
+          {
+            "source": "arxiv",
+            "query_string": "(ti:artificial intelligence OR ti:machine learning OR ti:deep learning OR ti:neural networks) AND (ti:medicine OR ti:medical OR ti:healthcare OR ti:biomedical)",
+            "explanation": "Se buscan artículos que exploren el uso de inteligencia artificial en medicina. Se incluyen términos relacionados con la inteligencia artificial y la medicina, y se excluyen artículos de revisión y encuestas."
+          },
+          {
+            "source": "semantic_scholar",
+            "query_string": "artificial intelligence medicine",
+            "explanation": "Se buscan artículos que exploren el uso de inteligencia artificial en medicina. Se incluyen términos relacionados con la inteligencia artificial y la medicina."
+          }
+        ]
+      },
+      "active_sources": [
+        "arxiv",
+        "semantic_scholar"
+      ],
+      "date_range": [
+        2020,
+        2025
+      ],
+      "languages": [
+        "en",
+        "es"
+      ]
+    },
+    "papers": [
+      {
+        "id": "6a8a8618",
+        "title": "History of artificial intelligence in medicine",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0016510720344667",
+        "abstract": "… Artificial intelligence (AI) was first described in 1950; however, several limitations in early models prevented widespread acceptance and application to medicine. … age in medicine where …",
+        "authors": [
+          "V Kaul",
+          "S Enslin",
+          "SA Gross"
+        ],
+        "year": 2020,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full content of History of artificial intelligence in medicine would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "38a159c7",
+        "title": "Artificial intelligence in medicine: today and tomorrow",
+        "url": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2020.00027/full?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text",
+        "abstract": "… a 4P model of medicine (Predictive, Preventive, … intelligent medical technologies is enabling the development of a new field in medicine: augmented medicine, ie, the use of new medical …",
+        "authors": [
+          "G Briganti",
+          "O Le Moine"
+        ],
+        "year": 2020,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full content of Artificial intelligence in medicine: today and tomorrow would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "9a869702",
+        "title": "Artificial intelligence in medicine: where are we now?",
+        "url": "https://www.sciencedirect.com/science/article/pii/S1076633219304581",
+        "abstract": "Artificial intelligence in medicine has made dramatic progress … up-to-date review of artificial intelligence in medicine, with a … of artificial intelligence in a technologically advanced future. …",
+        "authors": [
+          "S Kulkarni",
+          "N Seneviratne",
+          "MS Baig",
+          "AHA Khan"
+        ],
+        "year": 2020,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full content of Artificial intelligence in medicine: where are we now? would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "d3f25bbe",
+        "title": "Artificial intelligence in medicine",
+        "url": "https://www.nejm.org/doi/abs/10.1056/NEJMe2206291",
+        "abstract": "… AI and machine learning and their uses in medicine requires the … Medicine is much different from other areas where AI is … same standards applied to other medical technologies. This will …",
+        "authors": [
+          "AL Beam",
+          "JM Drazen",
+          "IS Kohane"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full content of Artificial intelligence in medicine would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "beca4ff5",
+        "title": "Algorithmic fairness in artificial intelligence for medicine and healthcare",
+        "url": "https://www.nature.com/articles/s41551-023-01056-8",
+        "abstract": "… medicine and healthcare, through diverse viewpoints spanning medicine, machine learning … implicitly encoded in the processes generating medical data. These inequalities are not …",
+        "authors": [
+          "RJ Chen",
+          "JJ Wang",
+          "DFK Williamson",
+          "TY Chen"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full content of Algorithmic fairness in artificial intelligence for medicine and healthcare would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "5183d645",
+        "title": "Ethical issues of artificial intelligence in medicine and healthcare",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8826344/",
+        "abstract": "… artificial intelligence with the healthcare system, practitioners and specialists should consider all four medical … negative aspects of artificial intelligence in medical science. For instance: …",
+        "authors": [
+          "DD Farhud",
+          "S Zokaei"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full content of Ethical issues of artificial intelligence in medicine and healthcare would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "45a9cc67",
+        "title": "Artificial intelligence in medical education: a cross-sectional needs assessment",
+        "url": "https://link.springer.com/article/10.1186/s12909-022-03852-3",
+        "abstract": "… As the information age wanes, enabling the prevalence of the artificial intelligence age; … on the possible influences of artificial intelligence on medicine, and to determine the needs …",
+        "authors": [
+          "MM Civaner",
+          "Y Uncu",
+          "F Bulut",
+          "EG Chalil",
+          "A Tatli"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full content of Artificial intelligence in medical education: a cross-sectional needs assessment would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "15f0c1e2",
+        "title": "Artificial intelligence in medical imaging",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0730725X19307556",
+        "abstract": "… shift?” then clearly the most obvious response is artificial intelligence. AI has multiple potential applications in medicine and medical uses will attract attention and resources, but there …",
+        "authors": [
+          "JC Gore"
+        ],
+        "year": 2020,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full content of Artificial intelligence in medical imaging would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "6f50ff15",
+        "title": "ChatGPT and generative artificial intelligence for medical education: potential impact and opportunity",
+        "url": "https://journals.lww.com/academicmedicine/fulltext/2024/01000/chatgpt_and_generative_artificial_intelligence_for.11.aspx?",
+        "abstract": "… ChatGPT has ushered in a new era of artificial intelligence (AI) … medical education • Tolsgaard MG, Pusic MV, Sebok-Syer SS, et al. The fundamentals of artificial intelligence in medical …",
+        "authors": [
+          "CK Boscardin",
+          "B Gin",
+          "PB Golde",
+          "KE Hauer"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full content of ChatGPT and generative artificial intelligence for medical education: potential impact and opportunity would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "3a89d3e9",
+        "title": "The role of ChatGPT, generative language models, and artificial intelligence in medical education: a conversation with ChatGPT and a call for papers",
+        "url": "https://mededu.jmir.org/2023/1/e46885/",
+        "abstract": "… patient simulation and quizzes for medical students; critiqued a … artificial intelligence (AI); and helped to draft a call for papers for a new theme issue to be launched in JMIR Medical …",
+        "authors": [
+          "G Eysenbach"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full content of The role of ChatGPT, generative language models, and artificial intelligence in medical education: a conversation with ChatGPT and a call for papers would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "86e57955",
+        "title": "Artificial intelligence and machine learning for medical imaging: A technology review",
+        "url": "https://www.sciencedirect.com/science/article/pii/S1120179721001733",
+        "abstract": "… With AI becoming a more mainstream tool for typical medical … -art machine learning methods and their application to medical … ubiquitous tool in any medical image analysis workflow and …",
+        "authors": [
+          "A Barragán-Montero",
+          "U Javaid",
+          "G Valdés",
+          "D Nguyen"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full content of Artificial intelligence and machine learning for medical imaging: A technology review would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "720bb444",
+        "title": "Checklist for artificial intelligence in medical imaging (CLAIM): a guide for authors and reviewers",
+        "url": "https://pubs.rsna.org/doi/abs/10.1148/ryai.2020200029",
+        "abstract": "… manuscripts in medical imaging, we propose CLAIM, the Checklist for AI in Medical Imaging (… extended to address applications of AI in medical imaging that include classification, image …",
+        "authors": [
+          "J Mongan",
+          "L Moy",
+          "CE Kahn Jr"
+        ],
+        "year": 2020,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full content of Checklist for artificial intelligence in medical imaging (CLAIM): a guide for authors and reviewers would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "18b14ade",
+        "title": "Approval of artificial intelligence and machine learning-based medical devices in the USA and Europe (2015–20): a comparative analysis",
+        "url": "https://www.thelancet.com/journals/landig/article/PIIS2589-7500(20)30292-2/fulltext?ref=salesforce-research",
+        "abstract": "… of interest in artificial intelligence and machine learning (AI/ML)-based medical devices. … Finally, we classified the AI/ML-based medical devices to the 19 medical specialties on the …",
+        "authors": [
+          "UJ Muehlematter",
+          "P Daniore"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full content of Approval of artificial intelligence and machine learning-based medical devices in the USA and Europe (2015–20): a comparative analysis would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "22ccb889",
+        "title": "Artificial intelligence and machine learning in clinical medicine, 2023",
+        "url": "https://www.nejm.org/doi/abs/10.1056/NEJMra2302038",
+        "abstract": "… As computers and the concept of artificial intelligence (AI) were almost simultaneously developed in the 1940s and 1950s, the field of medicine was quick to see their potential …",
+        "authors": [
+          "CJ Haug",
+          "JM Drazen"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full content of Artificial intelligence and machine learning in clinical medicine, 2023 would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "2825b93b",
+        "title": "Explainable and interpretable artificial intelligence in medicine: a systematic bibliometric review",
+        "url": "https://link.springer.com/article/10.1007/s44163-024-00114-7",
+        "abstract": "… capabilities and limitations of artificial intelligence. Researchers are … artificial intelligence in aiding medical diagnosis and therapy, and the creation of interpretable artificial intelligence …",
+        "authors": [
+          "M Frasca",
+          "D La Torre",
+          "G Pravettoni",
+          "I Cutica"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full content of Explainable and interpretable artificial intelligence in medicine: a systematic bibliometric review would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "f8807751",
+        "title": "Artificial intelligence in medical imaging: switching from radiographic pathological data to clinically meaningful endpoints",
+        "url": "https://www.thelancet.com/journals/landig/article/PIIS2589-7500(20)30160-6/fulltext",
+        "abstract": "… Artificial intelligence (AI) is a disruptive technology that involves the use of computerised … The use of artificial intelligence (AI) in diagnostic medical imaging is undergoing extensive …",
+        "authors": [
+          "O Oren",
+          "BJ Gersh",
+          "DL Bhatt"
+        ],
+        "year": 2020,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full content of Artificial intelligence in medical imaging: switching from radiographic pathological data to clinically meaningful endpoints would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "971353d0",
+        "title": "Artificial intelligence in healthcare",
+        "url": "https://books.google.com/books?hl=en&lr=&id=FDLXDwAAQBAJ&oi=fnd&pg=PP1&dq=Artificial+Intelligence+in+Medicine&ots=-TKPOFyeIx&sig=2PBYu401J2KU8u73ptV4oluOx84",
+        "abstract": "… Precision medicine 28 2.3 Artificial intelligence and medical … healthcare artificial intelligence 237 10.3 Artificial intelligence’s … health systems and data in the artificial intelligence age 253 …",
+        "authors": [
+          "A Bohr",
+          "K Memarzadeh"
+        ],
+        "year": 2020,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full content of Artificial intelligence in healthcare would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "ffcb8502",
+        "title": "Artificial intelligence: How is it changing medical sciences and its future?",
+        "url": "https://journals.lww.com/ijd/fulltext/2020/65050/artificial_intelligence__how_is_it_changing.6.aspx",
+        "abstract": "… experts in the field of medical sciences. Some … medical sciences. The motivation of this article is to discuss the ways in which artificial intelligence is changing the landscape of medical …",
+        "authors": [
+          "K Basu",
+          "R Sinha",
+          "A Ong",
+          "T Basu"
+        ],
+        "year": 2020,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full content of Artificial intelligence: How is it changing medical sciences and its future? would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "3692c2f2",
+        "title": "Investigating the impacting factors for the healthcare professionals to adopt artificial intelligence-based medical diagnosis support system (AIMDSS)",
+        "url": "https://link.springer.com/article/10.1007/s10479-018-2818-y",
+        "abstract": "… have done on artificial intelligence medical diagnosis was … are using a AIMDSS to enhance medical diagnosis in reading CT … Medical diagnosis impacts significantly to peoples’ health …",
+        "authors": [
+          "W Fan",
+          "J Liu",
+          "S Zhu",
+          "PM Pardalos"
+        ],
+        "year": 2020,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full content of Investigating the impacting factors for the healthcare professionals to adopt artificial intelligence-based medical diagnosis support system (AIMDSS) would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "18423773",
+        "title": "Artificial intelligence in health care: a report from the National Academy of Medicine",
+        "url": "https://jamanetwork.com/journals/jama/article-abstract/2757958",
+        "abstract": "The promise of artificial intelligence (AI) in health care offers substantial opportunities to improve patient and clinical team outcomes, reduce costs, and influence population health. …",
+        "authors": [
+          "ME Matheny",
+          "D Whicher",
+          "ST Israni"
+        ],
+        "year": 2020,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full content of Artificial intelligence in health care: a report from the National Academy of Medicine would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "42df625d",
+        "title": "Privacy-preserving machine learning for healthcare: open challenges and future perspectives",
+        "url": "https://arxiv.org/pdf/2303.15563v1",
+        "abstract": "Machine Learning (ML) has recently shown tremendous success in modeling various healthcare prediction tasks, ranging from disease diagnosis and prognosis to patient treatment. Due to the sensitive nature of medical data, privacy must be considered along the entire ML pipeline, from model training to inference. In this paper, we conduct a review of recent literature concerning Privacy-Preserving Machine Learning (PPML) for healthcare. We primarily focus on privacy-preserving training and inference-as-a-service, and perform a comprehensive review of existing trends, identify challenges, and discuss opportunities for future research directions. The aim of this review is to guide the development of private and efficient ML models in healthcare, with the prospects of translating research efforts into real-world settings.",
+        "authors": [
+          "Alejandro Guerra-Manzanares",
+          "L. Julian Lechuga Lopez",
+          "Michail Maniatakos",
+          "Farah E. Shamout"
+        ],
+        "year": 2023,
+        "doi": "10.1007/978-3-031-39539-0_3",
+        "source": "arxiv",
+        "content": "Full content of Privacy-preserving machine learning for healthcare: open challenges and future perspectives would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "64b81a0b",
+        "title": "PePR: Performance Per Resource Unit as a Metric to Promote Small-Scale Deep Learning in Medical Image Analysis",
+        "url": "https://arxiv.org/pdf/2403.12562v2",
+        "abstract": "The recent advances in deep learning (DL) have been accelerated by access to large-scale data and compute. These large-scale resources have been used to train progressively larger models which are resource intensive in terms of compute, data, energy, and carbon emissions. These costs are becoming a new type of entry barrier to researchers and practitioners with limited access to resources at such scale, particularly in the Global South. In this work, we take a comprehensive look at the landscape of existing DL models for medical image analysis tasks and demonstrate their usefulness in settings where resources are limited. To account for the resource consumption of DL models, we introduce a novel measure to estimate the performance per resource unit, which we call the PePR score. Using a diverse family of 131 unique DL architectures (spanning 1M to 130M trainable parameters) and three medical image datasets, we capture trends about the performance-resource trade-offs. In applications like medical image analysis, we argue that small-scale, specialized models are better than striving for large-scale models. Furthermore, we show that using existing pretrained models that are fine-tuned on new data can significantly reduce the computational resources and data required compared to training models from scratch. We hope this work will encourage the community to focus on improving AI equity by developing methods and models with smaller resource footprints.",
+        "authors": [
+          "Raghavendra Selvan",
+          "Bob Pepin",
+          "Christian Igel",
+          "Gabrielle Samuel",
+          "Erik B Dam"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "arxiv",
+        "content": "Full content of PePR: Performance Per Resource Unit as a Metric to Promote Small-Scale Deep Learning in Medical Image Analysis would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "b5e0f9b0",
+        "title": "Learning predictive checklists from continuous medical data",
+        "url": "https://arxiv.org/pdf/2211.07076v1",
+        "abstract": "Checklists, while being only recently introduced in the medical domain, have become highly popular in daily clinical practice due to their combined effectiveness and great interpretability. Checklists are usually designed by expert clinicians that manually collect and analyze available evidence. However, the increasing quantity of available medical data is calling for a partially automated checklist design. Recent works have taken a step in that direction by learning predictive checklists from categorical data. In this work, we propose to extend this approach to accomodate learning checklists from continuous medical data using mixed-integer programming approach. We show that this extension outperforms a range of explainable machine learning baselines on the prediction of sepsis from intensive care clinical trajectories.",
+        "authors": [
+          "Yukti Makhija",
+          "Edward De Brouwer",
+          "Rahul G. Krishnan"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "arxiv",
+        "content": "Full content of Learning predictive checklists from continuous medical data would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "11fff3c7",
+        "title": "Meta-Learning of NAS for Few-shot Learning in Medical Image Applications",
+        "url": "https://arxiv.org/pdf/2203.08951v1",
+        "abstract": "Deep learning methods have been successful in solving tasks in machine learning and have made breakthroughs in many sectors owing to their ability to automatically extract features from unstructured data. However, their performance relies on manual trial-and-error processes for selecting an appropriate network architecture, hyperparameters for training, and pre-/post-procedures. Even though it has been shown that network architecture plays a critical role in learning feature representation feature from data and the final performance, searching for the best network architecture is computationally intensive and heavily relies on researchers' experience. Automated machine learning (AutoML) and its advanced techniques i.e. Neural Architecture Search (NAS) have been promoted to address those limitations. Not only in general computer vision tasks, but NAS has also motivated various applications in multiple areas including medical imaging. In medical imaging, NAS has significant progress in improving the accuracy of image classification, segmentation, reconstruction, and more. However, NAS requires the availability of large annotated data, considerable computation resources, and pre-defined tasks. To address such limitations, meta-learning has been adopted in the scenarios of few-shot learning and multiple tasks. In this book chapter, we first present a brief review of NAS by discussing well-known approaches in search space, search strategy, and evaluation strategy. We then introduce various NAS approaches in medical imaging with different applications such as classification, segmentation, detection, reconstruction, etc. Meta-learning in NAS for few-shot learning and multiple tasks is then explained. Finally, we describe several open problems in NAS.",
+        "authors": [
+          "Viet-Khoa Vo-Ho",
+          "Kashu Yamazaki",
+          "Hieu Hoang",
+          "Minh-Triet Tran",
+          "Ngan Le"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "arxiv",
+        "content": "Full content of Meta-Learning of NAS for Few-shot Learning in Medical Image Applications would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "136efcf6",
+        "title": "Development and Validation of ML-DQA -- a Machine Learning Data Quality Assurance Framework for Healthcare",
+        "url": "https://arxiv.org/pdf/2208.02670v1",
+        "abstract": "The approaches by which the machine learning and clinical research communities utilize real world data (RWD), including data captured in the electronic health record (EHR), vary dramatically. While clinical researchers cautiously use RWD for clinical investigations, ML for healthcare teams consume public datasets with minimal scrutiny to develop new algorithms. This study bridges this gap by developing and validating ML-DQA, a data quality assurance framework grounded in RWD best practices. The ML-DQA framework is applied to five ML projects across two geographies, different medical conditions, and different cohorts. A total of 2,999 quality checks and 24 quality reports were generated on RWD gathered on 247,536 patients across the five projects. Five generalizable practices emerge: all projects used a similar method to group redundant data element representations; all projects used automated utilities to build diagnosis and medication data elements; all projects used a common library of rules-based transformations; all projects used a unified approach to assign data quality checks to data elements; and all projects used a similar approach to clinical adjudication. An average of 5.8 individuals, including clinicians, data scientists, and trainees, were involved in implementing ML-DQA for each project and an average of 23.4 data elements per project were either transformed or removed in response to ML-DQA. This study demonstrates the importance role of ML-DQA in healthcare projects and provides teams a framework to conduct these essential activities.",
+        "authors": [
+          "Mark Sendak",
+          "Gaurav Sirdeshmukh",
+          "Timothy Ochoa",
+          "Hayley Premo",
+          "Linda Tang",
+          "Kira Niederhoffer",
+          "Sarah Reed",
+          "Kaivalya Deshpande",
+          "Emily Sterrett",
+          "Melissa Bauer",
+          "Laurie Snyder",
+          "Afreen Shariff",
+          "David Whellan",
+          "Jeffrey Riggio",
+          "David Gaieski",
+          "Kristin Corey",
+          "Megan Richards",
+          "Michael Gao",
+          "Marshall Nichols",
+          "Bradley Heintze",
+          "William Knechtle",
+          "William Ratliff",
+          "Suresh Balu"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "arxiv",
+        "content": "Full content of Development and Validation of ML-DQA -- a Machine Learning Data Quality Assurance Framework for Healthcare would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "18924b42",
+        "title": "An Empirical Study of Representation Learning for Reinforcement Learning in Healthcare",
+        "url": "https://arxiv.org/pdf/2011.11235v1",
+        "abstract": "Reinforcement Learning (RL) has recently been applied to sequential estimation and prediction problems identifying and developing hypothetical treatment strategies for septic patients, with a particular focus on offline learning with observational data. In practice, successful RL relies on informative latent states derived from sequential observations to develop optimal treatment strategies. To date, how best to construct such states in a healthcare setting is an open question. In this paper, we perform an empirical study of several information encoding architectures using data from septic patients in the MIMIC-III dataset to form representations of a patient state. We evaluate the impact of representation dimension, correlations with established acuity scores, and the treatment policies derived from them. We find that sequentially formed state representations facilitate effective policy learning in batch settings, validating a more thoughtful approach to representation learning that remains faithful to the sequential and partial nature of healthcare data.",
+        "authors": [
+          "Taylor W. Killian",
+          "Haoran Zhang",
+          "Jayakumar Subramanian",
+          "Mehdi Fatemi",
+          "Marzyeh Ghassemi"
+        ],
+        "year": 2020,
+        "doi": null,
+        "source": "arxiv",
+        "content": "Full content of An Empirical Study of Representation Learning for Reinforcement Learning in Healthcare would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "6407e3c5",
+        "title": "Towards More Efficient Data Valuation in Healthcare Federated Learning using Ensembling",
+        "url": "https://arxiv.org/pdf/2209.05424v1",
+        "abstract": "Federated Learning (FL) wherein multiple institutions collaboratively train a machine learning model without sharing data is becoming popular. Participating institutions might not contribute equally, some contribute more data, some better quality data or some more diverse data. To fairly rank the contribution of different institutions, Shapley value (SV) has emerged as the method of choice. Exact SV computation is impossibly expensive, especially when there are hundreds of contributors. Existing SV computation techniques use approximations. However, in healthcare where the number of contributing institutions are likely not of a colossal scale, computing exact SVs is still exorbitantly expensive, but not impossible. For such settings, we propose an efficient SV computation technique called SaFE (Shapley Value for Federated Learning using Ensembling). We empirically show that SaFE computes values that are close to exact SVs, and that it performs better than current SV approximations. This is particularly relevant in medical imaging setting where widespread heterogeneity across institutions is rampant and fast accurate data valuation is required to determine the contribution of each participant in multi-institutional collaborative learning.",
+        "authors": [
+          "Sourav Kumar",
+          "A. Lakshminarayanan",
+          "Ken Chang",
+          "Feri Guretno",
+          "Ivan Ho Mien",
+          "Jayashree Kalpathy-Cramer",
+          "Pavitra Krishnaswamy",
+          "Praveer Singh"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "arxiv",
+        "content": "Full content of Towards More Efficient Data Valuation in Healthcare Federated Learning using Ensembling would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "b587dc4d",
+        "title": "Learning Optimal Dynamic Treatment Regimes Using Causal Tree Methods in Medicine",
+        "url": "https://arxiv.org/pdf/2204.07124v2",
+        "abstract": "Dynamic treatment regimes (DTRs) are used in medicine to tailor sequential treatment decisions to patients by considering patient heterogeneity. Common methods for learning optimal DTRs, however, have shortcomings: they are typically based on outcome prediction and not treatment effect estimation, or they use linear models that are restrictive for patient data from modern electronic health records. To address these shortcomings, we develop two novel methods for learning optimal DTRs that effectively handle complex patient data. We call our methods DTR-CT and DTR-CF. Our methods are based on a data-driven estimation of heterogeneous treatment effects using causal tree methods, specifically causal trees and causal forests, that learn non-linear relationships, control for time-varying confounding, are doubly robust, and explainable. To the best of our knowledge, our paper is the first that adapts causal tree methods for learning optimal DTRs. We evaluate our proposed methods using synthetic data and then apply them to real-world data from intensive care units. Our methods outperform state-of-the-art baselines in terms of cumulative regret and percentage of optimal decisions by a considerable margin. Our work improves treatment recommendations from electronic health record and is thus of direct relevance for personalized medicine.",
+        "authors": [
+          "Theresa Blümlein",
+          "Joel Persson",
+          "Stefan Feuerriegel"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "arxiv",
+        "content": "Full content of Learning Optimal Dynamic Treatment Regimes Using Causal Tree Methods in Medicine would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "d6c87753",
+        "title": "Exploring Contrastive Learning in Human Activity Recognition for Healthcare",
+        "url": "https://arxiv.org/pdf/2011.11542v3",
+        "abstract": "Human Activity Recognition (HAR) constitutes one of the most important tasks for wearable and mobile sensing given its implications in human well-being and health monitoring. Motivated by the limitations of labeled datasets in HAR, particularly when employed in healthcare-related applications, this work explores the adoption and adaptation of SimCLR, a contrastive learning technique for visual representations, to HAR. The use of contrastive learning objectives causes the representations of corresponding views to be more similar, and those of non-corresponding views to be more different. After an extensive evaluation exploring 64 combinations of different signal transformations for augmenting the data, we observed significant performance differences owing to the order and the function thereof. In particular, preliminary results indicated an improvement over supervised and unsupervised learning methods when using fine-tuning and random rotation for augmentation, however, future work should explore under which conditions SimCLR is beneficial for HAR systems and other healthcare-related applications.",
+        "authors": [
+          "Chi Ian Tang",
+          "Ignacio Perez-Pozuelo",
+          "Dimitris Spathis",
+          "Cecilia Mascolo"
+        ],
+        "year": 2020,
+        "doi": null,
+        "source": "arxiv",
+        "content": "Full content of Exploring Contrastive Learning in Human Activity Recognition for Healthcare would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "6a8646c4",
+        "title": "Applied Artificial Intelligence: Medicine, Biology, Chemistry, Financial, Games, Engineering",
+        "url": "https://www.semanticscholar.org/paper/Applied-Artificial-Intelligence%3A-Medicine%2C-Biology%2C/da4e652ee9bad3127beb2b948782250123c16994",
+        "abstract": "",
+        "authors": [],
+        "year": 2023,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "Full content of Applied Artificial Intelligence: Medicine, Biology, Chemistry, Financial, Games, Engineering would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "3cf65e41",
+        "title": "Artificial Intelligence (AI) Applications in Drug Discovery and Drug Delivery: Revolutionizing Personalized Medicine",
+        "url": "https://www.semanticscholar.org/paper/Artificial-Intelligence-(AI)-Applications-in-Drug-Serrano-Luciano/17d251561931cc33b4fca14cae425dbd8be998e0",
+        "abstract": "This review article will present a comprehensive overview of AI’s applications in the pharmaceutical industry, covering areas such as drug discovery, target optimization, personalized medicine, drug safety, and more.\nExpand",
+        "authors": [
+          "D. Serrano",
+          "F. C. Luciano",
+          "A. Lalatsa"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "Full content of Artificial Intelligence (AI) Applications in Drug Discovery and Drug Delivery: Revolutionizing Personalized Medicine would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "9782e939",
+        "title": "A Systematic Review and Meta-Analysis of Artificial Intelligence Tools in Medicine and Healthcare: Applications, Considerations, Limitations, Motivation and Challenges",
+        "url": "https://www.semanticscholar.org/paper/A-Systematic-Review-and-Meta-Analysis-of-Artificial-Younis-Eisa/5062b5b11fa9a528a3ae31da099c51555b8c6a0f",
+        "abstract": "ChatGPT’s diverse medical applications demonstrate its potential for innovation, serving as a valuable resource for students, academics, and researchers in healthcare, as well as a guide for students, academics, and researchers in healthcare.\nExpand",
+        "authors": [
+          "Hussain A. Younis",
+          "T. Eisa",
+          "H. Younis"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "Full content of A Systematic Review and Meta-Analysis of Artificial Intelligence Tools in Medicine and Healthcare: Applications, Considerations, Limitations, Motivation and Challenges would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "d8b79eee",
+        "title": "Theranostics and artificial intelligence: new frontiers in personalized medicine",
+        "url": "https://www.semanticscholar.org/paper/Theranostics-and-artificial-intelligence%3A-new-in/79833fab01c356ecb4d9c20ae6757ff3c5103859",
+        "abstract": "The current applications of AI in theranostics are investigated and the horizons for future research and innovation are sought to broaden the horizons for future research and innovation.\nExpand",
+        "authors": [],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "Full content of Theranostics and artificial intelligence: new frontiers in personalized medicine would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "6a06edcb",
+        "title": "Artificial Intelligence in Medicine: Cross-Sectional Study Among Medical Students on Application, Education, and Ethical Aspects",
+        "url": "https://www.semanticscholar.org/paper/Artificial-Intelligence-in-Medicine%3A-Study-Among-on-Weidener-Fischer/c46cf0ff2d2d513db48cc432f7d5a8419495c368",
+        "abstract": "A pronounced discrepancy was revealed between the use of AI-based (chat) applications, such as ChatGPT, among medical students in Germany, Austria, and Switzerland and the teaching of AI in medical education.\nExpand",
+        "authors": [
+          "Lukas Weidener",
+          "Michael Fischer"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "Full content of Artificial Intelligence in Medicine: Cross-Sectional Study Among Medical Students on Application, Education, and Ethical Aspects would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "6ecdfe44",
+        "title": "Sparks of Artificial General Intelligence: Early experiments with GPT-4",
+        "url": "https://www.semanticscholar.org/paper/Sparks-of-Artificial-General-Intelligence%3A-Early-Bubeck-Chandrasekaran/8dbd57469bb32e6d57f23f5e765bf1c9ac8e080c",
+        "abstract": "It is argued that (this early version of) GPT-4 is part of a new cohort of LLMs (along with ChatGPT and Google's PaLM for example) that exhibit more general intelligence than previous AI models, and the rising capabilities and implications of these models are discussed.\nExpand",
+        "authors": [
+          "Sébastien Bubeck",
+          "Varun Chandrasekaran",
+          "Yi Zhang"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "Full content of Sparks of Artificial General Intelligence: Early experiments with GPT-4 would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "05330878",
+        "title": "Generative Artificial Intelligence Biases, Limitations and Risks in Nuclear Medicine: An Argument for Appropriate Use Framework and Recommendations.",
+        "url": "https://www.semanticscholar.org/paper/Generative-Artificial-Intelligence-Biases%2C-and-in-Currie-Hawk/3fa00e6eae6083ef312a95e7ce8eb01bc9ecbefd",
+        "abstract": "The limitations and biases of both text-to-text and text-to-image generative AI are explored using purported applications in medical imaging as case examples and appropriate use guidelines framed for use of generative AI in nuclear medicine are outlined.\nExpand",
+        "authors": [
+          "G. Currie",
+          "K. E. Hawk",
+          "Eric M. Rohren"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "Full content of Generative Artificial Intelligence Biases, Limitations and Risks in Nuclear Medicine: An Argument for Appropriate Use Framework and Recommendations. would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "a9fe4bf9",
+        "title": "Artificial Intelligence and Pain Medicine: An Introduction",
+        "url": "https://www.semanticscholar.org/paper/Artificial-Intelligence-and-Pain-Medicine%3A-An-Hagedorn-George/fb6bf4c685d5f9c2f0fb3032855d3c23580998b9",
+        "abstract": "The objective was to provide pain medicine physicians an overview of artificial intelligence, including important definitions to aid understanding, and to offer potential clinical applications pertinent to the specialty.\nExpand",
+        "authors": [
+          "J. Hagedorn",
+          "Tony K George",
+          "Rohit Aiyer",
+          "Keith Schmidt",
+          "John D Halamka",
+          "R. D'souza"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "Full content of Artificial Intelligence and Pain Medicine: An Introduction would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "a147a5bb",
+        "title": "Artificial intelligence in cardiovascular medicine: clinical applications.",
+        "url": "https://www.semanticscholar.org/paper/Artificial-intelligence-in-cardiovascular-medicine%3A-L%C3%BCscher-Wenzl/de1d99ba32eed22179487685faec8d15d5429ae0",
+        "abstract": "An overview of the current data revolution that has changed and will continue to change the face of clinical medicine radically, if properly used, to the benefit of physicians and patients alike is provided.\nExpand",
+        "authors": [
+          "Thomas F. Lüscher",
+          "F. Wenzl",
+          "F. D’Ascenzo",
+          "P. Friedman",
+          "Charalambos A Antoniades"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "Full content of Artificial intelligence in cardiovascular medicine: clinical applications. would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      }
+    ],
+    "prisma": {
+      "identification": {
+        "name": "Identification",
+        "count": 38,
+        "papers": [
+          "6a8a8618",
+          "38a159c7",
+          "9a869702",
+          "d3f25bbe",
+          "beca4ff5",
+          "5183d645",
+          "45a9cc67",
+          "15f0c1e2",
+          "6f50ff15",
+          "3a89d3e9",
+          "86e57955",
+          "720bb444",
+          "18b14ade",
+          "22ccb889",
+          "2825b93b",
+          "f8807751",
+          "971353d0",
+          "ffcb8502",
+          "3692c2f2",
+          "18423773",
+          "42df625d",
+          "64b81a0b",
+          "b5e0f9b0",
+          "11fff3c7",
+          "136efcf6",
+          "18924b42",
+          "6407e3c5",
+          "b587dc4d",
+          "d6c87753",
+          "6a8646c4",
+          "3cf65e41",
+          "9782e939",
+          "d8b79eee",
+          "6a06edcb",
+          "6ecdfe44",
+          "05330878",
+          "a9fe4bf9",
+          "a147a5bb"
+        ]
+      },
+      "duplicates_removed": {
+        "name": "Duplicates Removed",
+        "count": 0,
+        "papers": []
+      },
+      "screening": {
+        "name": "Screening",
+        "count": 0,
+        "papers": []
+      },
+      "excluded_screening": {
+        "name": "Excluded (Screening)",
+        "count": 0,
+        "papers": []
+      },
+      "eligibility": {
+        "name": "Eligibility",
+        "count": 0,
+        "papers": []
+      },
+      "excluded_eligibility": {
+        "name": "Excluded (Eligibility)",
+        "count": 0,
+        "papers": []
+      },
+      "included": {
+        "name": "Included",
+        "count": 0,
+        "papers": []
+      }
+    },
+    "step": "graph_completed",
+    "logs": [
+      "Sesión iniciada.",
+      "Protocolo de investigación creado.",
+      "Generando términos de búsqueda para múltiples fuentes...",
+      "Términos de búsqueda generados con éxito.",
+      "Generando términos de búsqueda para múltiples fuentes...",
+      "Términos de búsqueda generados con éxito.",
+      "Generando términos de búsqueda para múltiples fuentes...",
+      "Términos de búsqueda generados con éxito.",
+      "Generando términos de búsqueda para múltiples fuentes...",
+      "Términos de búsqueda generados con éxito.",
+      "Generando términos de búsqueda para múltiples fuentes...",
+      "Términos de búsqueda generados con éxito.",
+      "Generando términos de búsqueda para múltiples fuentes...",
+      "Términos de búsqueda generados con éxito.",
+      "Generando términos de búsqueda para múltiples fuentes...",
+      "Términos de búsqueda generados con éxito.",
+      "Generando términos de búsqueda para múltiples fuentes...",
+      "Términos de búsqueda generados con éxito.",
+      "Iniciando flujo de trabajo con LangGraph...",
+      "Ejecutando agentes: Screener -> Parser -> Graphiti -> Writer...",
+      "Iniciando flujo de trabajo con LangGraph...",
+      "Ejecutando agentes: Screener -> Parser -> Graphiti -> Writer...",
+      "Procesamiento completado y reporte generado."
+    ],
+    "progress": 100,
+    "result_synthesis": "",
+    "documents": [
+      {
+        "id": "doc_md_153544",
+        "type": "markdown",
+        "title": "SLR Report (Markdown) - A Systematic Literature Review on the Applications of Artificial Intelligence in Medicine",
+        "path": "outputs\\SLR_Report_graph_slr_01510bf8_153544.md",
+        "created_at": "2025-12-31T15:35:44.630305",
+        "metadata": {}
+      },
+      {
+        "id": "doc_pdf_153547",
+        "type": "pdf",
+        "title": "SLR Report (PDF) - A Systematic Literature Review on the Applications of Artificial Intelligence in Medicine",
+        "path": "C:\\Users\\gamur\\OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE\\SciMind\\SciMind\\outputs\\SLR_graph_slr_01510bf8_153544.pdf",
+        "created_at": "2025-12-31T15:35:47.105681",
+        "metadata": {}
+      }
+    ],
+    "artifacts": []
+  },
+  "slr_b1bcbd79": {
+    "protocol": {
+      "research_topic": "Climate Change and Renewable Energy",
+      "research_title": "SLR: Climate Change and Renewable Energy",
+      "research_questions": [
+        {
+          "id": "RQ1",
+          "question": "What are the impacts of renewable energy on climate change?",
+          "question_type": "primary",
+          "objective": "",
+          "keywords": [],
+          "population": null,
+          "intervention": null,
+          "comparison": null,
+          "outcome": null,
+          "context": null
+        }
+      ],
+      "objectives": [],
+      "criteria": {
+        "inclusion": [
+          {
+            "id": "I1",
+            "description": "Published in the last 10 years (2015-2025)",
+            "is_active": true
+          },
+          {
+            "id": "I2",
+            "description": "Peer-reviewed journal or conference paper",
+            "is_active": true
+          },
+          {
+            "id": "I3",
+            "description": "Available in English or Spanish",
+            "is_active": true
+          },
+          {
+            "id": "I4",
+            "description": "Full text accessible",
+            "is_active": true
+          }
+        ],
+        "exclusion": [
+          {
+            "id": "E1",
+            "description": "Opinion articles without empirical data",
+            "is_active": true
+          },
+          {
+            "id": "E2",
+            "description": "Duplicate publications",
+            "is_active": true
+          },
+          {
+            "id": "E3",
+            "description": "Non-peer-reviewed sources (blogs, news)",
+            "is_active": true
+          },
+          {
+            "id": "E4",
+            "description": "Papers not directly related to research topic",
+            "is_active": true
+          }
+        ]
+      },
+      "quality_criteria": {
+        "criteria": [
+          {
+            "id": "Q1",
+            "question": "Is the research objective clearly stated?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q2",
+            "question": "Is the methodology adequately described?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q3",
+            "question": "Are the results clearly presented?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q4",
+            "question": "Are limitations discussed?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q5",
+            "question": "Are conclusions supported by data?",
+            "max_score": 1,
+            "weight": 1.0
+          }
+        ],
+        "min_score_threshold": 0.6
+      },
+      "search_strategy": {
+        "primary_terms": [
+          "climate change",
+          "renewable energy",
+          "impact"
+        ],
+        "synonyms": {
+          "climate change": [
+            "global warming",
+            "greenhouse effect"
+          ],
+          "renewable energy": [
+            "solar energy",
+            "wind energy",
+            "geothermal energy"
+          ]
+        },
+        "boolean_query": "climate change AND renewable energy",
+        "source_queries": [
+          {
+            "source": "arxiv",
+            "query_string": "(ti:\"climate change\" OR abs:\"climate change\") AND (ti:\"renewable energy\" OR abs:\"renewable energy\")",
+            "explanation": "Se buscan artículos que aborden el impacto de la energía renovable en el cambio climático. La búsqueda se realiza en el título y resumen de los artículos en el repositorio arXiv."
+          }
+        ]
+      },
+      "active_sources": [
+        "arxiv",
+        "semantic_scholar"
+      ],
+      "date_range": [
+        2020,
+        2025
+      ],
+      "languages": [
+        "en",
+        "es"
+      ]
+    },
+    "papers": [
+      {
+        "id": "23109a5a",
+        "title": "Quantifying Climate Change Impacts on Renewable Energy Generation: A Super-Resolution Recurrent Diffusion Model",
+        "url": "https://arxiv.org/pdf/2412.11399v2",
+        "abstract": "Driven by global climate change and the ongoing energy transition, the coupling between power supply capabilities and meteorological factors has become increasingly significant. Over the long term, accurately quantifying the power generation of renewable energy under the influence of climate change is essential for the development of sustainable power systems. However, due to interdisciplinary differences in data requirements, climate data often lacks the necessary hourly resolution to capture the short-term variability and uncertainties of renewable energy resources. To address this limitation, a super-resolution recurrent diffusion model (SRDM) has been developed to enhance the temporal resolution of climate data and model the short-term uncertainty. The SRDM incorporates a pre-trained decoder and a denoising network, that generates long-term, high-resolution climate data through a recurrent coupling mechanism. The high-resolution climate data is then converted into power value using the mechanism model, enabling the simulation of wind and photovoltaic (PV) power generation on future long-term scales. Case studies were conducted in the Ejina region of Inner Mongolia, China, using fifth-generation reanalysis (ERA5) and coupled model intercomparison project (CMIP6) data under two climate pathways: SSP126 and SSP585. The results demonstrate that the SRDM outperforms existing generative models in generating super-resolution climate data. Furthermore, the research highlights the estimation biases introduced when low-resolution climate data is used for power conversion.",
+        "authors": [
+          "Xiaochong Dong",
+          "Jun Dan",
+          "Yingyun Sun",
+          "Yang Liu",
+          "Xuemin Zhang",
+          "Shengwei Mei"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "arxiv",
+        "content": null,
+        "structure_data": {
+          "categories": [
+            "cs.LG",
+            "eess.SP"
+          ],
+          "primary_category": "cs.LG",
+          "comment": null
+        },
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "d3bdf2b7",
+        "title": "Slowing Climate Change and Ocean Acidification by Converting Atmospheric Carbon Dioxide to Graphite (CD2G)",
+        "url": "https://arxiv.org/pdf/2504.01033v2",
+        "abstract": "Removing carbon dioxide from the atmosphere may slow climate change and ocean acidification. My approach converts atmospheric carbon dioxide into graphite (CD2G). The net profit for this conversion is ~$381/ton CO2 removed from the atmosphere. At the gigaton scale, CD2G factories will increase the affordability and availability of graphite. Since graphite can be used to make thermal batteries and electrodes for fuel cells and batteries, CD2G factories will help lower the cost of storing renewable energy, which will accelerate the transition to renewable energy. Replacing fossil fuel energy with renewable energy will slow the release of carbon dioxide to the atmosphere, also slowing climate change. Converting atmospheric carbon dioxide into graphite will both generate a profit and slow climate change.",
+        "authors": [
+          "Kevin Geyer Harrison"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "arxiv",
+        "content": null,
+        "structure_data": {
+          "categories": [
+            "physics.ao-ph",
+            "econ.GN"
+          ],
+          "primary_category": "physics.ao-ph",
+          "comment": "39 pages, 6 figures, 5 tables, 6 appendices"
+        },
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      }
+    ],
+    "prisma": {
+      "identification": {
+        "name": "Identification",
+        "count": 2,
+        "papers": [
+          "23109a5a",
+          "d3bdf2b7"
+        ]
+      },
+      "duplicates_removed": {
+        "name": "Duplicates Removed",
+        "count": 0,
+        "papers": []
+      },
+      "screening": {
+        "name": "Screening",
+        "count": 0,
+        "papers": []
+      },
+      "excluded_screening": {
+        "name": "Excluded (Screening)",
+        "count": 0,
+        "papers": []
+      },
+      "eligibility": {
+        "name": "Eligibility",
+        "count": 0,
+        "papers": []
+      },
+      "excluded_eligibility": {
+        "name": "Excluded (Eligibility)",
+        "count": 0,
+        "papers": []
+      },
+      "included": {
+        "name": "Included",
+        "count": 0,
+        "papers": []
+      }
+    },
+    "step": "search_completed",
+    "logs": [
+      "Sesión iniciada.",
+      "Protocolo de investigación creado.",
+      "Generando términos de búsqueda para múltiples fuentes...",
+      "Términos de búsqueda generados con éxito."
+    ],
+    "progress": 70
+  },
+  "slr_6a637111": {
+    "protocol": {
+      "research_topic": "medicina y ml",
+      "research_title": "SLR: medicina y ml",
+      "research_questions": [],
+      "objectives": [],
+      "criteria": {
+        "inclusion": [
+          {
+            "id": "IC1",
+            "description": "Artículos publicados en los últimos 5 años (2020-2025)"
+          },
+          {
+            "id": "IC2",
+            "description": "Trabajos académicos de fuentes primarias"
+          }
+        ],
+        "exclusion": [
+          {
+            "id": "EC1",
+            "description": "Artículos previos a 2020"
+          },
+          {
+            "id": "EC2",
+            "description": "Literatura gris o no académica"
+          }
+        ]
+      },
+      "quality_criteria": {
+        "criteria": [
+          {
+            "id": "Q1",
+            "question": "Is the research objective clearly stated?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q2",
+            "question": "Is the methodology adequately described?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q3",
+            "question": "Are the results clearly presented?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q4",
+            "question": "Are limitations discussed?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q5",
+            "question": "Are conclusions supported by data?",
+            "max_score": 1,
+            "weight": 1.0
+          }
+        ],
+        "min_score_threshold": 0.6
+      },
+      "search_strategy": {
+        "primary_terms": [
+          "medicine",
+          "ml",
+          "machine learning"
+        ],
+        "synonyms": {
+          "medicine": [
+            "medicina"
+          ],
+          "ml": [
+            "machine learning",
+            "ml"
+          ]
+        },
+        "boolean_query": "medicine AND ml",
+        "source_queries": [
+          {
+            "source": "arxiv",
+            "query_string": "(ti:medicine OR abs:medicine) AND (ti:ml OR abs:ml)",
+            "explanation": "Se buscan artículos de medicina y aprendizaje automático en el repositorio de arXiv. Se utilizan términos de título y resumen para encontrar resultados relevantes."
+          },
+          {
+            "source": "semantic_scholar",
+            "query_string": "medicine ml",
+            "explanation": "Se buscan artículos de medicina y aprendizaje automático en Semantic Scholar. Se utilizan términos de título y resumen para encontrar resultados relevantes."
+          }
+        ]
+      },
+      "active_sources": [
+        "arxiv",
+        "semantic_scholar"
+      ],
+      "date_range": [
+        2020,
+        2025
+      ],
+      "languages": [
+        "en",
+        "es"
+      ]
+    },
+    "papers": [
+      {
+        "id": "177e1463",
+        "title": "Machine learning na medicina: revisão e aplicabilidade",
+        "url": "https://www.scielo.br/j/abc/a/WMgVngCLbYfJrkmC65VFCkp/?lang=pt",
+        "abstract": "… Este artigo de revisão aborda uma introdução sobre ML dividida em: definição, modelos de … na medicina e, principalmente, na cardiologia. O objetivo é apresentar ML para médicos e …",
+        "authors": [
+          "GMM Paixão",
+          "BC Santos",
+          "RM Araujo"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full content of Machine learning na medicina: revisão e aplicabilidade would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "6175b68e",
+        "title": "Machine learning y deep learning en medicina interna: desmitificando conceptos",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0014256525001754",
+        "abstract": "… Este artículo ofrece una introducción práctica y accesible a los conceptos clave de ML para internistas, abordando su aplicación en tareas como diagnóstico, pronóstico …",
+        "authors": [
+          "L Ramos-Ruperto",
+          "J Mora-Delgado"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full content of Machine learning y deep learning en medicina interna: desmitificando conceptos would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "ecd951fe",
+        "title": "Inteligencia artificial en medicina: Métodos de modelamiento (Parte I)",
+        "url": "https://revistachilenadeanestesia.cl/revchilanestv5129061230/",
+        "abstract": "… sus usos y aplicaciones en diversos campos como la medicina. Los modelos de ML permiten encontrar una forma sistemática de clasificar un evento futuro (predecir) y generar nuevo …",
+        "authors": [
+          "A Alvear",
+          "D Biggs",
+          "M Vargas"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full content of Inteligencia artificial en medicina: Métodos de modelamiento (Parte I) would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "0f4c1690",
+        "title": "Inteligencia artificial en medicina: presente y futuro",
+        "url": "https://www.scielo.org.mx/scielo.php?pid=s0016-38132022001100017&script=sci_arttext",
+        "abstract": "… Por tanto, la integración de la IA en el currículum de las escuelas de medicina y la formación de posgrado será una necesidad como parte de la enseñanza integral deseada en las …",
+        "authors": [
+          "D Lanzagorta-Ortega",
+          "DL Carrillo-Pérez"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full content of Inteligencia artificial en medicina: presente y futuro would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "e7d4c296",
+        "title": "Estado actual y retos futuros de la medicina de laboratorio en España: un análisis de la Sociedad Española de Medicina de Laboratorio (SEQCML)",
+        "url": "https://www.degruyterbrill.com/document/doi/10.1515/almed-2022-0108/html",
+        "abstract": "… La medicina de laboratorio es una disciplina clave que contribuye al diagnóstico, terapia y … la situación de los laboratorios clínicos y de los profesionales de la medicina laboratorio. …",
+        "authors": [
+          "I Caballé",
+          "A Buño",
+          "FA Bernabeu"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full content of Estado actual y retos futuros de la medicina de laboratorio en España: un análisis de la Sociedad Española de Medicina de Laboratorio (SEQCML) would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "a658f3c1",
+        "title": "Inteligencia artificial y aprendizaje de máquina en diagnóstico y tratamiento del cáncer",
+        "url": "https://www.scielo.org.ar/scielo.php?pid=S0025-76802022000900798&script=sci_arttext",
+        "abstract": "… Los avances en las tecnologías de AI y ML prometen una atención personalizada y equitativa del cáncer y mejores resultados de la salud en general. El potencial de estas …",
+        "authors": [
+          "IA Lüthy"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "c62638a2",
+        "title": "Facultad de Medicina",
+        "url": "https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000855783/3/0855783.pdf",
+        "abstract": "… de 10 ml y aguja hipodérmica 20gx38 mm, la muestra obtenida se depositó en un tubo BD VacutainerR RST; la muestra de orina aleatoria se recolecto en frasco estéril y se llevó a …",
+        "authors": [
+          "R Sánchez"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full content of Facultad de Medicina would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "9ef90ddc",
+        "title": "Gisbert Calabuig, Villanueva Cañadas. Medicina legal y toxicología",
+        "url": "https://books.google.com/books?hl=en&lr=&id=hJcLEQAAQBAJ&oi=fnd&pg=PP1&dq=medicina+y+ml&ots=VpPRy8muXC&sig=WxGLrLOupA-CpvoHwfZ4Spv8IZQ",
+        "abstract": "… y orgánica exposición sobre Medicina legal y Toxicología y la … fundamentalmente al estudiante de Medicina y al médico, a … el autor, los hechos biológicos y médicos, única manera de …",
+        "authors": [
+          "MG Grifo",
+          "AL Maldonado",
+          "MC Arroyo"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full content of Gisbert Calabuig, Villanueva Cañadas. Medicina legal y toxicología would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "49e52e10",
+        "title": "Braunwald. Tratado de cardiología: texto de medicina cardiovascular",
+        "url": "https://books.google.com/books?hl=en&lr=&id=lRncEAAAQBAJ&oi=fnd&pg=PP1&dq=medicina+y+ml&ots=BEDz1FkNrV&sig=5XPXsZwwuXte99k1HH0Wxqabm2I",
+        "abstract": "… experiencia y conocimientos el uso de cualquier información, método, compuesto o experimento descritos aquí. Los rápidos avances en medicina requieren que los diagnósticos y las …",
+        "authors": [
+          "DL Mann"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full content of Braunwald. Tratado de cardiología: texto de medicina cardiovascular would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "33433f38",
+        "title": "Diagnóstico diferencial en medicina interna",
+        "url": "https://books.google.com/books?hl=en&lr=&id=lb29EAAAQBAJ&oi=fnd&pg=PP1&dq=medicina+y+ml&ots=k71ptHY1L9&sig=7E8OgQcBD9-kxcUYC0Vqsd8YjCs",
+        "abstract": "… del profesional de la medicina y para la formación de los alumnos del grado de Medicina, en especial … Una ferritina> 1.000 ng/ml orienta hacia causas neoplásicas o conectivopatías. …",
+        "authors": [
+          "FJL Guzmán"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full content of Diagnóstico diferencial en medicina interna would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "4bb9985a",
+        "title": "Guías de práctica clínica: oportunidad para visibilizar la importancia de la medicina del laboratorio",
+        "url": "https://www.degruyterbrill.com/document/doi/10.1515/almed-2020-0094/html",
+        "abstract": "… y limitaciones al trasladar y aplicar las recomendaciones de las GPC a la práctica clínica [34], incluida la medicina de … la SEQC-ML habilita un espacio web de acceso fácil y rápido a las …",
+        "authors": [
+          "M Santamaría González"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full content of Guías de práctica clínica: oportunidad para visibilizar la importancia de la medicina del laboratorio would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "257b02a0",
+        "title": "¿ Qué es la Medicina del Estilo de Vida y por qué la necesitamos?",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0716864021000638",
+        "abstract": "… mantención de conductas que mejoran la salud y calidad de vida, tales como alimentación … de sustancias tóxicas y una sólida red de apoyo social. Esta disciplina de la medicina, ha …",
+        "authors": [
+          "J Izcue",
+          "MJ Cordero",
+          "M Plaza",
+          "P Correa"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full content of ¿ Qué es la Medicina del Estilo de Vida y por qué la necesitamos? would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "a8a3d019",
+        "title": "Tecniche di apprendimento automatico basato sui risultati di esami di medicina di laboratorio nella diagnosi e prognosi per i pazienti COVID-19: una revisione …",
+        "url": "https://biochimicaclinica.it/wp-content/uploads/2021/09/00-BC_4_2021_fascicolo-intero.pdf#page=19",
+        "abstract": "… La ricerca bibliografica ha evidenziato la pubblicazione dei primi studi di ML, applicati alla medicina di laboratorio per la gestione dei pazienti COVID-19, a partire dal mese di Giugno …",
+        "authors": [
+          "A Carobene",
+          "E Sabetta",
+          "E Monteverde",
+          "M Locatelli"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full content of Tecniche di apprendimento automatico basato sui risultati di esami di medicina di laboratorio nella diagnosi e prognosi per i pazienti COVID-19: una revisione … would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "7a98c03a",
+        "title": "Manual de medicina intensiva para MIR",
+        "url": "https://books.google.com/books?hl=en&lr=&id=j729EAAAQBAJ&oi=fnd&pg=PP1&dq=medicina+y+ml&ots=E1UF7l1_D2&sig=1sCnFwCXKUvBw9Ze9w6YtQruU1A",
+        "abstract": "… El valor normal es un débito urinario mayor de 0,5 ml/kg/h, por lo que se habla de oliguria cuando este débito es menor y de anuria cuando el volumen urinario es de 100 ml/al día o …",
+        "authors": [
+          "AC Cruz"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full content of Manual de medicina intensiva para MIR would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "8072f27b",
+        "title": "Pediatría, Radiología y Medicina Física",
+        "url": "https://zaguan.unizar.es/record/99286/files/TESIS-2021-046.pdf?version=1",
+        "abstract": "… Ingesta dietética y patrones de alimentación en niños y adolescentes con sobrepeso y obesidad y su relación con marcadores de estrés oxidativo, inflamción, y daño endotelial …",
+        "authors": [
+          "AI Rupérez Cano",
+          "MG Bueno Lozano"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full content of Pediatría, Radiología y Medicina Física would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "d3cb9cf1",
+        "title": "Técnicas estadísticas multivariadas para el estudio de la causalidad en Medicina",
+        "url": "https://www.medigraphic.com/cgi-bin/new/resumen.cgi?IDARTICULO=103050",
+        "abstract": "… Para el estudio de la causalidad, al tener el paradigma multicausal que ha dominado desde el siglo anterior y la multicausalidad de los eventos en Medicina, las técnicas estadísticas …",
+        "authors": [
+          "NMS Del Campo",
+          "LZ Matamoros"
+        ],
+        "year": 2020,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full content of Técnicas estadísticas multivariadas para el estudio de la causalidad en Medicina would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "a2ea5e35",
+        "title": "… por coronavirus causante de COVID-19 de los Grupos de Trabajo de la Sociedad Española de Medicina Intensiva, Crítica y Unidades Coronarias (SEMICYUC)",
+        "url": "https://www.sciencedirect.com/science/article/pii/S021056912030098X",
+        "abstract": "… ) y mejora la oxigenación 61 . La ventilación mecánica protectora (volumen corriente 4-8 ml/kg peso predicho, presión meseta menor de 30 y driving pressure menor de 15 cmH 2 O) y …",
+        "authors": [
+          "",
+          "GT de la Sociedad",
+          "E de Medicina Intensiva"
+        ],
+        "year": 2020,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full content of … por coronavirus causante de COVID-19 de los Grupos de Trabajo de la Sociedad Española de Medicina Intensiva, Crítica y Unidades Coronarias (SEMICYUC) would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "6ef00bc7",
+        "title": "nteligencia emocional y empatía en estudiantes de medicina de la ciudad de Manizales (Colombia)(Emotional Intelligence and Empathy in Medical Students From the …",
+        "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3727324",
+        "abstract": "… la medicina familiar, medicina interna, ginecología y obstetricia, pediatría, medicina de urgencia, psiquiatría y … , radiología, patología, cirugía y subespecialidades quirúrgicas. Se afirma …",
+        "authors": [
+          "ML Páez Cala",
+          "JJ Castaño Castrillón"
+        ],
+        "year": 2020,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full content of nteligencia emocional y empatía en estudiantes de medicina de la ciudad de Manizales (Colombia)(Emotional Intelligence and Empathy in Medical Students From the … would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "fd9acfcb",
+        "title": "Injuria renal aguda: Características clínicas y epidemiológicas y función renal al alta en un hospital en Perú",
+        "url": "http://www.cmhnaaa.org.pe/ojs/index.php/rcmhnaaa/article/view/735",
+        "abstract": "… que estuvieron en UCI fue 114,40 ml/min/1,73 m2 y en Medicina, 84,89 ml/min/1,73 m2. … estadio 3 y, según etiología probable, aquellos que desarrollaron IRA intrínseca y multifactorial …",
+        "authors": [
+          "R Palacios-Diaz",
+          "D Manay-Guadalupe"
+        ],
+        "year": 2020,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full content of Injuria renal aguda: Características clínicas y epidemiológicas y función renal al alta en un hospital en Perú would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "9580cd6c",
+        "title": "Everything is Varied: The Surprising Impact of Individual Variation on ML Robustness in Medicine",
+        "url": "https://arxiv.org/pdf/2210.04555v2",
+        "abstract": "In medical settings, Individual Variation (IV) refers to variation that is due not to population differences or errors, but rather to within-subject variation, that is the intrinsic and characteristic patterns of variation pertaining to a given instance or the measurement process. While taking into account IV has been deemed critical for proper analysis of medical data, this source of uncertainty and its impact on robustness have so far been neglected in Machine Learning (ML). To fill this gap, we look at how IV affects ML performance and generalization and how its impact can be mitigated. Specifically, we provide a methodological contribution to formalize the problem of IV in the statistical learning framework and, through an experiment based on one of the largest real-world laboratory medicine datasets for the problem of COVID-19 diagnosis, we show that: 1) common state-of-the-art ML models are severely impacted by the presence of IV in data; and 2) advanced learning strategies, based on data augmentation and data imprecisiation, and proper study designs can be effective at improving robustness to IV. Our findings demonstrate the critical relevance of correctly accounting for IV to enable safe deployment of ML in clinical settings.",
+        "authors": [
+          "Andrea Campagner",
+          "Lorenzo Famiglini",
+          "Anna Carobene",
+          "Federico Cabitza"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "arxiv",
+        "content": "Full content of Everything is Varied: The Surprising Impact of Individual Variation on ML Robustness in Medicine would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "0dcfc1e3",
+        "title": "Data over dialogue: Why artificial intelligence is unlikely to humanise medicine",
+        "url": "https://arxiv.org/pdf/2504.07763v1",
+        "abstract": "Recently, a growing number of experts in artificial intelligence (AI) and medicine have be-gun to suggest that the use of AI systems, particularly machine learning (ML) systems, is likely to humanise the practice of medicine by substantially improving the quality of clinician-patient relationships. In this thesis, however, I argue that medical ML systems are more likely to negatively impact these relationships than to improve them. In particular, I argue that the use of medical ML systems is likely to comprise the quality of trust, care, empathy, understanding, and communication between clinicians and patients.",
+        "authors": [
+          "Joshua Hatherley"
+        ],
+        "year": 2025,
+        "doi": "10.26180/24955371.v1",
+        "source": "arxiv",
+        "content": "Full content of Data over dialogue: Why artificial intelligence is unlikely to humanise medicine would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "1bbc63ef",
+        "title": "Analyses and Concerns in Precision Medicine: A Statistical Perspective",
+        "url": "https://arxiv.org/pdf/2401.06899v1",
+        "abstract": "This article explores the critical role of statistical analysis in precision medicine. It discusses how personalized healthcare is enhanced by statistical methods that interpret complex, multidimensional datasets, focusing on predictive modeling, machine learning algorithms, and data visualization techniques. The paper addresses challenges in data integration and interpretation, particularly with diverse data sources like electronic health records (EHRs) and genomic data. It also delves into ethical considerations such as patient privacy and data security. In addition, the paper highlights the evolution of statistical analysis in medicine, core statistical methodologies in precision medicine, and future directions in the field, emphasizing the integration of artificial intelligence (AI) and machine learning (ML).",
+        "authors": [
+          "Xiaofei Chen"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "arxiv",
+        "content": "Full content of Analyses and Concerns in Precision Medicine: A Statistical Perspective would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "925ef940",
+        "title": "The METRIC-framework for assessing data quality for trustworthy AI in medicine: a systematic review",
+        "url": "https://arxiv.org/pdf/2402.13635v1",
+        "abstract": "The adoption of machine learning (ML) and, more specifically, deep learning (DL) applications into all major areas of our lives is underway. The development of trustworthy AI is especially important in medicine due to the large implications for patients' lives. While trustworthiness concerns various aspects including ethical, technical and privacy requirements, we focus on the importance of data quality (training/test) in DL. Since data quality dictates the behaviour of ML products, evaluating data quality will play a key part in the regulatory approval of medical AI products. We perform a systematic review following PRISMA guidelines using the databases PubMed and ACM Digital Library. We identify 2362 studies, out of which 62 records fulfil our eligibility criteria. From this literature, we synthesise the existing knowledge on data quality frameworks and combine it with the perspective of ML applications in medicine. As a result, we propose the METRIC-framework, a specialised data quality framework for medical training data comprising 15 awareness dimensions, along which developers of medical ML applications should investigate a dataset. This knowledge helps to reduce biases as a major source of unfairness, increase robustness, facilitate interpretability and thus lays the foundation for trustworthy AI in medicine. Incorporating such systematic assessment of medical datasets into regulatory approval processes has the potential to accelerate the approval of ML products and builds the basis for new standards.",
+        "authors": [
+          "Daniel Schwabe",
+          "Katinka Becker",
+          "Martin Seyferth",
+          "Andreas Klaß",
+          "Tobias Schäffter"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "arxiv",
+        "content": "Full content of The METRIC-framework for assessing data quality for trustworthy AI in medicine: a systematic review would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "4318b336",
+        "title": "Machine Learning in Precision Medicine to Preserve Privacy via Encryption",
+        "url": "https://arxiv.org/pdf/2102.03412v1",
+        "abstract": "Precision medicine is an emerging approach for disease treatment and prevention that delivers personalized care to individual patients by considering their genetic makeups, medical histories, environments, and lifestyles. Despite the rapid advancement of precision medicine and its considerable promise, several underlying technological challenges remain unsolved. One such challenge of great importance is the security and privacy of precision health-related data, such as genomic data and electronic health records, which stifle collaboration and hamper the full potential of machine-learning (ML) algorithms. To preserve data privacy while providing ML solutions, this article makes three contributions. First, we propose a generic machine learning with encryption (MLE) framework, which we used to build an ML model that predicts cancer from one of the most recent comprehensive genomics datasets in the field. Second, our framework's prediction accuracy is slightly higher than that of the most recent studies conducted on the same dataset, yet it maintains the privacy of the patients' genomic data. Third, to facilitate the validation, reproduction, and extension of this work, we provide an open-source repository that contains the design and implementation of the framework, all the ML experiments and code, and the final predictive model deployed to a free cloud service.",
+        "authors": [
+          "William Briguglio",
+          "Parisa Moghaddam",
+          "Waleed A. Yousef",
+          "Issa Traore",
+          "Mohammad Mamun"
+        ],
+        "year": 2021,
+        "doi": "10.1016/j.patrec.2021.07.004",
+        "source": "arxiv",
+        "content": "Full content of Machine Learning in Precision Medicine to Preserve Privacy via Encryption would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "c796d32d",
+        "title": "Enhancing AI Accessibility in Veterinary Medicine: Linking Classifiers and Electronic Health Records",
+        "url": "https://arxiv.org/pdf/2410.14625v1",
+        "abstract": "In the rapidly evolving landscape of veterinary healthcare, integrating machine learning (ML) clinical decision-making tools with electronic health records (EHRs) promises to improve diagnostic accuracy and patient care. However, the seamless integration of ML classifiers into existing EHRs in veterinary medicine is frequently hindered by the rigidity of EHR systems or the limited availability of IT resources. To address this shortcoming, we present Anna, a freely-available software solution that provides ML classifier results for EHR laboratory data in real-time.",
+        "authors": [
+          "Chun Yin Kong",
+          "Picasso Vasquez",
+          "Makan Farhoodimoghadam",
+          "Chris Brandt",
+          "Titus C. Brown",
+          "Krystle L. Reagan",
+          "Allison Zwingenberger",
+          "Stefan M. Keller"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "arxiv",
+        "content": "Full content of Enhancing AI Accessibility in Veterinary Medicine: Linking Classifiers and Electronic Health Records would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "8e33f65f",
+        "title": "Consensus statement on the credibility assessment of ML predictors",
+        "url": "https://arxiv.org/pdf/2501.18415v1",
+        "abstract": "The rapid integration of machine learning (ML) predictors into in silico medicine has revolutionized the estimation of quantities of interest (QIs) that are otherwise challenging to measure directly. However, the credibility of these predictors is critical, especially when they inform high-stakes healthcare decisions. This position paper presents a consensus statement developed by experts within the In Silico World Community of Practice. We outline twelve key statements forming the theoretical foundation for evaluating the credibility of ML predictors, emphasizing the necessity of causal knowledge, rigorous error quantification, and robustness to biases. By comparing ML predictors with biophysical models, we highlight unique challenges associated with implicit causal knowledge and propose strategies to ensure reliability and applicability. Our recommendations aim to guide researchers, developers, and regulators in the rigorous assessment and deployment of ML predictors in clinical and biomedical contexts.",
+        "authors": [
+          "Alessandra Aldieri",
+          "Thiranja Prasad Babarenda Gamage",
+          "Antonino Amedeo La Mattina",
+          "Yi Li",
+          "Axel Loewe",
+          "Francesco Pappalardo",
+          "Marco Viceconti Italy"
+        ],
+        "year": 2025,
+        "doi": "10.1093/bib/bbaf100",
+        "source": "arxiv",
+        "content": "Full content of Consensus statement on the credibility assessment of ML predictors would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "d7b89b5b",
+        "title": "SED-ML Validator: tool for debugging simulation experiments",
+        "url": "https://arxiv.org/pdf/2106.00844v1",
+        "abstract": "Summary: More sophisticated models are needed to address problems in bioscience, synthetic biology, and precision medicine. To help facilitate the collaboration needed for such models, the community developed the Simulation Experiment Description Markup Language (SED-ML), a common format for describing simulations. However, the utility of SED-ML has been hampered by limited support for SED-ML among modeling software tools and by different interpretations of SED-ML among the tools that support the format. To help modelers debug their simulations and to push the community to use SED-ML consistently, we developed a tool for validating SED-ML files. We have used the validator to correct the official SED-ML example files. We plan to use the validator to correct the files in the BioModels database so that they can be simulated. We anticipate that the validator will be a valuable tool for developing more predictive simulations and that the validator will help increase the adoption and interoperability of SED-ML.   Availability: The validator is freely available as a webform, HTTP API, command-line program, and Python package at https://run.biosimulations.org/utils/validate and https://pypi.org/project/biosimulators-utils. The validator is also embedded into interfaces to 11 simulation tools. The source code is openly available as described in the Supplementary data.   Contact: karr@mssm.edu",
+        "authors": [
+          "Bilal Shaikh",
+          "Andrew Philip Freiburger",
+          "Matthias König",
+          "Frank T. Bergmann",
+          "David P. Nickerson",
+          "Herbert M. Sauro",
+          "Michael L. Blinov",
+          "Lucian P. Smith",
+          "Ion I. Moraru",
+          "Jonathan R. Karr"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "arxiv",
+        "content": "Full content of SED-ML Validator: tool for debugging simulation experiments would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "7b84851f",
+        "title": "TemporAI: Facilitating Machine Learning Innovation in Time Domain Tasks for Medicine",
+        "url": "https://arxiv.org/pdf/2301.12260v1",
+        "abstract": "TemporAI is an open source Python software library for machine learning (ML) tasks involving data with a time component, focused on medicine and healthcare use cases. It supports data in time series, static, and eventmodalities and provides an interface for prediction, causal inference, and time-to-event analysis, as well as common preprocessing utilities and model interpretability methods. The library aims to facilitate innovation in the medical ML space by offering a standardized temporal setting toolkit for model development, prototyping and benchmarking, bridging the gaps in the ML research, healthcare professional, medical/pharmacological industry, and data science communities. TemporAI is available on GitHub (https://github.com/vanderschaarlab/temporai) and we welcome community engagement through use, feedback, and code contributions.",
+        "authors": [
+          "Evgeny S. Saveliev",
+          "Mihaela van der Schaar"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "arxiv",
+        "content": "Full content of TemporAI: Facilitating Machine Learning Innovation in Time Domain Tasks for Medicine would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "fcb7b25d",
+        "title": "Learning Personalized Treatment Decisions in Precision Medicine: Disentangling Treatment Assignment Bias in Counterfactual Outcome Prediction and Biomarker Identification",
+        "url": "https://arxiv.org/pdf/2410.00509v3",
+        "abstract": "Precision medicine has the potential to tailor treatment decisions to individual patients using machine learning (ML) and artificial intelligence (AI), but it faces significant challenges due to complex biases in clinical observational data and the high-dimensional nature of biological data. This study models various types of treatment assignment biases using mutual information and investigates their impact on ML models for counterfactual prediction and biomarker identification. Unlike traditional counterfactual benchmarks that rely on fixed treatment policies, our work focuses on modeling different characteristics of the underlying observational treatment policy in distinct clinical settings. We validate our approach through experiments on toy datasets, semi-synthetic tumor cancer genome atlas (TCGA) data, and real-world biological outcomes from drug and CRISPR screens. By incorporating empirical biological mechanisms, we create a more realistic benchmark that reflects the complexities of real-world data. Our analysis reveals that different biases lead to varying model performances, with some biases, especially those unrelated to outcome mechanisms, having minimal effect on prediction accuracy. This highlights the crucial need to account for specific biases in clinical observational data in counterfactual ML model development, ultimately enhancing the personalization of treatment decisions in precision medicine.",
+        "authors": [
+          "Michael Vollenweider",
+          "Manuel Schürch",
+          "Chiara Rohrer",
+          "Gabriele Gut",
+          "Michael Krauthammer",
+          "Andreas Wicki"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "arxiv",
+        "content": "Full content of Learning Personalized Treatment Decisions in Precision Medicine: Disentangling Treatment Assignment Bias in Counterfactual Outcome Prediction and Biomarker Identification would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "4e874b6d",
+        "title": "Agentomics-ML: Autonomous Machine Learning Experimentation Agent for Genomic and Transcriptomic Data",
+        "url": "https://arxiv.org/pdf/2506.05542v1",
+        "abstract": "The adoption of machine learning (ML) and deep learning methods has revolutionized molecular medicine by driving breakthroughs in genomics, transcriptomics, drug discovery, and biological systems modeling. The increasing quantity, multimodality, and heterogeneity of biological datasets demand automated methods that can produce generalizable predictive models. Recent developments in large language model-based agents have shown promise for automating end-to-end ML experimentation on structured benchmarks. However, when applied to heterogeneous computational biology datasets, these methods struggle with generalization and success rates. Here, we introduce Agentomics-ML, a fully autonomous agent-based system designed to produce a classification model and the necessary files for reproducible training and inference. Our method follows predefined steps of an ML experimentation process, repeatedly interacting with the file system through Bash to complete individual steps. Once an ML model is produced, training and validation metrics provide scalar feedback to a reflection step to identify issues such as overfitting. This step then creates verbal feedback for future iterations, suggesting adjustments to steps such as data representation, model architecture, and hyperparameter choices. We have evaluated Agentomics-ML on several established genomic and transcriptomic benchmark datasets and show that it outperforms existing state-of-the-art agent-based methods in both generalization and success rates. While state-of-the-art models built by domain experts still lead in absolute performance on the majority of the computational biology datasets used in this work, Agentomics-ML narrows the gap for fully autonomous systems and achieves state-of-the-art performance on one of the used benchmark datasets. The code is available at https://github.com/BioGeMT/Agentomics-ML.",
+        "authors": [
+          "Vlastimil Martinek",
+          "Andrea Gariboldi",
+          "Dimosthenis Tzimotoudis",
+          "Aitor Alberdi Escudero",
+          "Edward Blake",
+          "David Cechak",
+          "Luke Cassar",
+          "Alessandro Balestrucci",
+          "Panagiotis Alexiou"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "arxiv",
+        "content": "Full content of Agentomics-ML: Autonomous Machine Learning Experimentation Agent for Genomic and Transcriptomic Data would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "176c8809",
+        "title": "Evaluating the Economic Implications of Using Machine Learning in Clinical Psychiatry",
+        "url": "https://arxiv.org/pdf/2411.05856v1",
+        "abstract": "With the growing interest in using AI and machine learning (ML) in medicine, there is an increasing number of literature covering the application and ethics of using AI and ML in areas of medicine such as clinical psychiatry. The problem is that there is little literature covering the economic aspects associated with using ML in clinical psychiatry. This study addresses this gap by specifically studying the economic implications of using ML in clinical psychiatry. In this paper, we evaluate the economic implications of using ML in clinical psychiatry through using three problem-oriented case studies, literature on economics, socioeconomic and medical AI, and two types of health economic evaluations. In addition, we provide details on fairness, legal, ethics and other considerations for ML in clinical psychiatry.",
+        "authors": [
+          "Soaad Hossain",
+          "James Rasalingam",
+          "Arhum Waheed",
+          "Fatah Awil",
+          "Rachel Kandiah",
+          "Syed Ishtiaque Ahmed"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "arxiv",
+        "content": "Full content of Evaluating the Economic Implications of Using Machine Learning in Clinical Psychiatry would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "eed33894",
+        "title": "Sample size determination for machine learning in medical research",
+        "url": "https://arxiv.org/pdf/2503.05809v1",
+        "abstract": "Machine learning (ML) methods are being increasingly used across various domains of medicine research. However, despite advancements in the use of ML in medicine, clear and definitive guidelines for determining sample sizes in medical ML research are lacking. This article proposes a method for determining sample sizes for medical research utilizing ML methods, beginning with the determination of the testing set sample size, followed with the determination of the training set and total sample sizes.",
+        "authors": [
+          "Wan Nor Arifin",
+          "Najib Majdi Yaacob"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "arxiv",
+        "content": "Full content of Sample size determination for machine learning in medical research would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "863f09a2",
+        "title": "Can vibrational sum frequency scattering spectra be measured from the surface of 40-100 nm aerosols in a cloud containing 10$^{6}$ particles/mL?",
+        "url": "https://arxiv.org/pdf/2206.01470v3",
+        "abstract": "Understanding the interfacial properties of aerosol particles is important for science and medicine, crucial for air quality, human health, and environmental chemistry. Qian et al. presented vibrational sum frequency scattering (SFS) measurements of organic molecules on aerosol particles.$^{1}$ Relating an aerosol sample with a 40 nm average size and 10 - 300 nm particle size distribution at a density of 10$^{6}$ particle/mL to vibrational sum frequency scattering spectra recorded in a different apparatus, it was concluded that the vibrational spectra reported on the surface structure of the particles in the aerosol. Here, we show that the SF scattering power of such small particles with a density of 10$^{6}$ particle/mL is $\\sim$ 10$^{7}$ smaller than the detection limit of the presented SFS experiment. We determine the detectable number density of particles, both theoretically and experimentally, to demonstrate the limits of the SFS method. We also propose possible reasons for the 10$^{7}$ order of magnitude discrepancy.",
+        "authors": [
+          "Arianna Marchioro",
+          "Thaddeus W. Golbek",
+          "Adam S. Chatterley",
+          "Tobias Weidner",
+          "Sylvie Roke"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "arxiv",
+        "content": "Full content of Can vibrational sum frequency scattering spectra be measured from the surface of 40-100 nm aerosols in a cloud containing 10$^{6}$ particles/mL? would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "030a7210",
+        "title": "Physics is the New Data",
+        "url": "https://arxiv.org/pdf/2204.05095v1",
+        "abstract": "The rapid development of machine learning (ML) methods has fundamentally affected numerous applications ranging from computer vision, biology, and medicine to accounting and text analytics. Until now, it was the availability of large and often labeled data sets that enabled significant breakthroughs. However, the adoption of these methods in classical physical disciplines has been relatively slow, a tendency that can be traced to the intrinsic differences between correlative approaches of purely data-based ML and the causal hypothesis-driven nature of physical sciences. Furthermore, anomalous behaviors of classical ML necessitate addressing issues such as explainability and fairness of ML. We also note the sequence in which deep learning became mainstream in different scientific disciplines - starting from medicine and biology and then towards theoretical chemistry, and only after that, physics - is rooted in the progressively more complex level of descriptors, constraints, and causal structures available for incorporation in ML architectures. Here we put forth that over the next decade, physics will become a new data, and this will continue the transition from dot-coms and scientific computing concepts of the 90ies to big data of 2000-2010 to deep learning of 2010-2020 to physics-enabled scientific ML.",
+        "authors": [
+          "Sergei V. Kalinin",
+          "Maxim Ziatdinov",
+          "Bobby G. Sumpter",
+          "Andrew D. White"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "arxiv",
+        "content": "Full content of Physics is the New Data would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "c0ce81fc",
+        "title": "Causal Machine Learning Methods for Estimating Personalised Treatment Effects -- Insights on validity from two large trials",
+        "url": "https://arxiv.org/pdf/2501.04061v1",
+        "abstract": "Causal machine learning (ML) methods hold great promise for advancing precision medicine by estimating personalized treatment effects. However, their reliability remains largely unvalidated in empirical settings. In this study, we assessed the internal and external validity of 17 mainstream causal heterogeneity ML methods -- including metalearners, tree-based methods, and deep learning methods -- using data from two large randomized controlled trials: the International Stroke Trial (N=19,435) and the Chinese Acute Stroke Trial (N=21,106). Our findings reveal that none of the ML methods reliably validated their performance, neither internal nor external, showing significant discrepancies between training and test data on the proposed evaluation metrics. The individualized treatment effects estimated from training data failed to generalize to the test data, even in the absence of distribution shifts. These results raise concerns about the current applicability of causal ML models in precision medicine, and highlight the need for more robust validation techniques to ensure generalizability.",
+        "authors": [
+          "Hongruyu Chen",
+          "Helena Aebersold",
+          "Milo Alan Puhan",
+          "Miquel Serra-Burriel"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "arxiv",
+        "content": "Full content of Causal Machine Learning Methods for Estimating Personalised Treatment Effects -- Insights on validity from two large trials would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "faa64f69",
+        "title": "Creating Personalized Medicine ML Models Using Distributed Learning via Ray",
+        "url": "https://www.semanticscholar.org/paper/Creating-Personalized-Medicine-ML-Models-Using-via-Kim-Self/078c46a88ebaf4caa00c7e01b5e99b0ab8d858d9",
+        "abstract": "A distributed RL framework for sepsis treatment that parallelizes agent training using Ray, enabling scalable and efficient learning and demonstrating that distributed RL can accelerate the development of clinically meaningful policies in personalized medicine.\nExpand",
+        "authors": [
+          "Chaeeun Kim",
+          "William Self",
+          "Nick Wang",
+          "Daniel Wen",
+          "Chen Qian",
+          "Liting Hu"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "Full content of Creating Personalized Medicine ML Models Using Distributed Learning via Ray would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "a15d5244",
+        "title": "Implications of An Evolving Regulatory Landscape on the Development of AI and ML in Medicine",
+        "url": "https://www.semanticscholar.org/paper/Implications-of-An-Evolving-Regulatory-Landscape-on-Rincon-Gerke/203b724b07209b0fa17a5b77834d6e976c0181b9",
+        "abstract": "The implications of regulatory uncertainty for the healthcare industry related to balancing innovation in biotechnology and biocomputing with ensuring regulatory uniformity and patient safety are explored.\nExpand",
+        "authors": [
+          "Nicole Rincon",
+          "Sara Gerke",
+          "Jennifer K. Wagner"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "Full content of Implications of An Evolving Regulatory Landscape on the Development of AI and ML in Medicine would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "c0d9f378",
+        "title": "Future of Artificial Intelligence (AI) - Machine Learning (ML) Trends in Pathology and Medicine.",
+        "url": "https://www.semanticscholar.org/paper/Future-of-Artificial-Intelligence-(AI)-Machine-(ML)-Hanna-Pantanowitz/92b21a25404ffeff52870cc13e590a1411404380",
+        "abstract": "",
+        "authors": [
+          "Matthew G. Hanna",
+          "Liron Pantanowitz",
+          "Hooman H. Rashidi"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "Full content of Future of Artificial Intelligence (AI) - Machine Learning (ML) Trends in Pathology and Medicine. would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "ee2834ed",
+        "title": "Integrating AI/ML Models for Patient Stratification Leveraging Omics Dataset and Clinical Biomarkers from COVID-19 Patients: A Promising Approach to Personalized Medicine",
+        "url": "https://www.semanticscholar.org/paper/Integrating-AI-ML-Models-for-Patient-Stratification-Bello-Bundey/d311262d34e0a24f16d3c0f6b3058c91619570b8",
+        "abstract": "This manuscript demonstrates the recent advances and predictive accuracies in AI- and ML-based patient stratification modeling linking omics and clinical biomarker datasets, focusing on COVID-19 patients, and demonstrates the importance of clinical biomarkers in identifying high-risk patients and predicting disease progression.\nExpand",
+        "authors": [
+          "B. Bello",
+          "Yogesh Bundey",
+          "Jyotika Varshney"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "Full content of Integrating AI/ML Models for Patient Stratification Leveraging Omics Dataset and Clinical Biomarkers from COVID-19 Patients: A Promising Approach to Personalized Medicine would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "13a7c8a5",
+        "title": "AI/ML in Precision Medicine: A Look Beyond the Hype",
+        "url": "https://www.semanticscholar.org/paper/AI-ML-in-Precision-Medicine%3A-A-Look-Beyond-the-Hype-Xu-Biswas/eddee092c6b35e6d7aa948cbbd02b08c3dd9593d",
+        "abstract": "This paper provides a summary and expansion on the topics discussed in the panel: the application of AI/ML, bias, and data quality.\nExpand",
+        "authors": [
+          "Zhiheng Xu",
+          "Bipasa Biswas",
+          "Lin Li",
+          "B. Amzal"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "Full content of AI/ML in Precision Medicine: A Look Beyond the Hype would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "a854e979",
+        "title": "Machine Learning (ML) in Medicine: Review, Applications, and Challenges",
+        "url": "https://www.semanticscholar.org/paper/Machine-Learning-(ML)-in-Medicine%3A-Review%2C-and-Rahmani-Yousefpoor/e3b36c4b18bdfc4464dccdf95895a9dc2c39b210",
+        "abstract": "This review paper helps researchers to familiarize themselves with the newest research on ML applications in medicine, recognize their challenges and limitations in this area, and identify future research directions.\nExpand",
+        "authors": [
+          "A. Rahmani",
+          "Efat Yousefpoor",
+          "Rizwan Ali Naqvi"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "Full content of Machine Learning (ML) in Medicine: Review, Applications, and Challenges would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "923c7049",
+        "title": "Introduction to Artificial Intelligence (AI) and Machine Learning (ML) in Pathology & Medicine: Generative & Non-Generative AI Basics.",
+        "url": "https://www.semanticscholar.org/paper/Introduction-to-Artificial-Intelligence-(AI)-and-in-Rashidi-Pantanowitz/e1011fe52ee4191f1e80865851af8d101f9cc941",
+        "abstract": "",
+        "authors": [
+          "Hooman H. Rashidi",
+          "Joshua Pantanowitz",
+          "Liron Pantanowitz"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "Full content of Introduction to Artificial Intelligence (AI) and Machine Learning (ML) in Pathology & Medicine: Generative & Non-Generative AI Basics. would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "75306c2a",
+        "title": "EFLM checklist for the assessment of AI/ML studies in laboratory medicine: enhancing general medical AI frameworks for laboratory-specific applications",
+        "url": "https://www.semanticscholar.org/paper/EFLM-checklist-for-the-assessment-of-AI-ML-studies-Carobene-Cadamuro/29d4c39dd3ef80b04d98e99ce20badb43bd147f2",
+        "abstract": "Six additional items are introduced, each grounded in the CRoss Industry Standard Process for Data Mining (CRISP-DM) framework and tailored to the specificities of laboratory workflows, to foster robust, interpretable, and generalizable AI systems that are fit for deployment in clinical laboratory settings.\nExpand",
+        "authors": [
+          "A. Carobene",
+          "J. Cadamuro",
+          "A. Padoan"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "Full content of EFLM checklist for the assessment of AI/ML studies in laboratory medicine: enhancing general medical AI frameworks for laboratory-specific applications would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "63a15cea",
+        "title": "Machine learning in health care and laboratory medicine: General overview of supervised learning and Auto‐ML",
+        "url": "https://www.semanticscholar.org/paper/Machine-learning-in-health-care-and-laboratory-of-Rashidi-Tran/ed53381b54c02e258d4feac79a606d3c074cd0dc",
+        "abstract": "A general outline of AI/ML is provided along with an overview of the fundamental concepts of ML categories, specifically supervised, unsupervised, and reinforcement learning, which will hopefully enrich the reader's understanding, appreciation, and the need for embracing such tools.\nExpand",
+        "authors": [
+          "H. Rashidi",
+          "N. Tran",
+          "Samer Albahra",
+          "Luke T Dang"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "Full content of Machine learning in health care and laboratory medicine: General overview of supervised learning and Auto‐ML would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "cc486b34",
+        "title": "Advances in AI and machine learning for predictive medicine",
+        "url": "https://www.semanticscholar.org/paper/Advances-in-AI-and-machine-learning-for-predictive-Sharma-Lysenko/a906866bca192b0cbcd02e13a9f6c140c1797eb0",
+        "abstract": "This review explores a revolutionary shift in predictive modeling through the application of deep learning (DL), specifically convolutional neural networks (CNNs), and charts a course for future research to unlock the full predictive potential of CNNs in omics data analysis and related fields.\nExpand",
+        "authors": [
+          "Alok Sharma",
+          "Artem Lysenko",
+          "Shangru Jia",
+          "Keith A. Boroevich",
+          "T. Tsunoda"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "Full content of Advances in AI and machine learning for predictive medicine would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      }
+    ],
+    "prisma": {
+      "identification": {
+        "name": "Identification",
+        "count": 45,
+        "papers": [
+          "177e1463",
+          "6175b68e",
+          "ecd951fe",
+          "0f4c1690",
+          "e7d4c296",
+          "a658f3c1",
+          "c62638a2",
+          "9ef90ddc",
+          "49e52e10",
+          "33433f38",
+          "4bb9985a",
+          "257b02a0",
+          "a8a3d019",
+          "7a98c03a",
+          "8072f27b",
+          "d3cb9cf1",
+          "a2ea5e35",
+          "6ef00bc7",
+          "fd9acfcb",
+          "9580cd6c",
+          "0dcfc1e3",
+          "1bbc63ef",
+          "925ef940",
+          "4318b336",
+          "c796d32d",
+          "8e33f65f",
+          "d7b89b5b",
+          "7b84851f",
+          "fcb7b25d",
+          "4e874b6d",
+          "176c8809",
+          "eed33894",
+          "863f09a2",
+          "030a7210",
+          "c0ce81fc",
+          "faa64f69",
+          "a15d5244",
+          "c0d9f378",
+          "ee2834ed",
+          "13a7c8a5",
+          "a854e979",
+          "923c7049",
+          "75306c2a",
+          "63a15cea",
+          "cc486b34"
+        ]
+      },
+      "duplicates_removed": {
+        "name": "Duplicates Removed",
+        "count": 0,
+        "papers": []
+      },
+      "screening": {
+        "name": "Screening",
+        "count": 0,
+        "papers": []
+      },
+      "excluded_screening": {
+        "name": "Excluded (Screening)",
+        "count": 0,
+        "papers": []
+      },
+      "eligibility": {
+        "name": "Eligibility",
+        "count": 0,
+        "papers": []
+      },
+      "excluded_eligibility": {
+        "name": "Excluded (Eligibility)",
+        "count": 0,
+        "papers": []
+      },
+      "included": {
+        "name": "Included",
+        "count": 0,
+        "papers": []
+      }
+    },
+    "step": "graph_completed",
+    "logs": [
+      "Sesión iniciada.",
+      "Protocolo de investigación creado.",
+      "Analizando preguntas con PICOC (NVIDIA NIM)...",
+      "Mejora de preguntas completada.",
+      "Generando términos de búsqueda para múltiples fuentes...",
+      "Términos de búsqueda generados con éxito.",
+      "Iniciando flujo de trabajo con LangGraph...",
+      "Ejecutando agentes: Screener -> Parser -> Graphiti -> Writer...",
+      "Iniciando flujo de trabajo con LangGraph...",
+      "Ejecutando agentes: Screener -> Parser -> Graphiti -> Writer...",
+      "Iniciando flujo de trabajo con LangGraph...",
+      "Ejecutando agentes: Screener -> Parser -> Graphiti -> Writer...",
+      "Procesamiento completado y reporte generado."
+    ],
+    "progress": 100,
+    "result_synthesis": "",
+    "documents": [
+      {
+        "id": "doc_md_150119",
+        "type": "markdown",
+        "title": "SLR Report (Markdown) - A Systematic Literature Review on the Convergence of Medicine and Machine Learning",
+        "path": "outputs\\SLR_Report_graph_slr_6a637111_150119.md",
+        "created_at": "2025-12-31T15:01:19.997080",
+        "metadata": {}
+      },
+      {
+        "id": "doc_pdf_150158",
+        "type": "pdf",
+        "title": "SLR Report (PDF) - A Systematic Literature Review on the Convergence of Medicine and Machine Learning",
+        "path": "C:\\Users\\gamur\\OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE\\SciMind\\SciMind\\outputs\\SLR_graph_slr_6a637111_150119.pdf",
+        "created_at": "2025-12-31T15:01:58.174409",
+        "metadata": {}
+      }
+    ],
+    "artifacts": []
   }
 }

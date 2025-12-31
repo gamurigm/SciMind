@@ -55,20 +55,44 @@ class VisualizationService:
         
         return results
 
-    def plot_yearly_trend(self, viz_dir: Path, df: pd.DataFrame) -> str:
+    def plot_yearly_trend(self, viz_dir: Path, df: pd.DataFrame, year_range: Optional[tuple] = None) -> str:
         if 'year' not in df or df['year'].isnull().all():
             return ""
         
+        df = df.copy()
+        df['year'] = pd.to_numeric(df['year'], errors='coerce')
+        
+        if year_range:
+            min_allowed_year, max_allowed_year = year_range
+        else:
+            # Default fallback
+            import datetime
+            max_allowed_year = datetime.datetime.now().year
+            min_allowed_year = max_allowed_year - 4
+            
+        df = df[(df['year'] >= min_allowed_year) & (df['year'] <= max_allowed_year)]
+        
+        if df.empty and not year_range:
+            return ""
+
         plt.figure(figsize=(10, 6))
-        year_counts = df['year'].value_counts().sort_index()
+        # Ensure we show all years in the range even if count is 0
+        all_years = range(int(min_allowed_year), int(max_allowed_year) + 1)
+        counts = df['year'].value_counts().reindex(all_years, fill_value=0).sort_index()
         
-        sns.lineplot(x=year_counts.index, y=year_counts.values, marker='o', linewidth=2.5, color='#3498db')
-        plt.fill_between(year_counts.index, year_counts.values, alpha=0.2, color='#3498db')
+        sns.lineplot(x=counts.index, y=counts.values, marker='o', markersize=8, linewidth=3, color='#3498db', label='Artículos por año')
+        plt.fill_between(counts.index, counts.values, alpha=0.15, color='#3498db')
         
-        plt.title('Tendencia de Publicación Anual', fontsize=15, pad=20)
+        # Add a subtle trend line or markers
+        for x, y in zip(counts.index, counts.values):
+            plt.text(x, y + 0.2, str(int(y)), ha='center', va='bottom', fontweight='bold', color='#2c3e50')
+
+        plt.title('Tendencia de Publicación Anual', fontsize=16, pad=20, fontweight='bold')
         plt.xlabel('Año', fontsize=12)
         plt.ylabel('Cantidad de Artículos', fontsize=12)
-        plt.xticks(year_counts.index.astype(int))
+        plt.xticks(all_years)
+        plt.ylim(0, max(counts.values) + 1.5 if not counts.empty else 5)
+        plt.grid(True, linestyle='--', alpha=0.6)
         
         path = viz_dir / "yearly_trend.png"
         plt.tight_layout()

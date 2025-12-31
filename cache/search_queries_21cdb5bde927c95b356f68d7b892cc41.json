@@ -1,0 +1,42 @@
+{
+  "terms": {
+    "primary_terms": [
+      "artificial intelligence",
+      "medicine",
+      "ai",
+      "medical"
+    ],
+    "synonyms": {
+      "artificial intelligence": [
+        "machine learning",
+        "deep learning",
+        "neural networks"
+      ],
+      "medicine": [
+        "healthcare",
+        "medical field"
+      ]
+    },
+    "related_terms": [
+      "health informatics",
+      "biomedical engineering"
+    ],
+    "excluded_terms": [
+      "review",
+      "survey"
+    ]
+  },
+  "queries": [
+    {
+      "source": "arxiv",
+      "query_string": "(ti:\"artificial intelligence\" OR abs:\"artificial intelligence\") AND (ti:\"medicine\" OR abs:\"medicine\") AND (y:2020 OR y:2021 OR y:2022 OR y:2023 OR y:2024 OR y:2025)",
+      "explanation": "Se busca en arXiv artículos relacionados con la inteligencia artificial en medicina, publicados entre 2020 y 2025. Se utilizan términos como inteligencia artificial, medicina, aprendizaje automático y redes neuronales, y se excluyen revisiones y encuestas."
+    },
+    {
+      "source": "arxiv",
+      "query_string": "(ti:\"machine learning\" OR abs:\"machine learning\") AND (ti:\"healthcare\" OR abs:\"healthcare\") AND (y:2020 OR y:2021 OR y:2022 OR y:2023 OR y:2024 OR y:2025)",
+      "explanation": "Se busca en arXiv artículos relacionados con el aprendizaje automático en el campo de la salud, publicados entre 2020 y 2025. Se utilizan términos como aprendizaje automático, salud y campo médico, y se excluyen revisiones y encuestas."
+    }
+  ],
+  "base_boolean_query": "(ti:\"artificial intelligence\" OR abs:\"artificial intelligence\") AND (ti:\"medicine\" OR abs:\"medicine\") AND NOT (ti:\"review\" OR abs:\"review\") AND NOT (ti:\"survey\" OR abs:\"survey\")"
+}

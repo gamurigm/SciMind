@@ -1,0 +1,39 @@
+{
+  "terms": {
+    "primary_terms": [
+      "medicine",
+      "ml",
+      "machine learning"
+    ],
+    "synonyms": {
+      "medicine": [
+        "medicina"
+      ],
+      "ml": [
+        "machine learning",
+        "ml"
+      ]
+    },
+    "related_terms": [
+      "healthcare",
+      "predictive models"
+    ],
+    "excluded_terms": [
+      "review",
+      "survey"
+    ]
+  },
+  "queries": [
+    {
+      "source": "arxiv",
+      "query_string": "(ti:medicine OR abs:medicine) AND (ti:ml OR abs:ml)",
+      "explanation": "Se buscan artículos de medicina y aprendizaje automático en el repositorio de arXiv. Se utilizan términos de título y resumen para encontrar resultados relevantes."
+    },
+    {
+      "source": "semantic_scholar",
+      "query_string": "medicine ml",
+      "explanation": "Se buscan artículos de medicina y aprendizaje automático en Semantic Scholar. Se utilizan términos de título y resumen para encontrar resultados relevantes."
+    }
+  ],
+  "base_boolean_query": "medicine AND ml"
+}

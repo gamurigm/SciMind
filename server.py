@@ -35,8 +35,8 @@ logging.basicConfig(
 logger = logging.getLogger("scimind")
 
 # Fix for Windows Event Loop issues
-# if sys.platform == 'win32':
-#     asyncio.set_event_loop_policy(asyncio.WindowsSelectorEventLoopPolicy())
+if sys.platform == 'win32':
+    asyncio.set_event_loop_policy(asyncio.WindowsSelectorEventLoopPolicy())
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):

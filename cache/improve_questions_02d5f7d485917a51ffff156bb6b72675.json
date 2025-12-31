@@ -1,0 +1,25 @@
+{
+  "improved_questions": [
+    {
+      "original": "s",
+      "improved": "¿Cómo los modelos de aprendizaje automático pueden ser utilizados en la medicina para mejorar la precisión de diagnósticos y tratamientos?",
+      "reasoning": "La pregunta original es muy vaga, por lo que se ha mejorado para incluir la intervención (modelos de aprendizaje automático) y el resultado esperado (mejorar la precisión de diagnósticos y tratamientos).",
+      "keywords_extracted": [
+        "aprendizaje automático",
+        "medicina",
+        "diagnóstico",
+        "tratamiento"
+      ],
+      "population": "pacientes y profesionales de la medicina",
+      "intervention": "modelos de aprendizaje automático",
+      "comparison": null,
+      "outcome": "precisión de diagnósticos y tratamientos",
+      "context": "ambiente clínico"
+    }
+  ],
+  "general_suggestions": "Se recomienda formular preguntas de investigación más específicas y claras, incluyendo la intervención, el resultado esperado y el contexto en el que se aplicará la investigación.",
+  "suggested_secondary_questions": [
+    "¿Qué tipos de datos médicos son más adecuados para ser utilizados en modelos de aprendizaje automático?",
+    "¿Cómo se puede evaluar la efectividad de los modelos de aprendizaje automático en la medicina?"
+  ]
+}

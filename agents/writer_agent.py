@@ -35,6 +35,14 @@ async def writer_node(state: Any):
     print(f"--- Generating Visualizations for session: {session_id} ---")
     viz_service = VisualizationService()
     
+    # Get Date Range from Protocol
+    if protocol and hasattr(protocol, "date_range"):
+        protocol_year_range = protocol.date_range
+    elif isinstance(protocol, dict) and "date_range" in protocol:
+        protocol_year_range = protocol["date_range"]
+    else:
+        protocol_year_range = (2020, 2025)
+    
     # Normalize papers to dict for visualization service
     def paper_to_dict(p):
         if isinstance(p, dict): return p
@@ -51,10 +59,14 @@ async def writer_node(state: Any):
         elif hasattr(prisma, "dict"): prisma_data = prisma.dict()
         elif isinstance(prisma, dict): prisma_data = prisma
     
-    # Generate Only Yearly Trend
+    # Generate Only Yearly Trend using the protocol's year range
     viz_results = {}
     try:
-        yearly_path = viz_service.plot_yearly_trend(viz_service._ensure_dir(session_id), pd.DataFrame(all_papers_dict))
+        yearly_path = viz_service.plot_yearly_trend(
+            viz_service._ensure_dir(session_id), 
+            pd.DataFrame(all_papers_dict),
+            year_range=protocol_year_range
+        )
         if yearly_path:
             viz_results["yearly_trend"] = yearly_path
     except Exception as e:
@@ -163,6 +175,22 @@ async def writer_node(state: Any):
         papers_context += f"CITACION: {citation} (ID: {p_id})\nTitle: {p.get('title')}\nAuthors: {authors_str}\nYear: {p.get('year')}\nAbstract: {p.get('abstract')}\nContent Snippet: {str(p.get('content', ''))[:1000]}\n\n"
 
     # 4. STATISTICAL ANALYSIS
+    # Use protocol's year range
+    min_year = protocol_year_range[0]
+    max_year = protocol_year_range[1]
+    
+    # Filter papers by protocol year range
+    def is_valid_year(p):
+        try:
+            y = int(p.get("year", 0))
+            return min_year <= y <= max_year
+        except:
+            return False
+
+    original_count = len(approved_papers)
+    approved_papers = [p for p in approved_papers if is_valid_year(p)]
+    excluded_by_year = original_count - len(approved_papers)
+
     stats_data = {"years": {}, "sources": {}, "quality_scores": [], "total_approved": len(approved_papers)}
     for p in approved_papers:
         y = str(p.get("year", "Unknown"))
@@ -180,7 +208,15 @@ async def writer_node(state: Any):
                 stats_data["quality_scores"].append(q.normalized_score)
 
     avg_quality = (sum(stats_data["quality_scores"]) / len(stats_data["quality_scores"])) if stats_data["quality_scores"] else 0
-    years_table = "| Year | Count |\n|------|-------|\n" + "\n".join([f"| {y} | {c} |" for y, c in sorted(stats_data["years"].items())])
+    
+    # Ensure years_table shows the range defined in protocol
+    year_range_list = range(min_year, max_year + 1)
+    years_table_rows = []
+    for y in year_range_list:
+        count = stats_data["years"].get(str(y), 0)
+        years_table_rows.append(f"| {y} | {count} |")
+    
+    years_table = "| Year | Count |\n|------|-------|\n" + "\n".join(years_table_rows)
     sources_table = "| Source | Count |\n|--------|-------|\n" + "\n".join([f"| {s} | {c} |" for s, c in sorted(stats_data["sources"].items())])
     
     quality_header = "| Paper | " + " | ".join([f"Q{i+1}" for i in range(5)]) + " | Total | Norm |\n"
@@ -212,6 +248,13 @@ async def writer_node(state: Any):
             stage_data = p_dict.get(s, {})
             name = stage_data.get("name", s.capitalize()) if isinstance(stage_data, dict) else s.capitalize()
             count = stage_data.get("count", 0) if isinstance(stage_data, dict) else 0
+            
+            # Adjust included count if we filtered by year here
+            if s == "included":
+                count = len(approved_papers)
+            elif s == "excluded_eligibility":
+                count += excluded_by_year
+                
             prisma_table += f"| {name} | {count} |\n"
             prisma_counts[s] = count
             
@@ -223,7 +266,7 @@ async def writer_node(state: Any):
     # The graph structure ensures the diagram matches the logical PRISMA flow
     mermaid_prisma = generate_prisma_mermaid(prisma_counts)
 
-    # Extract PRISMA counts for TikZ diagram (same as in prisma_graph_service)
+    # Note: TikZ PRISMA is deprecated as per user request, but kept for LaTeX fallback with updated counts
     id_count = prisma_counts.get("identification", 0)
     dup_count = prisma_counts.get("duplicates_removed", 0)
     screen_count = prisma_counts.get("screening", 0)
@@ -494,11 +537,10 @@ IMPORTANT:
 """ + latex_draft.get("Introduction", "") + r"""
 \section{Metodología}
 """ + latex_draft.get("Metodología", latex_draft.get("Methodology", "")) + r"""
-\begin{figure*}[t]
-\centering
-""" + tikz_prisma + r"""
-\caption{Diagrama de flujo PRISMA de selección de estudios (TikZ Render).} \label{fig:prisma}
-\end{figure*}
+\begin{center}
+\textbf{Diagrama PRISMA (Lógica Pydantic-Graph)} \\
+(El diagrama detallado se encuentra en el reporte interactivo adjunto)
+\end{center}
 \section{Resultados}
 \subsection{Análisis Estadístico}
 """ + visualization_content + "\n" + latex_draft.get("Análisis estadístico", latex_draft.get("Statistical Analysis", "")) + r"""

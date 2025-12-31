@@ -197,8 +197,7 @@ class ScopusAdapter(SearchSourceAdapter):
                 EC.presence_of_element_located((By.ID, "searchterm1"))
             )
             search_input.clear()
-            sc_query = f'TITLE-ABS-KEY("{query}")'
-            search_input.send_keys(sc_query)
+            search_input.send_keys(query)
             search_input.send_keys(Keys.ENTER)
             logger.info("Search submitted.")
             
