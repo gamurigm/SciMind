@@ -6,6 +6,7 @@ import glob
 import asyncio
 import logging
 from app.services.writer_service import writer_service
+from app.repositories.session_repository import session_repo
 
 # Logger for this endpoint
 logger = logging.getLogger("scimind.api.editor")
@@ -32,17 +33,35 @@ async def get_draft(session_id: str):
     with open(draft_path, "r", encoding="utf-8") as f:
         content = f.read()
         
-    # List images
-    assets_dir = os.path.join("outputs", f"session_{session_id}")
+    # Look for PDF in session documents
+    session = session_repo.get_by_id(session_id)
+    pdf_url = None
     images = []
-    if os.path.exists(assets_dir):
-        for ext in ["*.png", "*.jpg", "*.jpeg"]:
-            images.extend([os.path.basename(p) for p in glob.glob(os.path.join(assets_dir, ext))])
+    
+    if session:
+        # Get PDF from documents list
+        docs = session.get("documents", [])
+        for doc in docs:
+            if doc.get("type") == "pdf":
+                path = doc.get("path", "")
+                if path:
+                    # Convert absolute/relative path to URL
+                    pdf_filename = os.path.basename(path)
+                    session_dir = f"session_{session_id}"
+                    pdf_url = f"/outputs/{session_dir}/{pdf_filename}".replace("\\", "/")
+                    break
+        
+        # Look for images in session directory
+        assets_dir = os.path.join("outputs", f"session_{session_id}")
+        if os.path.exists(assets_dir):
+            for ext in ["*.png", "*.jpg", "*.jpeg"]:
+                images.extend([os.path.basename(p) for p in glob.glob(os.path.join(assets_dir, ext))])
             
     return {
         "session_id": session_id,
         "markdown": content,
         "images": images,
+        "pdf_url": pdf_url,
         "last_updated": os.path.getmtime(draft_path)
     }
 

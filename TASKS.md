@@ -94,3 +94,16 @@
     - [x] Resolver importación circular entre `LatexService` y `PDFService`.
     - [x] Crear scripts de verificación de API para asegurar la integridad de los nuevos flujos.
 
+## Sprint 11: Editor Debugging & UX Evolution (Completed - 2026-01-01 13:40:00)
+- [x] **Critical Bug Squashing**:
+    - [x] Resolver error `AttributeError: 'coroutine' object has no attribute 'get'` mediante la implementación correcta de `await` en `WriterService.compile_from_markdown` y el endpoint del editor.
+    - [x] Corregir la persistencia de datos en el editor implementando un sistema de **Auto-Save** basado en `localStorage`.
+    - [x] Resolver conflictos de procesos antiguos (puerto 8000) habilitando `uvicorn --reload` para un desarrollo dinámico.
+- [x] **Premium User Experience (Live Editor)**:
+    - [x] Implementar sistema de notificaciones **Glassmorphism Toast** para feedback en tiempo real.
+    - [x] Añadir **Success Splash Overlay** tras la compilación exitosa del PDF.
+    - [x] Corregir renderizado del visor PDF (iframe) mediante la reestructuración del DOM y manejo de eventos `onload`.
+    - [x] Desplegar el editor como una herramienta interna mediante el endpoint `GET /editor`.
+- [x] **Environment Hardening**:
+    - [x] Refactorizar `run.py` para manejar de forma inteligente rutas con espacios (OneDrive), puertos ocupados y procesos zombis de Python.
+    - [x] Fortalecer observabilidad con Logfire mediante manejo de errores robusto en la instrumentación de FastAPI y AsyncPG.
