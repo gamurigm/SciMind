@@ -2,63 +2,92 @@ import subprocess
 import time
 import os
 import sys
-import signal
+import shlex
 
-def run_process(command, cwd=None, title=None):
-    """Runs a process in a new independent console window (Windows)."""
-    if sys.platform == 'win32':
-        # start specific terminal for visibility
-        cmd_str = f"start \"{title}\" cmd /k \"{command}\""
-        return subprocess.Popen(cmd_str, shell=True, cwd=cwd)
-    else:
-        # Linux/Mac fallback (embedded)
-        return subprocess.Popen(command, shell=True, cwd=cwd)
+def clean_port(port):
+    """Attempts to kill processes using a specific port on Windows."""
+    try:
+        output = subprocess.check_output(f'netstat -ano | findstr :{port}', shell=True, text=True)
+        for line in output.strip().split('\n'):
+            parts = line.split()
+            if len(parts) > 4:
+                pid = parts[-1]
+                if pid != "0":
+                    print(f"   [!] Cleaning port {port} (Killing PID {pid})...")
+                    subprocess.run(f'taskkill /F /PID {pid}', shell=True, capture_output=True)
+    except:
+        pass
 
 def main():
     print("🚀 Starting SciMind Development Environment...")
     
     root_dir = os.path.dirname(os.path.abspath(__file__))
     ui_dir = os.path.join(root_dir, "ui")
+    venv_python = os.path.join(root_dir, ".venv", "Scripts", "python.exe")
     
-    # 0. Start Databases (WSL)
-    print("   [0/2] Launching Databases in WSL...")
-    # Assuming standard docker start command (or specific script) inside WSL
-    # We will launch a new window that keeps open to show DB logs or status
-    # Adjust 'Ubuntu' to your preferred distro if needed
-    
-    # Option A: Just ensure docker is running (if using Docker Desktop with WSL 2 backend)
-    # Option B: Run a specific startup script inside WSL
-    
-    # Here we assume we want to run 'docker compose up' inside the project dir in WSL
-    # Mapping path: C:\Users\gamur\... -> /mnt/c/Users/gamur/...
-    
-    wsl_project_path = "/mnt/c/Users/gamur/OneDrive\ -\ UNIVERSIDAD\ DE\ LAS\ FUERZAS\ ARMADAS\ ESPE/SciMind"
-    
-    # Command to run inside WSL: cd to dir and docker compose up
-    wsl_cmd = f"wsl -d Ubuntu -e bash -c 'cd \"{wsl_project_path}\" && docker compose up'"
-    
-    subprocess.Popen(f"start \"SciMind Databases (WSL)\" cmd /k \"{wsl_cmd}\"", shell=True)
-    
-    time.sleep(5) # Wait a bit for DBs to initialize
+    if not os.path.exists(venv_python):
+        venv_python = sys.executable # Fallback
 
-    # 1. Start Backend (FastAPI)
-    print("   [1/2] Launching Backend (System:8000)...")
-    backend_cmd = f"{sys.executable} server.py"
-    # Using 'start' via shell to open new window
-    subprocess.Popen(f"start \"SciMind Backend\" cmd /k \"python server.py\"", shell=True, cwd=root_dir)
+    # Detect ports
+    import socket
+    def is_port_open(port):
+        with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as s:
+            s.settimeout(0.5)
+            return s.connect_ex(('127.0.0.1', port)) == 0
+
+    # 0. Clean only Next.js lock if exists (to avoid 'Unable to acquire lock' even if it crashed)
+    lock_file = os.path.join(ui_dir, ".next", "dev", "lock")
+    if os.path.exists(lock_file):
+        try:
+            os.remove(lock_file)
+            print("   [*] Cleaned up Next.js lock file.")
+        except:
+            pass
+
+    # 1. Check & Start Databases (WSL)
+    print("   [1/3] Checking Databases status...")
+    db_skip = is_port_open(7687) or is_port_open(54320)
     
-    # 2. Start Frontend (Next.js/Vite)
-    print("   [2/2] Launching Frontend (UI:3000)...")
-    # Check if node_modules exists
-    if not os.path.exists(os.path.join(ui_dir, "node_modules")):
-        print("!! node_modules not found. Run 'npm install' in /ui first.")
+    if db_skip:
+        print("   [!] Databases detected. Skipping launch.")
+    else:
+        print("   [1/3] Launching Databases in WSL...")
+        try:
+            wsl_project_path = subprocess.check_output(['wsl', 'wslpath', root_dir], text=True).strip()
+        except:
+            drive = root_dir[0].lower()
+            path_tail = root_dir[2:].replace('\\', '/')
+            wsl_project_path = f"/mnt/{drive}{path_tail}"
+        
+        inner_cmd = f"cd {shlex.quote(wsl_project_path)} && docker compose up -d"
+        wsl_cmd = f'wsl -d Ubuntu sh -c "{inner_cmd}"'
+        subprocess.run(wsl_cmd, shell=True, capture_output=True)
+        print("   [*] Docker Compose (detached) executed.")
     
-    subprocess.Popen(f"start \"SciMind Frontend\" cmd /k \"npm run dev\"", shell=True, cwd=ui_dir)
+    time.sleep(1)
+
+    # 2. Start Backend (FastAPI)
+    print("   [2/3] Checking Backend status (Port 8000)...")
+    if is_port_open(8000):
+        print("   [!] Backend already running on port 8000. Skipping.")
+    else:
+        print("   [2/3] Launching Backend...")
+        backend_cmd = f'"{venv_python}" server.py'
+        subprocess.Popen(f'start "SciMind Backend" cmd /k "{backend_cmd}"', shell=True, cwd=root_dir)
     
-    print("\n✅ Services launched in separate windows.")
+    # 3. Start Frontend (Next.js)
+    print("   [3/3] Checking Frontend status (Port 3000)...")
+    if is_port_open(3000):
+        print("   [!] Frontend already running on port 3000. Skipping.")
+    else:
+        print("   [3/3] Launching Frontend...")
+        if not os.path.exists(os.path.join(ui_dir, "node_modules")):
+            print("!! node_modules not found. Run 'npm install' in /ui first.")
+        subprocess.Popen(f'start "SciMind Frontend" cmd /k "npm run dev"', shell=True, cwd=ui_dir)
+    
+    print("\n✅ All services verified.")
     print("   - API: http://localhost:8000")
-    print("   - UI : http://localhost:3000 (usually)")
-    print("\n(Close the new windows to stop the servers)")
+    print("   - UI : http://localhost:3000")
 
 if __name__ == "__main__":
     main()

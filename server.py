@@ -27,7 +27,7 @@ from app.api.endpoints.editor import router as editor_router
 
 # Configure logging
 logging.basicConfig(
-    level=logging.INFO,
+    level=logging.DEBUG,
     format='%(asctime)s - %(name)s - %(levelname)s - %(message)s',
     handlers=[
         logging.FileHandler("logs/server_debug.log"),
@@ -38,13 +38,17 @@ logger = logging.getLogger("scimind")
 
 # Configure Logfire
 logfire.configure(send_to_logfire='if-token-present')
-logfire.instrument_asyncpg() 
+try:
+    logfire.instrument_asyncpg() 
+except Exception as e:
+    logger.warning(f"Logfire asyncpg instrumentation failed: {e}")
+
 # Attempt to instrument pydantic-ai if available
 try:
     logfire.instrument_pydantic() # Base Pydantic
     logfire.instrument_pydantic_ai() # PydanticAI integration
 except Exception as e:
-    logger.warning(f"Logfire Pydantic instrumentation warning: {e}")
+    logger.warning(f"Logfire Pydantic instrumentation failed: {e}")
 
 # Fix for Windows Event Loop issues
 if sys.platform == 'win32':
@@ -64,7 +68,10 @@ app = FastAPI(
     version="3.1.0"
 )
 
-logfire.instrument_fastapi(app)
+try:
+    logfire.instrument_fastapi(app)
+except Exception as e:
+    logger.warning(f"Logfire FastAPI instrumentation failed: {e}")
 
 # Middleware
 @app.middleware("http")
@@ -75,11 +82,7 @@ async def log_requests(request: Request, call_next):
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=[
-        "http://localhost:3000",
-        "http://127.0.0.1:3000",
-        "http://localhost:5173", # Vite default
-    ],
+    allow_origins=["*"],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
@@ -97,6 +100,11 @@ app.include_router(sessions_router)
 app.include_router(rag_router)
 app.include_router(artifacts_router)
 app.include_router(editor_router)
+
+@app.get("/editor")
+async def get_editor():
+    from fastapi.responses import FileResponse
+    return FileResponse("live_editor_preview.html")
 
 @app.get("/")
 def root():
@@ -116,4 +124,5 @@ def health():
 
 if __name__ == "__main__":
     import uvicorn
-    uvicorn.run(app, host="0.0.0.0", port=8000)
+    # Use string path for app to support reload=True
+    uvicorn.run("server:app", host="0.0.0.0", port=8000, reload=True)

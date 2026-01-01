@@ -58,3 +58,6 @@ class PDFService:
         file_id = await self.repo.store_pdf(session_id, filename, content, doi, url)
         
         return "success", {"db_id": file_id, "source": "download"}
+# Global instance
+from app.repositories.document_repository import document_repo
+pdf_service = PDFService(document_repo)

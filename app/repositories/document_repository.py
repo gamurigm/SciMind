@@ -38,3 +38,6 @@ class DocumentRepository:
             return row['content_binary'] if row else None
         finally:
             await conn.close()
+# Global instance
+import os
+document_repo = DocumentRepository(os.getenv("POSTGRES_URL", "postgresql://postgres:postgres@localhost:54320/scimind"))

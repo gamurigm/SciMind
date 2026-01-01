@@ -3,7 +3,12 @@ from pydantic import BaseModel
 from typing import Optional, Dict, Any, List
 import os
 import glob
+import asyncio
+import logging
 from app.services.writer_service import writer_service
+
+# Logger for this endpoint
+logger = logging.getLogger("scimind.api.editor")
 
 router = APIRouter(prefix="/api/editor", tags=["Live Editor"])
 
@@ -19,7 +24,6 @@ class CompileRequest(BaseModel):
 @router.get("/{session_id}/draft")
 async def get_draft(session_id: str):
     """Retrieves the current MarkDown draft and available assets."""
-    # Assuming draft.md is in specific location as defined in WriterService
     draft_path = os.path.join("outputs", f"session_{session_id}", "draft_report.md")
     
     if not os.path.exists(draft_path):
@@ -56,21 +60,44 @@ async def save_draft(session_id: str, request: UpdateDraftRequest):
 @router.post("/{session_id}/compile")
 async def compile_draft(session_id: str, request: CompileRequest):
     """Triggers compilation of the provided MD to PDF."""
+    logger.info(f"--- Starting compilation request for session {session_id} ---")
     try:
-        # First save the draft state
+        # 1. Save the draft state first
+        logger.debug("Saving draft before compilation...")
         await save_draft(session_id, UpdateDraftRequest(markdown=request.markdown, session_id=session_id))
         
-        # Then compile
+        # 2. Trigger compilation
+        logger.debug("Calling writer_service.compile_from_markdown...")
+        
+        # Explicitly await the service call
         result = await writer_service.compile_from_markdown(
             session_id=session_id, 
             markdown_content=request.markdown, 
             title=request.title or "SLR Report"
         )
         
-        if result.get("status") == "ok":
-             return {"status": "success", "pdf_url": f"/outputs/{os.path.basename(os.path.dirname(result['pdf']))}/{os.path.basename(result['pdf'])}".replace("\\", "/")}
-        else:
-            raise HTTPException(status_code=500, detail="Compilation failed. Check logs.")
+        # Double check if result is a coroutine (failsafe)
+        if asyncio.iscoroutine(result):
+            logger.warning("Failsafe: Result was a coroutine, awaiting again.")
+            result = await result
+            
+        logger.debug(f"Compilation result type: {type(result)}")
+        
+        # 3. Handle result dictionary
+        if isinstance(result, dict) and result.get("status") == "ok":
+            pdf_path = result.get("pdf", "")
+            if pdf_path:
+                session_dir = os.path.basename(os.path.dirname(pdf_path))
+                pdf_filename = os.path.basename(pdf_path)
+                pdf_url = f"/outputs/{session_dir}/{pdf_filename}".replace("\\", "/")
+                logger.info(f"Compilation successful: {pdf_url}")
+                return {"status": "success", "pdf_url": pdf_url}
+        
+        # Error handling
+        error_msg = result.get("message") if isinstance(result, dict) else "Unknown compilation error"
+        logger.error(f"Compilation failed: {error_msg}")
+        raise HTTPException(status_code=500, detail=f"LaTeX Error: {error_msg}")
             
     except Exception as e:
-        raise HTTPException(status_code=500, detail=str(e))
+        logger.exception("Unexpected error in compile_draft")
+        raise HTTPException(status_code=500, detail=f"Server Error: {str(e)}")

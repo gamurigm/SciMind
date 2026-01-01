@@ -131,7 +131,7 @@ class WriterService:
         with open(md_path, "w", encoding="utf-8") as f: f.write(md_content)
         
         # Initial Compilation for "First Pass" PDF
-        comp_res = generate_and_compile_pdf(
+        comp_res = await generate_and_compile_pdf(
             session_id=session_id, 
             title=title, 
             author="SciMind", 
@@ -172,12 +172,11 @@ class WriterService:
         session = session_repo.get_by_id(session_id)
         bib_content = ""
         if session:
-            papers = [Paper(**p) for p in session.get("papers", [])] # This might fail if Paper schema not imported
-            # Reuse internal method but need properly typed objects or dicts
+            # Rebuild BibTeX from session papers
             papers_dicts = session.get("papers", [])
             bib_content, _ = self._generate_bibtex(papers_dicts)
             
-        return generate_and_compile_pdf(
+        return await generate_and_compile_pdf(
             session_id=session_id,
             title=title,
             author="SciMind (Edited)",

@@ -17,7 +17,7 @@ def _ensure_dir(path):
     os.makedirs(path, exist_ok=True)
 
 def sanitize_markdown_to_latex(text: str) -> str:
-    """
+    r"""
     Passthrough or very light sanitation for chunks that are purely text.
     Structural LaTeX commands (\section, etc) should NOT be passed here
     if they are already formatted.
@@ -116,7 +116,15 @@ def compile_pdf(job_basename: str, cwd: str) -> str:
 
     try:
         # 1. pdflatex
-        subprocess.run(["pdflatex", "-interaction=nonstopmode", job_basename], cwd=cwd, check=False, capture_output=True)
+        logger.debug(f"Executing: pdflatex -interaction=nonstopmode {job_basename} in {cwd}")
+        res = subprocess.run(["pdflatex", "-interaction=nonstopmode", job_basename], cwd=cwd, check=False, capture_output=True)
+        
+        stdout = res.stdout.decode('utf-8', errors='replace')
+        stderr = res.stderr.decode('utf-8', errors='replace')
+
+        if res.returncode != 0:
+            logger.error(f"pdflatex failed (code {res.returncode}).\nSTDOUT: {stdout[-1000:]}\nSTDERR: {stderr}")
+        
         # 2. bibtex
         subprocess.run(["bibtex", base_name], cwd=cwd, check=False, capture_output=True)
         # 3. pdflatex (twice for refs)
@@ -155,16 +163,12 @@ async def generate_and_compile_pdf(session_id: str, title: str, author: str, lat
                 content = f.read()
             
             # We await the store logic if running in async loop
+            # Use global instances
             try:
-                 from app.repositories.document_repository import DocumentRepository
-                 from app.services.pdf_service import PDFService
+                 from app.repositories.document_repository import document_repo
+                 from app.services.pdf_service import pdf_service
                  
-                 # Instantiate locally to avoid circular dependency
-                 # TODO: Fully refactor LatexService to be a Class with Dependency Injection
-                 repo = DocumentRepository()
-                 svc = PDFService(repo)
-                 
-                 await svc.store_pdf(
+                 await pdf_service.repo.store_pdf(
                      session_id=session_id,
                      filename=target_name,
                      content=content,
