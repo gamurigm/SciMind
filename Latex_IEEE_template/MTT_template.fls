@@ -240,9 +240,6 @@ INPUT C:\Users\gamur\AppData\Local\Programs\MiKTeX\tex\generic\pgf\libraries\pgf
 INPUT C:\Users\gamur\AppData\Local\Programs\MiKTeX\tex\generic\pgf\libraries\pgflibraryarrows.code.tex
 INPUT C:\Users\gamur\AppData\Local\Programs\MiKTeX\tex\latex\l3backend\l3backend-pdftex.def
 INPUT C:\Users\gamur\AppData\Local\Programs\MiKTeX\tex\latex\l3backend\l3backend-pdftex.def
-INPUT .\MTT_template.aux
-INPUT .\MTT_template.aux
-INPUT MTT_template.aux
 OUTPUT MTT_template.aux
 INPUT C:\Users\gamur\AppData\Local\Programs\MiKTeX\tex\context\base\mkii\supp-pdf.mkii
 INPUT C:\Users\gamur\AppData\Local\Programs\MiKTeX\tex\context\base\mkii\supp-pdf.mkii

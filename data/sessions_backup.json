@@ -4488,5 +4488,1199 @@
       }
     ],
     "artifacts": []
+  },
+  "slr_2585ad56": {
+    "protocol": {
+      "research_topic": "financial crisis",
+      "research_title": "SLR: financial crisis",
+      "research_questions": [],
+      "objectives": [],
+      "criteria": {
+        "inclusion": [
+          {
+            "id": "IC1",
+            "description": "Artículos publicados en los últimos 5 años (2020-2025)"
+          },
+          {
+            "id": "IC2",
+            "description": "Trabajos académicos de fuentes primarias"
+          }
+        ],
+        "exclusion": [
+          {
+            "id": "EC1",
+            "description": "Artículos previos a 2020"
+          },
+          {
+            "id": "EC2",
+            "description": "Literatura gris o no académica"
+          }
+        ]
+      },
+      "quality_criteria": {
+        "criteria": [
+          {
+            "id": "Q1",
+            "question": "Is the research objective clearly stated?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q2",
+            "question": "Is the methodology adequately described?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q3",
+            "question": "Are the results clearly presented?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q4",
+            "question": "Are limitations discussed?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q5",
+            "question": "Are conclusions supported by data?",
+            "max_score": 1,
+            "weight": 1.0
+          }
+        ],
+        "min_score_threshold": 0.6
+      },
+      "search_strategy": {
+        "primary_terms": [
+          "financial crisis",
+          "economic downturn",
+          "market collapse"
+        ],
+        "synonyms": {
+          "financial crisis": [
+            "economic crisis",
+            "financial instability",
+            "market volatility"
+          ],
+          "economic downturn": [
+            "recession",
+            "economic slowdown",
+            "financial decline"
+          ],
+          "market collapse": [
+            "stock market crash",
+            "financial panic",
+            "market instability"
+          ]
+        },
+        "boolean_query": "financial crisis AND (economic OR monetary policy)",
+        "source_queries": [
+          {
+            "source": "arxiv",
+            "query_string": "(ti:\"financial crisis\" OR abs:\"financial crisis\") AND (ti:economic OR abs:economic)",
+            "explanation": "Se buscan artículos relacionados con la crisis financiera, incluyendo términos como crisis económica y estabilidad financiera. La búsqueda se enfoca en títulos y resúmenes para capturar artículos relevantes."
+          },
+          {
+            "source": "semantic_scholar",
+            "query_string": "\"financial crisis\" economic",
+            "explanation": "Se buscan artículos relacionados con la crisis financiera, incluyendo términos como crisis económica y estabilidad financiera. La búsqueda se enfoca en títulos y resúmenes para capturar artículos relevantes."
+          }
+        ]
+      },
+      "active_sources": [
+        "arxiv",
+        "semantic_scholar"
+      ],
+      "date_range": [
+        2020,
+        2025
+      ],
+      "languages": [
+        "en",
+        "es"
+      ]
+    },
+    "papers": [
+      {
+        "id": "69f59c22",
+        "title": "The decentralized financial crisis",
+        "url": "https://ieeexplore.ieee.org/abstract/document/9150192/",
+        "abstract": "… to the Financial Crisis of 2007–8 [34].The perception that banks had misbehaved resulted in a deterioration of trust in the traditional financial sector [17]. The causes of the crisis were …",
+        "authors": [
+          "L Gudgeon",
+          "D Perez",
+          "D Harz",
+          "B Livshits"
+        ],
+        "year": 2020,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full content of The decentralized financial crisis would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "8eaf264e",
+        "title": "Financial crisis prediction model using ant colony optimization",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0268401218310910",
+        "abstract": "… financial crisis of an organization using their historical data. One important step towards the development of accurate financial crisis … (ACO) based financial crisis prediction (FCP) model …",
+        "authors": [
+          "J Uthayakumar",
+          "N Metawa",
+          "K Shankar"
+        ],
+        "year": 2020,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full content of Financial crisis prediction model using ant colony optimization would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "0a9d8a90",
+        "title": "Machine learning as an early warning system to predict financial crisis",
+        "url": "https://www.sciencedirect.com/science/article/pii/S1057521920301514",
+        "abstract": "This paper studies on “Early Warning Systems” (EWS) by investigating possible contagion risks, based on structured financial networks. Early warning indicators improve standard crisis …",
+        "authors": [
+          "A Samitas",
+          "E Kampouris",
+          "D Kenourgios"
+        ],
+        "year": 2020,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full content of Machine learning as an early warning system to predict financial crisis would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "76ee89ee",
+        "title": "Global financial crisis and COVID-19: Industrial reactions",
+        "url": "https://www.sciencedirect.com/science/article/pii/S1544612321000210",
+        "abstract": "We study industrial reactions to both the global financial crisis of 2008 and the COVID-19 pandemic. Although most industries in the US suffered from the two events, the stock …",
+        "authors": [
+          "HC Chen",
+          "CW Yeh"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full content of Global financial crisis and COVID-19: Industrial reactions would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "be8319a7",
+        "title": "Financial crisis, bank diversification, and financial stability: OECD countries",
+        "url": "https://www.sciencedirect.com/science/article/pii/S1059056019300371",
+        "abstract": "… the effect of bank diversification on financial stability and find a significantly nonlinear (ie, … to the financial crisis but increased its variance during the crisis. Thus, during crisis periods, it is …",
+        "authors": [
+          "H Kim",
+          "JA Batten",
+          "D Ryu"
+        ],
+        "year": 2020,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full content of Financial crisis, bank diversification, and financial stability: OECD countries would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "d13de967",
+        "title": "Trade credit research before and after the global financial crisis of 2008–A bibliometric overview",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0275531920304682",
+        "abstract": "This study presents an overview of the state-of-the-art in trade credit research by examining 1191 publications between 1955 and 2019. Applying bibliometrics and econometrics, the …",
+        "authors": [
+          "D Pattnaik",
+          "MK Hassan",
+          "S Kumar",
+          "J Paul"
+        ],
+        "year": 2020,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full content of Trade credit research before and after the global financial crisis of 2008–A bibliometric overview would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "0c7e627d",
+        "title": "Economic and Social Views of Neoliberalism in Greece: Insights from the Financial Crisis and Recovery",
+        "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4908961",
+        "abstract": "Neoliberalism, characterized by market deregulation, privatization, and austerity measures, has had a profound impact on Greece, especially since the financial crisis of 2008. This …",
+        "authors": [
+          "N Eriotis",
+          "D Vasiliou"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full content of Economic and Social Views of Neoliberalism in Greece: Insights from the Financial Crisis and Recovery would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "96615b30",
+        "title": "The global financial crisis, the EMU sovereign debt crisis and international financial regulation: lessons from a systematic literature review",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0144818820301587",
+        "abstract": "… of the global financial system as well as individual financial … the Global Financial Crisis and the European Sovereign Debt Crisis. … overview of post-crisis regulatory research publications. …",
+        "authors": [
+          "S Meier",
+          "MR Gonzalez",
+          "F Kunze"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full content of The global financial crisis, the EMU sovereign debt crisis and international financial regulation: lessons from a systematic literature review would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "88ee2c4f",
+        "title": "The role of ESG performance during times of financial crisis: Evidence from COVID-19 in China",
+        "url": "https://www.sciencedirect.com/science/article/pii/S1544612320309983",
+        "abstract": "We examine the role of ESG performance during market-wide financial crisis, triggered in response to the COVID-19 global pandemic. The unique circumstances create an inimitable …",
+        "authors": [
+          "DC Broadstock",
+          "K Chan",
+          "LTW Cheng",
+          "X Wang"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full content of The role of ESG performance during times of financial crisis: Evidence from COVID-19 in China would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "d1de5bff",
+        "title": "Herding behaviour in energy stock markets during the Global Financial Crisis, SARS, and ongoing COVID-19",
+        "url": "https://www.sciencedirect.com/science/article/pii/S1364032120306377",
+        "abstract": "Environmental change created worldwide interest in investing in renewable energy. Less reliance on fossil fuels would have a substantial influence on investors for alternative energy, …",
+        "authors": [
+          "CL Chang",
+          "M McAleer",
+          "YA Wang"
+        ],
+        "year": 2020,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full content of Herding behaviour in energy stock markets during the Global Financial Crisis, SARS, and ongoing COVID-19 would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "acb9e6fd",
+        "title": "Accounting for financial stability: Bank disclosure and loss recognition in the financial crisis",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0304405X21001987",
+        "abstract": "… in the 2007–2009 financial crisis and identifies several core issues for the link between accounting and financial stability. We show that, going into the financial crisis, banks’ disclosures …",
+        "authors": [
+          "J Bischof",
+          "C Laux",
+          "C Leuz"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full content of Accounting for financial stability: Bank disclosure and loss recognition in the financial crisis would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "12cc0b34",
+        "title": "Credit growth and the financial crisis: A new narrative",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0304393222001131",
+        "abstract": "Using a nationally representative panel of credit reports, we show that the 2001–2006 credit boom and the 2007–2009 rise in mortgage defaults were concentrated among prime …",
+        "authors": [
+          "S Albanesi",
+          "G DeGiorgi",
+          "J Nosal"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full content of Credit growth and the financial crisis: A new narrative would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "43989e07",
+        "title": "Does the financial crisis change the effect of financing on investment? Evidence from private SMEs",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0148296320300758",
+        "abstract": "… the real effects of the financial crisis on private firms in … financial crisis. We also find that investments become less dependent on internal finance than on external finance during the crisis …",
+        "authors": [
+          "S Zubair",
+          "R Kabir",
+          "X Huang"
+        ],
+        "year": 2020,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full content of Does the financial crisis change the effect of financing on investment? Evidence from private SMEs would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "5f7754bb",
+        "title": "Global financial crisis and rising connectedness in the international commodity markets",
+        "url": "https://www.sciencedirect.com/science/article/pii/S1057521918304587",
+        "abstract": "This paper documents a dramatic change in the nature of connectedness in global commodity prices following the 2008 global financial crisis. We show that co-dependence in price-…",
+        "authors": [
+          "D Zhang",
+          "DC Broadstock"
+        ],
+        "year": 2020,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full content of Global financial crisis and rising connectedness in the international commodity markets would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "908696ba",
+        "title": "After the financial crisis: the evolution of the global income distribution between 2008 and 2013",
+        "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/roiw.12516",
+        "abstract": "… financial crisis have not been studied. The objective of this paper is to fill that gap. It covers the period 2008–13. The beginning year is the year of the financial crisis… by the financial crisis …",
+        "authors": [
+          "B Milanovic"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full content of After the financial crisis: the evolution of the global income distribution between 2008 and 2013 would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "c111f09c",
+        "title": "Credit misallocation during the European financial crisis",
+        "url": "https://academic.oup.com/ej/article-abstract/132/641/391/6258430",
+        "abstract": "Using data on bank-firm relationships in Italy during the Eurozone financial crisis, we show that: (i) compared to healthy banks, under-capitalised banks cut credit to healthy but not to …",
+        "authors": [
+          "F Schivardi",
+          "E Sette",
+          "G Tabellini"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full content of Credit misallocation during the European financial crisis would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "d33bbb91",
+        "title": "Economists in the 2008 financial crisis: Slow to see, fast to act",
+        "url": "https://www.sciencedirect.com/science/article/pii/S1572308922000158",
+        "abstract": "We study the economics- and finance-scholars’ reaction to the 2008 financial crisis using machine learning language analyses methods of Latent Dirichlet Allocation and dynamic topic …",
+        "authors": [
+          "D Levy",
+          "T Mayer",
+          "A Raviv"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full content of Economists in the 2008 financial crisis: Slow to see, fast to act would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "ce7468ea",
+        "title": "Bank power and public policy since the financial crisis",
+        "url": "https://www.cambridge.org/core/journals/business-and-politics/article/bank-power-and-public-policy-since-the-financial-crisis/38BD3D425DD0A6B7BF6D090F940F93F1",
+        "abstract": "… in causing the 2007–08 financial crisis. The most imme… crisis, this benefit was fortuitous rather than deliberate. Instead, we begin this contribution with the premise that the financial crisis …",
+        "authors": [
+          "H Macartney",
+          "D Howarth",
+          "S James"
+        ],
+        "year": 2020,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full content of Bank power and public policy since the financial crisis would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "658932f7",
+        "title": "COVID-19's disasters are perilous than Global Financial Crisis: A rumor or fact?",
+        "url": "https://www.sciencedirect.com/science/article/pii/S1544612320305249",
+        "abstract": "… However, GFC indicated a more significant impact on the financial volatility of the Nikkei 225 … the health crisis that befell due to COVID-19 have imperatively originated the financial crisis …",
+        "authors": [
+          "K Shehzad",
+          "L Xiaoxing",
+          "H Kazouz"
+        ],
+        "year": 2020,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full content of COVID-19's disasters are perilous than Global Financial Crisis: A rumor or fact? would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "1407672f",
+        "title": "Ten years of evidence: Was fraud a force in the financial crisis?",
+        "url": "https://www.aeaweb.org/articles?id=10.1257/jel.20201602",
+        "abstract": "… of the 2008–09 US housing and financial crisis. Underwriting banks facilitated wide-scale mortgage … , and fraud were focal features of the financial crisis. (JEL G01, G21, G28, K42, R30) …",
+        "authors": [
+          "JM Griffin"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full content of Ten years of evidence: Was fraud a force in the financial crisis? would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "616f284d",
+        "title": "The shape of economics before and after the financial crisis",
+        "url": "https://arxiv.org/pdf/2508.09079v1",
+        "abstract": "This paper investigates the impact of the global financial crisis on the shape of economics as a discipline by analyzing EconLit-indexed journals from 2006 to 2020 using a multilayer network approach. We consider two types of social relationships among journals, based on shared editors (interlocking editorship) and shared authors (interlocking authorship), as well as two forms of intellectual proximity, derived from bibliographic coupling and textual similarity. These four dimensions are integrated using Similarity Network Fusion to produce a unified similarity network from which journal communities are identified. Comparing the field in 2006, 2012, and 2019 reveals a high degree of structural continuity. Our findings suggest that, despite changes in research topics after the crisis, fundamental social and intellectual relationships among journals have remained remarkably stable. Editorial networks, in particular, continue to shape hierarchies and legitimize knowledge production.",
+        "authors": [
+          "Alberto Baccini",
+          "Lucio Barabesi",
+          "Carlo Debernardi"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "arxiv",
+        "content": "Full content of The shape of economics before and after the financial crisis would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "3731cae8",
+        "title": "Quantum propensity in economics",
+        "url": "https://arxiv.org/pdf/2103.10938v1",
+        "abstract": "This paper describes an approach to economics that is inspired by quantum computing, and is motivated by the need to develop a consistent quantum mathematical framework for economics. The traditional neoclassical approach assumes that rational utility-optimisers drive market prices to a stable equilibrium, subject to external perturbations. While this approach has been highly influential, it has come under increasing criticism following the financial crisis of 2007/8. The quantum approach, in contrast, is inherently probabilistic and dynamic. Decision-makers are described, not by a utility function, but by a propensity function which specifies the probability of transacting. We show how a number of cognitive phenomena such as preference reversal and the disjunction effect can be modelled by using a simple quantum circuit to generate an appropriate propensity function. Conversely, a general propensity function can be quantized to incorporate effects such as interference and entanglement that characterise human decision-making. Applications to some common problems in economics and finance are discussed.",
+        "authors": [
+          "David Orrell",
+          "Monireh Houshmand"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "arxiv",
+        "content": "Full content of Quantum propensity in economics would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "1f17845f",
+        "title": "Efficient Multi-Change Point Analysis to decode Economic Crisis Information from the S&P500 Mean Market Correlation",
+        "url": "https://arxiv.org/pdf/2308.00087v1",
+        "abstract": "Identifying macroeconomic events that are responsible for dramatic changes of economy is of particular relevance to understand the overall economic dynamics. We introduce an open-source available efficient Python implementation of a Bayesian multi-trend change point analysis which solves significant memory and computing time limitations to extract crisis information from a correlation metric. Therefore, we focus on the recently investigated S&P500 mean market correlation in a period of roughly 20 years that includes the dot-com bubble, the global financial crisis and the Euro crisis. The analysis is performed two-fold: first, in retrospect on the whole dataset and second, in an on-line adaptive manner in pre-crisis segments. The on-line sensitivity horizon is roughly determined to be 80 up to 100 trading days after a crisis onset. A detailed comparison to global economic events supports the interpretation of the mean market correlation as an informative macroeconomic measure by a rather good agreement of change point distributions and major crisis events. Furthermore, the results hint to the importance of the U.S. housing bubble as trigger of the global financial crisis, provide new evidence for the general reasoning of locally (meta)stable economic states and could work as a comparative impact rating of specific economic events.",
+        "authors": [
+          "Martin Heßler",
+          "Tobias Wand",
+          "Oliver Kamps"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "arxiv",
+        "content": "Full content of Efficient Multi-Change Point Analysis to decode Economic Crisis Information from the S&P500 Mean Market Correlation would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "413a6787",
+        "title": "Sequential Break-Point Detection in Stationary Time Series: An Application to Monitoring Economic Indicators",
+        "url": "https://arxiv.org/pdf/2112.06889v1",
+        "abstract": "Monitoring economic conditions and financial stability with an early warning system serves as a prevention mechanism for unexpected economic events. In this paper, we investigate the statistical performance of sequential break-point detectors for stationary time series regression models with extensive simulation experiments. We employ an online sequential scheme for monitoring economic indicators from the European as well as the American financial markets that span the period during the 2008 financial crisis. Our results show that the performance of these tests applied to stationary time series regressions such as the AR(1) as well as the AR(1)-GARCH(1,1) depend on the severity of the break as well as the location of the break-point within the out-of-sample period. Consequently, our study provides some useful insights to practitioners for sequential break-point detection in economic and financial conditions.",
+        "authors": [
+          "Christis Katsouris"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "arxiv",
+        "content": "Full content of Sequential Break-Point Detection in Stationary Time Series: An Application to Monitoring Economic Indicators would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "f71c1910",
+        "title": "Economic Integration of Africa in the 21st Century: Complex Network and Panel Regression Analysis",
+        "url": "https://arxiv.org/pdf/2410.21019v1",
+        "abstract": "Global and regional integration has grown significantly in recent decades, boosting intra-African trade and positively impacting national economies through trade diversification and sustainable development. However, existing measures of economic integration often fail to capture the complex interactions among trading partners. This study addresses this gap by using complex network analysis and dynamic panel regression techniques to identify factors driving economic integration in Africa, based on data from 2002 to 2019. The results show that economic development, institutional quality, regional trade agreements, human capital, FDI, and infrastructure positively influence a country's position in the African trade network. Conversely, trade costs, the global financial crisis, and regional overlapping memberships negatively affect network based integration. Our findings suggest that enhancing a country's connectivity in the African trade network involves identifying key economic and institutional factors of trade partners and strategically focusing on continent-wide agreements rather than just regional ones to boost economic growth.",
+        "authors": [
+          "Tekilu Tadesse Choramo",
+          "Jemal Abafita",
+          "Yerali Gandica",
+          "Luis E C Rocha"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "arxiv",
+        "content": "Full content of Economic Integration of Africa in the 21st Century: Complex Network and Panel Regression Analysis would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "c868e7cb",
+        "title": "The Effect of Financial Globalization on Economic Instability: The Case of the Global Financial Crisis",
+        "url": "https://www.semanticscholar.org/paper/The-Effect-of-Financial-Globalization-on-Economic-Sudjono/e50a896167f0c96cb931e5356d2d5f5de65eea66",
+        "abstract": "",
+        "authors": [
+          "Sudjono"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "Full content of The Effect of Financial Globalization on Economic Instability: The Case of the Global Financial Crisis would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "d159a6bf",
+        "title": "The Shadow of the Financial Crisis: Socio-Economic and Welfare Policy Development and Fear of Crime in Europe. A Random Effects Within-Between Model Analysis of the European Social Survey, 2002–2018",
+        "url": "https://www.semanticscholar.org/paper/The-Shadow-of-the-Financial-Crisis%3A-Socio-Economic-Natter/74a491b9f0989f0fa42184649b97a06835ec6732",
+        "abstract": "",
+        "authors": [
+          "Lisa Natter"
+        ],
+        "year": 2002,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "Full content of The Shadow of the Financial Crisis: Socio-Economic and Welfare Policy Development and Fear of Crime in Europe. A Random Effects Within-Between Model Analysis of the European Social Survey, 2002–2018 would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "82b2ea28",
+        "title": "Lebanon’s Economic Development Risk: Global Factors and Local Realities of the Shadow Economy Amid Financial Crisis",
+        "url": "https://www.semanticscholar.org/paper/Lebanon%E2%80%99s-Economic-Development-Risk%3A-Global-Factors-Ltaif-Mihai-Yiannaki/b62ae067dcbf100d10c1f7923e096ce344e2c28c",
+        "abstract": "",
+        "authors": [
+          "Samar F. Abou Ltaif",
+          "Simona Mihai-Yiannaki",
+          "A. Thrassou"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "Full content of Lebanon’s Economic Development Risk: Global Factors and Local Realities of the Shadow Economy Amid Financial Crisis would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "4524aabe",
+        "title": "The financial crisis, economic development and business management in Pakistan: An Evidence through time-series data analysis in Pakistan",
+        "url": "https://www.semanticscholar.org/paper/The-financial-crisis%2C-economic-development-and-in-Lakhan-Talreja/d50f852a68fc6d85c9b1f8cb7987500d39ca8479",
+        "abstract": "",
+        "authors": [
+          "Dr. Allah Bux Lakhan",
+          "Dr. Kewal Talreja",
+          "Muzamil Saeed"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "Full content of The financial crisis, economic development and business management in Pakistan: An Evidence through time-series data analysis in Pakistan would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "393946b5",
+        "title": "Investigating the Role of Education in Stability of Work Participation in Economic Shocks from the Asian Financial Crisis to the Covid 19 Pandemic in Indonesia",
+        "url": "https://www.semanticscholar.org/paper/Investigating-the-Role-of-Education-in-Stability-of-Widarni-Bawono/49fd2d1bda4182d51017959bf6d94e571084a0a9",
+        "abstract": "",
+        "authors": [
+          "E. Widarni",
+          "Suryaning Bawono"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "Full content of Investigating the Role of Education in Stability of Work Participation in Economic Shocks from the Asian Financial Crisis to the Covid 19 Pandemic in Indonesia would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "41e27589",
+        "title": "China's economic restructuring reduced emissions of polycyclic aromatic hydrocarbons (PAHs) in the post-global financial crisis era",
+        "url": "https://www.semanticscholar.org/paper/China's-economic-restructuring-reduced-emissions-of-Xia-Wang/3e0a19546713969b6bb46a3bf753e5ec776e45bd",
+        "abstract": "",
+        "authors": [
+          "Linlin Xia",
+          "Jianbing Wang",
+          "Ruwei Wang",
+          "Sai Liang",
+          "Zhifeng Yang"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "Full content of China's economic restructuring reduced emissions of polycyclic aromatic hydrocarbons (PAHs) in the post-global financial crisis era would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "866c8d7f",
+        "title": "Relation-based governance, financial crisis shock, and economic growth in China",
+        "url": "https://www.semanticscholar.org/paper/Relation-based-governance%2C-financial-crisis-shock%2C-Xie-Bai/992db7e4f4ea6eef44bf7cf1cdea90ed8dce6482",
+        "abstract": "",
+        "authors": [
+          "Dongshu Xie",
+          "Caiquan Bai",
+          "Yuwei Zhang"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "Full content of Relation-based governance, financial crisis shock, and economic growth in China would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "11d1dc2d",
+        "title": "Working Capital Behavior of Firms during an Economic Downturn: An Analysis of the Financial Crisis Era",
+        "url": "https://www.semanticscholar.org/paper/Working-Capital-Behavior-of-Firms-during-an-An-of-Hofmann-T%C3%B6yli/e7e53518a3848b6df7174ed2f83640d032352c7b",
+        "abstract": "",
+        "authors": [
+          "Erik Hofmann",
+          "Juuso Töyli",
+          "Tomi Solakivi"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "Full content of Working Capital Behavior of Firms during an Economic Downturn: An Analysis of the Financial Crisis Era would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "dadfc413",
+        "title": "Does financial crisis change the relationship between bank development and economic growth? Evidence from US states",
+        "url": "https://www.semanticscholar.org/paper/Does-financial-crisis-change-the-relationship-bank-Li-Zhang/e478fc0e5979ab9444f5fd0130defecf198c6a13",
+        "abstract": "",
+        "authors": [
+          "Fanglin Li",
+          "Shenmin Zhang"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "Full content of Does financial crisis change the relationship between bank development and economic growth? Evidence from US states would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "fa1c379e",
+        "title": "The Typology of The Global Financial Crisis and the Solution in Islamic Economic Perspective",
+        "url": "https://www.semanticscholar.org/paper/The-Typology-of-The-Global-Financial-Crisis-and-the-Fitrah-Alhamdi/fa01545723af0fcb88074c32690521692379f251",
+        "abstract": "",
+        "authors": [
+          "Ramdansyah Fitrah",
+          "Ridha Alhamdi",
+          "M. S. Abd. Majid",
+          "M. Marliyah",
+          "Rita Handayani"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "Full content of The Typology of The Global Financial Crisis and the Solution in Islamic Economic Perspective would be extracted here by nemotron-parse. Includes methods, results, and discussion.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ]
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      }
+    ],
+    "prisma": {
+      "identification": {
+        "name": "Identification",
+        "count": 35,
+        "papers": [
+          "69f59c22",
+          "8eaf264e",
+          "0a9d8a90",
+          "76ee89ee",
+          "be8319a7",
+          "d13de967",
+          "0c7e627d",
+          "96615b30",
+          "88ee2c4f",
+          "d1de5bff",
+          "acb9e6fd",
+          "12cc0b34",
+          "43989e07",
+          "5f7754bb",
+          "908696ba",
+          "c111f09c",
+          "d33bbb91",
+          "ce7468ea",
+          "658932f7",
+          "1407672f",
+          "616f284d",
+          "3731cae8",
+          "1f17845f",
+          "413a6787",
+          "f71c1910",
+          "c868e7cb",
+          "d159a6bf",
+          "82b2ea28",
+          "4524aabe",
+          "393946b5",
+          "41e27589",
+          "866c8d7f",
+          "11d1dc2d",
+          "dadfc413",
+          "fa1c379e"
+        ]
+      },
+      "duplicates_removed": {
+        "name": "Duplicates Removed",
+        "count": 0,
+        "papers": []
+      },
+      "screening": {
+        "name": "Screening",
+        "count": 0,
+        "papers": []
+      },
+      "excluded_screening": {
+        "name": "Excluded (Screening)",
+        "count": 0,
+        "papers": []
+      },
+      "eligibility": {
+        "name": "Eligibility",
+        "count": 0,
+        "papers": []
+      },
+      "excluded_eligibility": {
+        "name": "Excluded (Eligibility)",
+        "count": 0,
+        "papers": []
+      },
+      "included": {
+        "name": "Included",
+        "count": 0,
+        "papers": []
+      }
+    },
+    "step": "graph_completed",
+    "logs": [
+      "Sesión iniciada.",
+      "Protocolo de investigación creado.",
+      "Analizando preguntas con PICOC (NVIDIA NIM)...",
+      "Mejora de preguntas completada.",
+      "Generando términos de búsqueda para múltiples fuentes...",
+      "Términos de búsqueda generados con éxito.",
+      "Iniciando flujo de trabajo con LangGraph...",
+      "Ejecutando agentes: Screener -> Parser -> Graphiti -> Writer...",
+      "Procesamiento completado y reporte generado."
+    ],
+    "progress": 100,
+    "result_synthesis": "",
+    "documents": [
+      {
+        "id": "doc_md_230944",
+        "type": "markdown",
+        "title": "SLR Report (Markdown) - Navigating Economic Downturns: A Systematic Literature Review of Financial Crisis Impacts",
+        "path": "outputs\\SLR_Report_graph_slr_2585ad56_230944.md",
+        "created_at": "2025-12-31T23:09:44.067564",
+        "metadata": {}
+      },
+      {
+        "id": "doc_pdf_230949",
+        "type": "pdf",
+        "title": "SLR Report (PDF) - Navigating Economic Downturns: A Systematic Literature Review of Financial Crisis Impacts",
+        "path": "C:\\Users\\gamur\\OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE\\SciMind\\SciMind\\outputs\\SLR_graph_slr_2585ad56_230944.pdf",
+        "created_at": "2025-12-31T23:09:49.464793",
+        "metadata": {}
+      }
+    ],
+    "artifacts": []
   }
 }

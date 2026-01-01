@@ -11,6 +11,7 @@ from contextlib import asynccontextmanager
 from fastapi import FastAPI, Request
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
+import logfire
 
 # Repositories & Services
 from app.repositories.session_repository import session_repo
@@ -34,6 +35,16 @@ logging.basicConfig(
 )
 logger = logging.getLogger("scimind")
 
+# Configure Logfire
+logfire.configure(send_to_logfire='if-token-present')
+logfire.instrument_asyncpg() 
+# Attempt to instrument pydantic-ai if available
+try:
+    logfire.instrument_pydantic() # Base Pydantic
+    logfire.instrument_pydantic_ai() # PydanticAI integration
+except Exception as e:
+    logger.warning(f"Logfire Pydantic instrumentation warning: {e}")
+
 # Fix for Windows Event Loop issues
 if sys.platform == 'win32':
     asyncio.set_event_loop_policy(asyncio.WindowsSelectorEventLoopPolicy())
@@ -51,6 +62,8 @@ app = FastAPI(
     description="AI-powered Systematic Literature Review with Modular Refactoring",
     version="3.1.0"
 )
+
+logfire.instrument_fastapi(app)
 
 # Middleware
 @app.middleware("http")

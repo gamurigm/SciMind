@@ -1,0 +1,48 @@
+{
+  "terms": {
+    "primary_terms": [
+      "financial crisis",
+      "economic downturn",
+      "market collapse"
+    ],
+    "synonyms": {
+      "financial crisis": [
+        "economic crisis",
+        "financial instability",
+        "market volatility"
+      ],
+      "economic downturn": [
+        "recession",
+        "economic slowdown",
+        "financial decline"
+      ],
+      "market collapse": [
+        "stock market crash",
+        "financial panic",
+        "market instability"
+      ]
+    },
+    "related_terms": [
+      "monetary policy",
+      "fiscal policy",
+      "macroeconomics"
+    ],
+    "excluded_terms": [
+      "financial regulation",
+      "banking crisis"
+    ]
+  },
+  "queries": [
+    {
+      "source": "arxiv",
+      "query_string": "(ti:\"financial crisis\" OR abs:\"financial crisis\") AND (ti:economic OR abs:economic)",
+      "explanation": "Se buscan artículos relacionados con la crisis financiera, incluyendo términos como crisis económica y estabilidad financiera. La búsqueda se enfoca en títulos y resúmenes para capturar artículos relevantes."
+    },
+    {
+      "source": "semantic_scholar",
+      "query_string": "\"financial crisis\" economic",
+      "explanation": "Se buscan artículos relacionados con la crisis financiera, incluyendo términos como crisis económica y estabilidad financiera. La búsqueda se enfoca en títulos y resúmenes para capturar artículos relevantes."
+    }
+  ],
+  "base_boolean_query": "financial crisis AND (economic OR monetary policy)"
+}

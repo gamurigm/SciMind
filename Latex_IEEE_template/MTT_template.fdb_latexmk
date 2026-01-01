@@ -1,14 +1,14 @@
 # Fdb version 4
-["bibtex MTT_template"] 0 "MTT_template.aux" "MTT_template.bbl" "MTT_template" 0 -1
-  "./Bibliography.bib" 1767200204 331 f3259258bf7380f8deb41945af14532e ""
+["bibtex MTT_template"] 1767240588.21309 "MTT_template.aux" "MTT_template.bbl" "MTT_template" 1767240594.85569 0
+  "./Bibliography.bib" 1767240584 10378 752644d1263b8907d89b181c4f71947f ""
   "./IEEEabrv.bib" 1762322672 17393 5017858dd4731000246872d62e3bb2d0 ""
   "./IEEEtran.bst" 1762322672 56877 4c81423924dc505d67d7e5fcc3311d54 ""
-  "MTT_template.aux" 1767200206 1739 aae227cb3dde9dfc70d65ca5ca9c78ad "pdflatex"
+  "MTT_template.aux" 1767240593 1822 ae83c117858f05bf978b40f47de9aabd "pdflatex"
   (generated)
   "MTT_template.bbl"
   "MTT_template.blg"
   (rewritten before read)
-["pdflatex"] 1767200205.90727 "c:/Users/gamur/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/SciMind/SciMind/Latex_IEEE_template/MTT_template.tex" "MTT_template.pdf" "MTT_template" 1767200208.16231 2
+["pdflatex"] 1767240592.25882 "c:/Users/gamur/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/SciMind/SciMind/Latex_IEEE_template/MTT_template.tex" "MTT_template.pdf" "MTT_template" 1767240594.85642 2
   "C:/Users/gamur/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1765463497 231088 f46e9fee2fdd9522291d3b39ab354c3c ""
   "C:/Users/gamur/AppData/Local/MiKTeX/miktex/data/le/pdftex/pdflatex.fmt" 1752694135 24225046 1ed05c62a2183ccfc2fcb91eda2db9ce ""
   "C:/Users/gamur/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc" 1458473887 4993 80dc9bab7f31fb78a000ccfed0e27cab ""
@@ -154,8 +154,8 @@
   "C:/Users/gamur/AppData/Local/Programs/MiKTeX/tex/latex/url/url.sty" 1388490452 12796 8edb7d69a20b857904dd0ea757c14ec9 ""
   "C:/Users/gamur/AppData/Local/Programs/MiKTeX/tex/latex/xcolor/xcolor.sty" 1700127522 55487 80a65caedd3722f4c20a14a69e785d8f ""
   "IEEEtran.cls" 1762322672 201353 775b18b42342447aea341b76a89fcb61 ""
-  "MTT_template.aux" 1767200206 1739 aae227cb3dde9dfc70d65ca5ca9c78ad "pdflatex"
-  "MTT_template.bbl" 1766967803 0 d41d8cd98f00b204e9800998ecf8427e "bibtex MTT_template"
+  "MTT_template.aux" 1767240593 1822 ae83c117858f05bf978b40f47de9aabd "pdflatex"
+  "MTT_template.bbl" 1767240588 789 ed66ba357da193e047e72f0133ce0775 "bibtex MTT_template"
   "MTT_template.tex" 1766936649 13379 ae27befa8edb68bca19955fa62a20110 ""
   "c:/Users/gamur/OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE/SciMind/SciMind/Latex_IEEE_template/MTT_template.tex" 1766936649 13379 ae27befa8edb68bca19955fa62a20110 ""
   (generated)

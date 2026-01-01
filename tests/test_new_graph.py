@@ -64,19 +64,34 @@ async def test_graph_agent():
     try:
         graph = get_neo4j_graph()
         
-        # Show papers
-        papers = graph.query("MATCH (p:Paper) RETURN p.title as title LIMIT 5")
-        print(f"\nPapers: {papers}")
+        # Show papers with summary
+        papers = graph.query("MATCH (p:Paper) RETURN p.title as title, p.summary as summary LIMIT 5")
+        print("\nPapers in Graph:")
+        for p in papers:
+            sum_str = (p['summary'][:300] + "...") if p.get('summary') else "None"
+            print(f"  - Title: {p['title']}")
+            print(f"    Summary: {sum_str}")
         
-        # Show relationships
+        # Show relationships with some properties
         rels = graph.query("""
             MATCH (a)-[r]->(b) 
-            RETURN labels(a)[0] as from_type, type(r) as rel, labels(b)[0] as to_type 
+            RETURN 
+                labels(a)[0] as from_type, 
+                a.id as from_id,
+                a.description as from_desc,
+                type(r) as rel, 
+                labels(b)[0] as to_type,
+                b.id as to_id,
+                b.description as to_desc
             LIMIT 20
         """)
-        print(f"\nRelationships sample:")
+        print(f"\nRelationships sample (with properties):")
         for r in rels:
-            print(f"  {r['from_type']} --[{r['rel']}]--> {r['to_type']}")
+            from_info = f"{r['from_type']}({r['from_id']})"
+            to_info = f"{r['to_type']}({r['to_id']})"
+            print(f"  {from_info:30} --[{r['rel']}]--> {to_info}")
+            if r['from_desc']: print(f"    > Origin Desc: {r['from_desc'][:100]}...")
+            if r['to_desc']:   print(f"    > Target Desc: {r['to_desc'][:100]}...")
             
     except Exception as e:
         print(f"Error querying graph: {e}")

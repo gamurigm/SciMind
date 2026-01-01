@@ -109,7 +109,7 @@ def get_graph_transformer() -> LLMGraphTransformer:
         llm=llm,
         allowed_nodes=allowed_nodes,
         allowed_relationships=allowed_relationships,
-        node_properties=True,  # Extract node properties
+        node_properties=["description"],  # Force LLM to extract descriptions for all entities
         relationship_properties=True,  # Extract relationship properties
     )
 
@@ -172,7 +172,7 @@ def add_metadata_relationships(session_id: str, paper_data: dict, graph: Neo4jGr
     Add deterministic metadata relationships that don't require LLM extraction.
     Creates: Author nodes, Year nodes, Category nodes, Co-authorship mesh.
     """
-    title = paper_data.get('title', 'Unknown Paper')
+    title = paper_data.get('title', 'Unknown Paper').strip()
     year = paper_data.get('year')
     authors = paper_data.get('authors', [])
     
@@ -182,41 +182,53 @@ def add_metadata_relationships(session_id: str, paper_data: dict, graph: Neo4jGr
     
     # Clean authors (remove empty and too long names)
     clean_authors = [a.strip() for a in authors if a and len(a.strip()) < 100]
+
+    # Normalize title for the ID (lowercase) to ensure consistent merging
+    paper_id = title.lower()
     
     try:
-        # 1. Create Paper node with metadata
-        # We use 'id' as the primary key to match LLMGraphTransformer behavior
+        # 1. Create Paper node with metadata (Master Node)
+        # We use a normalized lowercase 'id' as the primary key
         graph.query("""
-            MERGE (p:Paper {id: $title})
+            MERGE (p:Paper {id: $paper_id})
             SET p.title = $title,
                 p.session_id = $session_id,
                 p.year = $year,
+                p.summary = $summary,
                 p.indexed_at = datetime(),
                 p:__Entity__
-        """, {"title": title, "session_id": session_id, "year": str(year) if year else None})
+        """, {
+            "paper_id": paper_id,
+            "title": title, 
+            "session_id": session_id, 
+            "year": str(year) if year else None,
+            "summary": paper_data.get("abstract") or paper_data.get("summary") or (paper_data.get("content", "")[:500] + "...")
+        })
         
         # 2. Create Year node and relationship
         if year:
             graph.query("""
-                MATCH (p:Paper {id: $title})
-                MERGE (y:Year {value: $year})
+                MATCH (p:Paper {id: $paper_id})
+                MERGE (y:Year {id: $year})
+                SET y.value = $year
                 MERGE (p)-[:PUBLISHED_IN]->(y)
-            """, {"title": title, "year": str(year)})
+            """, {"paper_id": paper_id, "year": str(year)})
         
         # 3. Create Author nodes and AUTHORED_BY relationships
         for author in clean_authors:
             graph.query("""
-                MATCH (p:Paper {id: $title})
-                MERGE (a:Author {name: $author})
+                MATCH (p:Paper {id: $paper_id})
+                MERGE (a:Author {id: $author})
+                SET a.name = $author
                 MERGE (p)-[:AUTHORED_BY]->(a)
-            """, {"title": title, "author": author})
+            """, {"paper_id": paper_id, "author": author})
         
         # 4. Create CO_AUTHORED_WITH relationships (full mesh)
         if len(clean_authors) > 1:
             for a1, a2 in itertools.combinations(clean_authors, 2):
                 graph.query("""
-                    MERGE (a1:Author {name: $name1})
-                    MERGE (a2:Author {name: $name2})
+                    MERGE (a1:Author {id: $name1})
+                    MERGE (a2:Author {id: $name2})
                     MERGE (a1)-[:CO_AUTHORED_WITH]-(a2)
                 """, {"name1": a1, "name2": a2})
         
@@ -237,10 +249,11 @@ def add_metadata_relationships(session_id: str, paper_data: dict, graph: Neo4jGr
             for cat in categories:
                 if cat:
                     graph.query("""
-                        MATCH (p:Paper {id: $title})
-                        MERGE (c:Category {name: $cat})
+                        MATCH (p:Paper {id: $paper_id})
+                        MERGE (c:Category {id: $cat})
+                        SET c.name = $cat
                         MERGE (p)-[:IN_CATEGORY]->(c)
-                    """, {"title": title, "cat": str(cat)})
+                    """, {"paper_id": paper_id, "cat": str(cat)})
         
         print(f"  [OK] Added metadata for: {title[:50]}...")
     except Exception as e:
@@ -258,17 +271,29 @@ def manual_add_graph_documents(graph_documents, graph: Neo4jGraph, include_sourc
     for doc in graph_documents:
         # 1. Add Nodes
         for node in doc.nodes:
-            # We add BOTH the specific type and the generic __Entity__ label
-            # This allows for the fulltext search we want
+            # NORMALIZATION: If node is a Paper, lowercase the id
+            node_id = node.id
+            if node.type == "Paper":
+                node_id = node_id.lower()
+                
             query = f"""
                 MERGE (n:`{node.type}` {{id: $id}})
                 SET n:`__Entity__`
                 SET n += $properties
             """
-            graph.query(query, {"id": node.id, "properties": node.properties})
+            graph.query(query, {"id": node_id, "properties": node.properties})
         
         # 2. Add Relationships
         for rel in doc.relationships:
+            # Normalize source/target if they are Papers
+            source_id = rel.source.id
+            if rel.source.type == "Paper":
+                source_id = source_id.lower()
+                
+            target_id = rel.target.id
+            if rel.target.type == "Paper":
+                target_id = target_id.lower()
+                
             query = f"""
                 MATCH (s:`{rel.source.type}` {{id: $source_id}})
                 MATCH (t:`{rel.target.type}` {{id: $target_id}})
@@ -276,8 +301,8 @@ def manual_add_graph_documents(graph_documents, graph: Neo4jGraph, include_sourc
                 SET r += $properties
             """
             graph.query(query, {
-                "source_id": rel.source.id, 
-                "target_id": rel.target.id, 
+                "source_id": source_id, 
+                "target_id": target_id, 
                 "properties": rel.properties
             })
             
@@ -316,22 +341,24 @@ def connect_entities_to_paper(title: str, graph: Neo4jGraph):
     Connect all extracted entities from a Document to its Paper node.
     Uses the MENTIONS relationship created by include_source=True.
     """
+    paper_id = title.lower()
+    
     try:
         # Find Document nodes that mention this paper and create DISCUSSES relationships
         graph.query("""
-            MATCH (p:Paper {id: $title})
+            MATCH (p:Paper {id: $paper_id})
             MATCH (d:Document)-[:MENTIONS]->(e)
             WHERE d.source CONTAINS $title OR d.id CONTAINS $title
             MERGE (p)-[:DISCUSSES]->(e)
-        """, {"title": title})
+        """, {"paper_id": paper_id, "title": title})
         
         # Alternative: Connect any Entity in the same session
         graph.query("""
-            MATCH (p:Paper {id: $title})
+            MATCH (p:Paper {id: $paper_id})
             MATCH (e:__Entity__)
             WHERE e.source_title = $title
             MERGE (p)-[:EXTRACTS]->(e)
-        """, {"title": title})
+        """, {"paper_id": paper_id, "title": title})
         
     except Exception as e:
         print(f"  Warning: Could not connect entities to paper: {e}")
@@ -379,7 +406,7 @@ def extract_and_store_graph(
     Returns:
         True if successful, False otherwise
     """
-    title = paper_data.get('title', 'Unknown')
+    title = paper_data.get('title', 'Unknown').strip()
     content = paper_data.get('content', '') or paper_data.get('abstract', '')
     
     if not content:
@@ -400,7 +427,12 @@ PAPER TITLE: {title}
 AUTHORS: {paper_data.get('authors', 'Unknown')}
 YEAR: {paper_data.get('year', 'Unknown')}
 
-CONTENT:
+EXTRACTION INSTRUCTIONS:
+1. Identify key scientific entities (Methodologies, Algorithms, Findings, Metrics, Datasets).
+2. For EVERY entity, provide a brief 'description' property (1-2 sentences) explaining its significance in this paper.
+3. Link entities to the PAPER TITLE using 'DISCUSSES' or specific scientific verbs.
+
+RESEARCH CONTENT:
 {content[:8000]}  
 """
         # Note: Limiting to 8000 chars to avoid token limits

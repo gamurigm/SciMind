@@ -1,0 +1,55 @@
+{
+  "improved_questions": [
+    {
+      "original": "¿Cuál es la relación entre la crisis financiera y el bienestar económico?",
+      "improved": "¿Cuál es la relación entre la crisis financiera y el bienestar económico de las poblaciones vulnerables?",
+      "reasoning": "Para mejorar la pregunta, se identificó la población (poblaciones vulnerables) y se precisó el contexto (crisis financiera) para obtener resultados relevantes.",
+      "keywords_extracted": [
+        "crisis financiera",
+        "bienestar económico",
+        "poblaciones vulnerables"
+      ],
+      "population": "poblaciones vulnerables",
+      "intervention": "crisis financiera",
+      "comparison": null,
+      "outcome": "bienestar económico",
+      "context": "crisis financiera"
+    },
+    {
+      "original": "¿Cómo afecta la crisis financiera a la economía global?",
+      "improved": "¿Cómo afecta la crisis financiera a la estabilidad económica global en diferentes regiones?",
+      "reasoning": "Se precisó el contexto (crisis financiera) y se identificó la comparación (diferentes regiones) para obtener resultados más específicos y relevantes.",
+      "keywords_extracted": [
+        "crisis financiera",
+        "estabilidad económica",
+        "regiones geográficas"
+      ],
+      "population": "economía global",
+      "intervention": "crisis financiera",
+      "comparison": "diferentes regiones",
+      "outcome": "estabilidad económica",
+      "context": "crisis financiera"
+    },
+    {
+      "original": "¿Qué factores contribuyen a la ocurrencia de crisis financieras?",
+      "improved": "¿Cuáles son los factores económicos y políticos que contribuyen a la ocurrencia de crisis financieras en países en desarrollo?",
+      "reasoning": "Se precisó la población (países en desarrollo) y se identificaron los factores económicos y políticos que contribuyen a la crisis financiera.",
+      "keywords_extracted": [
+        "crisis financiera",
+        "factores económicos",
+        "factores políticos",
+        "países en desarrollo"
+      ],
+      "population": "países en desarrollo",
+      "intervention": "crisis financiera",
+      "comparison": null,
+      "outcome": "factores económicos y políticos",
+      "context": "crisis financiera"
+    }
+  ],
+  "general_suggestions": "Se sugiere precisar la población y el contexto en cada pregunta para obtener resultados más relevantes y específicos. También se recomienda identificar los factores económicos y políticos que contribuyen a la crisis financiera.",
+  "suggested_secondary_questions": [
+    "¿Cómo afecta la crisis financiera a la estabilidad laboral?",
+    "¿Qué políticas económicas son efectivas para mitigar los efectos de una crisis financiera?"
+  ]
+}
