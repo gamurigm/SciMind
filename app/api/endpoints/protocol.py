@@ -1,7 +1,9 @@
 from fastapi import APIRouter, HTTPException, Depends
 from typing import List, Optional
 from pydantic import BaseModel, Field
-from app.services.research_service import research_service
+from app.core.dependencies import get_protocol_service, get_session_service
+from app.services.protocol_service import ProtocolService
+from app.services.session_service import SessionService
 from app.schemas import SLRProtocol, ResearchQuestion
 
 router = APIRouter(prefix="/api", tags=["Protocol"])
@@ -28,21 +30,30 @@ class UpdateCriteriaRequest(BaseModel):
 # --- Endpoints ---
 
 @router.post("/protocol", response_model=ProtocolResponse)
-async def create_protocol(request: CreateProtocolRequest):
+async def create_protocol(
+    request: CreateProtocolRequest, 
+    service: ProtocolService = Depends(get_protocol_service)
+):
     """Create a new SLR protocol."""
-    session_id, protocol, status = await research_service.create_protocol(
-        request.research_topic,
-        request.initial_questions,
-        request.research_title,
-        request.date_range
-    )
-    return ProtocolResponse(session_id=session_id, protocol=protocol, status=status)
+    try:
+        session_id, protocol, status = await service.create_protocol(
+            request.research_topic,
+            request.initial_questions,
+            request.research_title,
+            request.date_range
+        )
+        return ProtocolResponse(session_id=session_id, protocol=protocol, status=status)
+    except ValueError as e:
+        raise HTTPException(status_code=400, detail=str(e))
 
 @router.get("/protocol/{session_id}")
-async def get_protocol(session_id: str):
+async def get_protocol(
+    session_id: str, 
+    service: SessionService = Depends(get_session_service)
+):
     """Get the current protocol for a session."""
     try:
-        session = research_service.get_session_state(session_id)
+        session = service.get_session(session_id)
         return {
             "session_id": session_id,
             "protocol": session["protocol"],
@@ -52,9 +63,13 @@ async def get_protocol(session_id: str):
         raise HTTPException(status_code=404, detail=str(e))
 
 @router.put("/protocol/{session_id}/criteria")
-async def update_criteria(session_id: str, request: UpdateCriteriaRequest):
+async def update_criteria(
+    session_id: str, 
+    request: UpdateCriteriaRequest,
+    service: ProtocolService = Depends(get_protocol_service)
+):
     """Update inclusion/exclusion criteria."""
-    success = research_service.update_criteria(
+    success = service.update_criteria(
         session_id,
         request.inclusion,
         request.exclusion,

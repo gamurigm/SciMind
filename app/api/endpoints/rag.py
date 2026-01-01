@@ -1,7 +1,9 @@
-from fastapi import APIRouter, HTTPException, Body
+from fastapi import APIRouter, HTTPException, Body, Depends
 from typing import List, Optional, Union
 from pydantic import BaseModel
-from app.services.rag_service import rag_service
+from app.core.dependencies import get_rag_service, get_embedding_provider
+from app.services.rag_service import RAGService
+from app.core.embedding_provider import NVIDIAEmbeddingProvider
 
 router = APIRouter(prefix="/v1", tags=["RAG"])
 
@@ -13,7 +15,10 @@ class EmbeddingRequest(BaseModel):
     truncate: Optional[str] = "NONE"
 
 @router.post("/embeddings")
-async def create_embeddings(request: EmbeddingRequest):
+async def create_embeddings(
+    request: EmbeddingRequest,
+    provider: NVIDIAEmbeddingProvider = Depends(get_embedding_provider)
+):
     """
     OpenAI-compatible embeddings endpoint.
     Converts input text to vector embeddings using NVIDIA NIM.
@@ -24,7 +29,7 @@ async def create_embeddings(request: EmbeddingRequest):
         raise HTTPException(status_code=400, detail="Input cannot be empty")
 
     try:
-        embeddings = await rag_service.get_embeddings(texts, input_type=request.input_type)
+        embeddings = await provider.get_embeddings(texts, input_type=request.input_type)
         
         data = []
         for i, emb in enumerate(embeddings):
@@ -47,14 +52,15 @@ async def create_embeddings(request: EmbeddingRequest):
 async def retrieve_context(
     query: str = Body(...),
     session_id: str = Body(...),
-    limit: int = Body(8)
+    limit: int = Body(8),
+    service: RAGService = Depends(get_rag_service)
 ):
     """
     Endpoint to retrieve relevant context using a Hybrid RAG strategy.
     Combines Vector Similarity with Knowledge Graph traversal for deep context.
     """
     try:
-        results = await rag_service.retrieve(query, session_id, limit)
+        results = await service.retrieve(query, session_id, limit)
         return {
             "query": query,
             "session_id": session_id,

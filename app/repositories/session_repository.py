@@ -3,9 +3,11 @@ import logging
 from pathlib import Path
 from typing import Dict, Any, Optional, List
 
+from app.core.interfaces import ISessionRepository
+
 logger = logging.getLogger("scimind.repository")
 
-class SessionRepository:
+class SessionRepository(ISessionRepository):
     """
     Repository Pattern for managing research sessions.
     Decouples storage (JSON for now) from business logic.

@@ -67,3 +67,30 @@
     - [x] Implementar **Cognitive Re-ranking** (LLM-based) para mejorar relevancia de búsquedas.
 - [x] **Observability**:
     - [x] Integrar **Logfire** para trazabilidad completa (FastAPI, AsyncPG, PydanticAI).
+
+## Sprint 9: Enterprise Architecture & SOLID Refactoring (Completed - 2026-01-01 11:20:00)
+- [x] **Dependency Inversion Principle (DIP)**:
+    - [x] Definir interfaces abstractas en `app/core/interfaces.py` para Repositorios y Proveedores.
+    - [x] Implementar sistema de **Dependency Injection** centralizado en `app/core/dependencies.py`.
+    - [x] Refactorizar todos los routers de FastAPI para usar inyección de dependencias nativa.
+- [x] **Single Responsibility Principle (SRP)**:
+    - [x] Dividir `ResearchService` en servicios atómicos: `SessionService`, `ProtocolService`, `SearchOrchestrator` y `ReviewService`.
+    - [x] Desacoplar `RAGService` de la persistencia (creación de `VectorRepository`, `EmbeddingProvider` y `LLMReranker`).
+    - [x] Desacoplar `PDFService` del almacenamiento (creación de `DocumentRepository`).
+    - [x] Refactorizar `Graph Agent` y `Writer Agent` extrayendo lógica de negocio a `GraphService`, `GraphRepository` y `WriterService`.
+- [x] **System Hardening & Concurrency**:
+    - [x] Implementar control de concurrencia con `asyncio.Lock` en `ReviewService` para evitar grafos duplicados.
+    - [x] Centralizar creación de modelos y transformadores en `app/core/model_factory.py`.
+    - [x] Mejorar el seguimiento de **Logs** y **Progreso** en tiempo real durante la generación del reporte.
+    - [x] Resolver inconsistencias de serialización de Pydantic en almacenamiento de Artifacts y Documents.
+
+## Sprint 10: Live Report Editor (Completed - 2026-01-01 11:54:05)
+- [x] **Backend Refactoring for Live Editing**:
+    - [x] Refactorizar `WriterService` para desacoplar la generación del borrador (Markdown) de la compilación del PDF.
+    - [x] Actualizar `LatexService` para soportar sintaxis de imágenes Markdown (`![Caption](image.png)`) convirtiéndolas a entornos `figure` de LaTeX.
+    - [x] Crear endpoints `/api/editor` para obtener, guardar y compilar borradores del reporte en tiempo real.
+    - [x] Implementar transferencia de assets (gráficos/diagramas) entre directorios de sesión y de compilación.
+- [x] **System Stability**:
+    - [x] Resolver importación circular entre `LatexService` y `PDFService`.
+    - [x] Crear scripts de verificación de API para asegurar la integridad de los nuevos flujos.
+

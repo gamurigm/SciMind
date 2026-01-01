@@ -23,6 +23,7 @@ from app.api.endpoints.graph import router as graph_router
 from app.api.endpoints.sessions import router as sessions_router
 from app.api.endpoints.rag import router as rag_router
 from app.api.endpoints.artifacts import router as artifacts_router
+from app.api.endpoints.editor import router as editor_router
 
 # Configure logging
 logging.basicConfig(
@@ -95,6 +96,7 @@ app.include_router(graph_router)
 app.include_router(sessions_router)
 app.include_router(rag_router)
 app.include_router(artifacts_router)
+app.include_router(editor_router)
 
 @app.get("/")
 def root():

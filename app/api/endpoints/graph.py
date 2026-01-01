@@ -1,7 +1,8 @@
-from fastapi import APIRouter, HTTPException
+from fastapi import APIRouter, HTTPException, Depends
 from pydantic import BaseModel
 from typing import Optional
-from app.services.research_service import research_service
+from app.core.dependencies import get_review_service
+from app.services.review_service import ReviewService
 
 router = APIRouter(prefix="/api", tags=["Knowledge Graph"])
 
@@ -18,21 +19,32 @@ class GenerateGraphResponse(BaseModel):
     message: str
 
 @router.post("/generate-graph", response_model=GenerateGraphResponse)
-async def generate_knowledge_graph(request: GenerateGraphRequest):
+async def generate_knowledge_graph(
+    request: GenerateGraphRequest,
+    service: ReviewService = Depends(get_review_service)
+):
     """Triggers the full execution graph for knowledge synthesis."""
     try:
         import logging
         logger = logging.getLogger("scimind.api.graph")
         logger.info(f"Received generate-graph request for session: {request.session_id}")
         
-        result = await research_service.generate_knowledge_graph(request.session_id)
+        result = await service.run_review(request.session_id)
+        
+        # PDF filename extraction logic moved here or kept in result?
+        # In ResearchService it was using glob.
+        import glob
+        import os
+        pdf_files = glob.glob(os.path.join("outputs", f"SLR_Report_{request.session_id}_*.pdf"))
+        pdf_filename = os.path.basename(max(pdf_files, key=os.path.getctime)) if pdf_files else None
+
         return GenerateGraphResponse(
             session_id=request.session_id,
             status=result["status"],
             graph_session_id=result["graph_session_id"],
             papers_processed=result["papers_processed"],
-            result_synthesis=result["result_synthesis"],
-            pdf_filename=result["pdf_filename"],
+            result_synthesis=result.get("result_synthesis", ""),
+            pdf_filename=pdf_filename,
             message="Knowledge graph generated and synthesis complete."
         )
     except ValueError as e:

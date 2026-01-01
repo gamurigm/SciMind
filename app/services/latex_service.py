@@ -5,7 +5,7 @@ import subprocess
 import shutil
 import uuid
 import logging
-from app.services.pdf_service import pdf_service
+
 
 # Use a specific logger
 logger = logging.getLogger("scimind.services.latex")
@@ -31,11 +31,27 @@ def sanitize_markdown_to_latex(text: str) -> str:
     # Basic conversions for bold and italic
     text = re.sub(r"\*\*(.+?)\*\*", r"\\textbf{\1}", text)
     text = re.sub(r"\*(.+?)\*", r"\\textit{\1}", text)
+    
+    # 3. Headers (## Section -> \subsection{Section})
+    # Note: We usually handle sections manually in assembly, but for free-text edits this helps
+    text = re.sub(r"^### (.*)$", r"\\subsubsection{\1}", text, flags=re.MULTILINE)
+    text = re.sub(r"^## (.*)$", r"\\subsection{\1}", text, flags=re.MULTILINE)
+    
+    # 4. Images (![Caption](filename.png))
+    # We look for standard markdown image syntax
+    # Regex explanation: ! [ caption ] ( filename )
+    text = re.sub(
+        r'!\[(.*?)\]\((.*?)\)', 
+        r'\\begin{figure}[h]\n\\centering\n\\includegraphics[width=0.8\\linewidth]{\2}\n\\caption{\1}\n\\end{figure}', 
+        text
+    )
+    
     return text
 
 def setup_build_directory(session_id: str, job_basename: str) -> str:
     """Creates an isolated build directory and copies template files."""
-    # outputs/SLR_session_123/latex_build_abc/
+    """Creates an isolated build directory and copies template files."""
+    # outputs/session_123/build_SLR_123456/
     build_dir = os.path.join(os.getcwd(), "outputs", f"session_{session_id}", f"build_{job_basename}")
     _ensure_dir(build_dir)
     
@@ -46,9 +62,19 @@ def setup_build_directory(session_id: str, job_basename: str) -> str:
             d = os.path.join(build_dir, item)
             if os.path.isfile(s):
                 shutil.copy2(s, d)
-            # We don't copy subdirectories usually for this flat template structure
     else:
         logger.error(f"Base template not found at {BASE_TEMPLATE_PATH}")
+
+    # ALSO Copy any assets (images) from the session output directory
+    # Because the draft might reference "yearly_trend.png" which exists in "outputs/session_id/"
+    session_out_dir = os.path.join(os.getcwd(), "outputs", f"session_{session_id}")
+    if os.path.exists(session_out_dir):
+         for item in os.listdir(session_out_dir):
+            if item.lower().endswith(('.png', '.jpg', '.jpeg', '.pdf')):
+                s = os.path.join(session_out_dir, item)
+                d = os.path.join(build_dir, item)
+                if os.path.isfile(s):
+                    shutil.copy2(s, d)
         
     return build_dir
 
@@ -130,7 +156,15 @@ async def generate_and_compile_pdf(session_id: str, title: str, author: str, lat
             
             # We await the store logic if running in async loop
             try:
-                 await pdf_service.store_pdf(
+                 from app.repositories.document_repository import DocumentRepository
+                 from app.services.pdf_service import PDFService
+                 
+                 # Instantiate locally to avoid circular dependency
+                 # TODO: Fully refactor LatexService to be a Class with Dependency Injection
+                 repo = DocumentRepository()
+                 svc = PDFService(repo)
+                 
+                 await svc.store_pdf(
                      session_id=session_id,
                      filename=target_name,
                      content=content,

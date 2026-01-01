@@ -19,8 +19,8 @@ class ResearchService:
         import asyncio
         self._generation_lock = asyncio.Lock()
 
-    @staticmethod
     async def create_protocol(
+        self,
         research_topic: str, 
         initial_questions: List[str], 
         research_title: str = "",
@@ -28,6 +28,10 @@ class ResearchService:
     ) -> Tuple[str, SLRProtocol, str]:
         """Creates a new SLR protocol and initializes a session."""
         
+        # Prevent starting new protocol if generation is running
+        if self._generation_lock.locked():
+            raise ValueError("SciMind is currently performing a review generation. Please wait for it to finish.")
+
         # Check for existing session
         existing_sid = session_repo.find_by_topic(research_topic)
         if existing_sid:
@@ -97,8 +101,7 @@ class ResearchService:
         session_repo.save(session_id, session)
         return True
 
-    @staticmethod
-    async def improve_questions(session_id: str, custom_questions: Optional[List[str]] = None):
+    async def improve_questions(self, session_id: str, custom_questions: Optional[List[str]] = None):
         """Orchestrates the AI-powered improvement of research questions."""
         session = session_repo.get_by_id(session_id)
         if not session: raise ValueError("Session not found")
@@ -118,8 +121,7 @@ class ResearchService:
         session_repo.save(session_id, session)
         return result
 
-    @staticmethod
-    async def generate_search_queries(session_id: str, active_sources: List[str]):
+    async def generate_search_queries(self, session_id: str, active_sources: List[str]):
         """Generates optimized search queries for different academic sources."""
         session = session_repo.get_by_id(session_id)
         if not session: raise ValueError("Session not found")
@@ -153,9 +155,11 @@ class ResearchService:
         session_repo.save(session_id, session)
         return queries_dict, result.terms.primary_terms
 
-    @staticmethod
-    async def execute_search(session_id: str, sources: List[str], max_results: int = 10):
+    async def execute_search(self, session_id: str, sources: List[str], max_results: int = 10):
         """Executes the search across selected sources."""
+        if self._generation_lock.locked():
+             raise ValueError("SciMind is currently performing a review generation. Cannot execute search.")
+             
         session = session_repo.get_by_id(session_id)
         if not session: raise ValueError("Session not found")
         
