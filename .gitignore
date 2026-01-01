@@ -36,11 +36,13 @@ ENV/
 .env.local
 .env.*.local
 
-# Downloads (papers)
-downloads/
+# Downloads (papers) - but keep folder structure if empty
+downloads/*
+!downloads/.keep
 
 # Logs
 *.log
+logs/
 
 # OS
 .DS_Store
@@ -50,3 +52,20 @@ Thumbs.db
 .pytest_cache/
 .coverage
 htmlcov/
+
+# Logfire
+.logfire/
+
+# Docker Data
+data/postgres/
+data/neo4j/
+
+# App Outputs (Session specifics)
+outputs/session_*/
+!outputs/.keep
+
+# Generic Cache
+.cache/
+tmp/
+node_modules/
+.next/
