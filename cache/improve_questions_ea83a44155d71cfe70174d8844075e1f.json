@@ -1,0 +1,41 @@
+{
+  "improved_questions": [
+    {
+      "original": "¿Cuál es el impacto de la aplicación de la inteligencia artificial en la matemática?",
+      "improved": "¿Cuál es el impacto de la aplicación de la inteligencia artificial en la matemática, específicamente en el ámbito de la resolución de problemas y la modelización?",
+      "reasoning": "Se debe precisar el ámbito de la matemática en el que se aplica la inteligencia artificial para tener una pregunta más específica y fácil de investigar.",
+      "keywords_extracted": [
+        "inteligencia artificial",
+        "matemática",
+        "resolución de problemas",
+        "modelización"
+      ],
+      "population": "matemáticos y profesionales en el campo de la inteligencia artificial",
+      "intervention": "aplicación de la inteligencia artificial en la matemática",
+      "comparison": null,
+      "outcome": "impacto de la aplicación de la inteligencia artificial en la matemática",
+      "context": "instituciones de educación superior y centros de investigación"
+    },
+    {
+      "original": "¿Cuál es la relación entre la inteligencia artificial y la matemática?",
+      "improved": "¿Cuál es la relación entre la inteligencia artificial y la matemática en términos de la generación de conocimiento y la resolución de problemas?",
+      "reasoning": "Se debe precisar la relación entre la inteligencia artificial y la matemática para tener una pregunta más específica y fácil de investigar.",
+      "keywords_extracted": [
+        "inteligencia artificial",
+        "matemática",
+        "generación de conocimiento",
+        "resolución de problemas"
+      ],
+      "population": "matemáticos y profesionales en el campo de la inteligencia artificial",
+      "intervention": "aplicación de la inteligencia artificial en la matemática",
+      "comparison": null,
+      "outcome": "relación entre la inteligencia artificial y la matemática",
+      "context": "instituciones de educación superior y centros de investigación"
+    }
+  ],
+  "general_suggestions": "Es importante precisar el ámbito de la matemática en el que se aplica la inteligencia artificial para tener preguntas de investigación más específicas y fáciles de investigar.",
+  "suggested_secondary_questions": [
+    "¿Cuáles son los beneficios y limitaciones de la aplicación de la inteligencia artificial en la matemática?",
+    "¿Cómo se puede integrar la inteligencia artificial en la educación matemática para mejorar la comprensión y la resolución de problemas?"
+  ]
+}

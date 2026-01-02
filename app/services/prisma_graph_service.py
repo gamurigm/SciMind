@@ -116,7 +116,7 @@ def generate_prisma_mermaid(prisma_counts: Dict[str, int]) -> str:
     # Generate PRISMA-specific flowchart based on the validated graph structure
     # The graph structure (defined above) ensures we have the correct flow
     # We use flowchart format for better PRISMA visualization with subgraphs
-    mermaid = "```mermaid\nflowchart TD\n"
+    mermaid = "flowchart TD\n"
     
     # Identification subgraph (maps to IdentificationNode)
     mermaid += "    subgraph Identification\n"
@@ -148,7 +148,6 @@ def generate_prisma_mermaid(prisma_counts: Dict[str, int]) -> str:
     mermaid += "    style G fill:#e8f5e9,stroke:#2e7d32,stroke-width:2px\n"
     mermaid += "    style D fill:#ffebee,stroke:#c62828\n"
     mermaid += "    style F fill:#ffebee,stroke:#c62828\n"
-    mermaid += "```"
     
     # Note: The graph structure (prisma_graph) validates that this flowchart is correct
     # If we change the graph structure, pydantic-graph will catch any inconsistencies

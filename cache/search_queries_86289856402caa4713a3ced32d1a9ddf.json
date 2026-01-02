@@ -1,0 +1,44 @@
+{
+  "terms": {
+    "primary_terms": [
+      "biotechnology",
+      "anti-aging",
+      "longevity"
+    ],
+    "synonyms": {
+      "biotechnology": [
+        "biotech",
+        "biotechnological"
+      ],
+      "anti-aging": [
+        "antiaging",
+        "age-reversal"
+      ],
+      "longevity": [
+        "long-lived",
+        "longevity"
+      ]
+    },
+    "related_terms": [
+      "regenerative medicine",
+      "stem cells",
+      "senolytics"
+    ],
+    "excluded_terms": [
+      "aging-related diseases"
+    ]
+  },
+  "queries": [
+    {
+      "source": "arxiv",
+      "query_string": "(ti:biotechnology OR abs:biotechnology) AND (ti:anti-aging OR abs:anti-aging)",
+      "explanation": "Se buscan artículos relacionados con la biotecnología y el avance en el no envejecimiento. Se incluyen términos como biotecnología, anti-aging y long-lived. Se excluyen enfermedades relacionadas con el envejecimiento."
+    },
+    {
+      "source": "semantic_scholar",
+      "query_string": "biotechnology anti-aging",
+      "explanation": "Se buscan artículos relacionados con la biotecnología y el avance en el no envejecimiento. Se incluyen términos como biotecnología y anti-aging."
+    }
+  ],
+  "base_boolean_query": "biotechnology AND (anti-aging OR long-lived)"
+}

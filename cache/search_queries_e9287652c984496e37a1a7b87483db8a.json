@@ -1,0 +1,47 @@
+{
+  "terms": {
+    "primary_terms": [
+      "scientific_experimentation_methods",
+      "software_testing",
+      "software_validation"
+    ],
+    "synonyms": {
+      "scientific_experimentation_methods": [
+        "experimental_methods",
+        "methodology",
+        "research_design"
+      ],
+      "software_testing": [
+        "software_quality_assurance",
+        "software_verification"
+      ],
+      "software_validation": [
+        "software_validation",
+        "software_verification"
+      ]
+    },
+    "related_terms": [
+      "software_development",
+      "software_engineering",
+      "research_methods"
+    ],
+    "excluded_terms": [
+      "case_study",
+      "survey",
+      "review"
+    ]
+  },
+  "queries": [
+    {
+      "source": "arxiv",
+      "query_string": "(ti:software OR abs:software) AND (ti:experiment OR abs:experiment) AND (ti:validation OR abs:validation)",
+      "explanation": "Se buscan métodos de experimentación científica en el desarrollo de software. Se incluyen términos relacionados con la validación y verificación de software, así como la calidad de la investigación."
+    },
+    {
+      "source": "semantic_scholar",
+      "query_string": "software experimentation scientific methods",
+      "explanation": "Se buscan métodos de experimentación científica en el desarrollo de software. Se incluyen términos relacionados con la validación y verificación de software, así como la calidad de la investigación."
+    }
+  ],
+  "base_boolean_query": "software AND experimentation AND (validation OR verification)"
+}

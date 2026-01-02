@@ -107,3 +107,13 @@
 - [x] **Environment Hardening**:
     - [x] Refactorizar `run.py` para manejar de forma inteligente rutas con espacios (OneDrive), puertos ocupados y procesos zombis de Python.
     - [x] Fortalecer observabilidad con Logfire mediante manejo de errores robusto en la instrumentación de FastAPI y AsyncPG.
+
+## Sprint 12: Quality Appraisal Alignment (Completed - 2026-01-01 21:00:36)
+- [x] **Qualitative Quality Methodology Wording**:
+    - [x] Ajustar el texto del PDF para que la evaluación de calidad se enmarque explícitamente como un checklist cualitativo (tipo CASP/JBI) y que coincida con los criterios Q1--Q5 del screener.
+    - [x] Archivo modificado: `app/services/writer_service.py`.
+
+
+
+fix warnings:
+WARNING:tensorflow:From C:\Users\gamur\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.

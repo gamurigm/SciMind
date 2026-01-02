@@ -1,0 +1,58 @@
+{
+  "improved_questions": [
+    {
+      "original": "¿Cuáles son las causas de la depresión en hombres de 18 a 30 años?",
+      "improved": "¿Qué factores contribuyen a la depresión en hombres de 18 a 30 años?",
+      "reasoning": "Se mejora la pregunta para enfocarse en los factores contribuyentes a la depresión en la población objetivo, lo que permite una mayor precisión y relevancia en la investigación.",
+      "keywords_extracted": [
+        "depresión",
+        "hombres",
+        "edad",
+        "factores contribuyentes"
+      ],
+      "population": "hombres de 18 a 30 años",
+      "intervention": "ninguna",
+      "comparison": null,
+      "outcome": "causas de la depresión",
+      "context": "ambiente sociocultural y psicológico"
+    },
+    {
+      "original": "¿Cómo se relaciona la depresión con la salud mental en hombres de 18 a 30 años?",
+      "improved": "¿Qué relación existe entre la depresión y la salud mental en hombres de 18 a 30 años?",
+      "reasoning": "Se mejora la pregunta para enfocarse en la relación entre la depresión y la salud mental en la población objetivo, lo que permite una mayor comprensión de los resultados.",
+      "keywords_extracted": [
+        "depresión",
+        "salud mental",
+        "hombres",
+        "edad"
+      ],
+      "population": "hombres de 18 a 30 años",
+      "intervention": "ninguna",
+      "comparison": null,
+      "outcome": "relación entre la depresión y la salud mental",
+      "context": "ambiente sociocultural y psicológico"
+    },
+    {
+      "original": "¿Qué estrategias de prevención de la depresión son efectivas en hombres de 18 a 30 años?",
+      "improved": "¿Qué estrategias de prevención de la depresión son efectivas y accesibles para hombres de 18 a 30 años?",
+      "reasoning": "Se mejora la pregunta para enfocarse en la efectividad y accesibilidad de las estrategias de prevención de la depresión en la población objetivo, lo que permite una mayor relevancia en la investigación.",
+      "keywords_extracted": [
+        "depresión",
+        "prevención",
+        "estrategias",
+        "hombres",
+        "edad"
+      ],
+      "population": "hombres de 18 a 30 años",
+      "intervention": "estrategias de prevención",
+      "comparison": null,
+      "outcome": "efectividad de las estrategias de prevención",
+      "context": "ambiente sociocultural y psicológico"
+    }
+  ],
+  "general_suggestions": "Es recomendable que las preguntas de investigación sean específicas, claras y relevantes para la población objetivo. Además, es importante considerar la importancia de la comparación y la intervención en las preguntas de investigación.",
+  "suggested_secondary_questions": [
+    "¿Qué factores socioculturales contribuyen a la depresión en hombres de 18 a 30 años?",
+    "¿Cómo se relaciona la depresión con la ansiedad en hombres de 18 a 30 años?"
+  ]
+}

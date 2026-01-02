@@ -1,0 +1,60 @@
+{
+  "improved_questions": [
+    {
+      "original": "",
+      "improved": "¿Cuál es el impacto de la aplicación de la biotecnología en el avance del no envejecimiento en humanos?",
+      "reasoning": "Se mejora la pregunta inicial para incluir el enfoque PICOC. Se define la población como humanos, la intervención como la aplicación de la biotecnología, el resultado como el avance del no envejecimiento y el contexto como la aplicación en humanos.",
+      "keywords_extracted": [
+        "biotecnología",
+        "no envejecimiento",
+        "avance",
+        "humanos"
+      ],
+      "population": "humanos",
+      "intervention": "aplicación de la biotecnología",
+      "comparison": null,
+      "outcome": "avance del no envejecimiento",
+      "context": "aplicación en humanos"
+    },
+    {
+      "original": "",
+      "improved": "¿Qué efectos tienen los tratamientos de no envejecimiento basados en biotecnología en la salud y el bienestar de personas mayores?",
+      "reasoning": "Se mejora la pregunta inicial para incluir el enfoque PICOC. Se define la población como personas mayores, la intervención como los tratamientos de no envejecimiento basados en biotecnología, el resultado como la salud y el bienestar y el contexto como personas mayores.",
+      "keywords_extracted": [
+        "no envejecimiento",
+        "biotecnología",
+        "tratamientos",
+        "salud",
+        "bienestar",
+        "personas mayores"
+      ],
+      "population": "personas mayores",
+      "intervention": "tratamientos de no envejecimiento basados en biotecnología",
+      "comparison": null,
+      "outcome": "salud y bienestar",
+      "context": "personas mayores"
+    },
+    {
+      "original": "",
+      "improved": "¿Cómo influye la biotecnología en la comprensión y el desarrollo de terapias para el no envejecimiento?",
+      "reasoning": "Se mejora la pregunta inicial para incluir el enfoque PICOC. Se define la población como general, la intervención como la biotecnología, el resultado como la comprensión y el desarrollo de terapias y el contexto como la aplicación en la investigación.",
+      "keywords_extracted": [
+        "biotecnología",
+        "no envejecimiento",
+        "terapias",
+        "comprensión",
+        "desarrollo"
+      ],
+      "population": "general",
+      "intervention": "biotecnología",
+      "comparison": null,
+      "outcome": "comprensión y desarrollo de terapias",
+      "context": "aplicación en la investigación"
+    }
+  ],
+  "general_suggestions": "Es importante definir claramente la población objetivo, la intervención y el resultado en cada pregunta de investigación. Además, es recomendable realizar una búsqueda exhaustiva de la literatura existente para garantizar la originalidad y la relevancia de las preguntas.",
+  "suggested_secondary_questions": [
+    "¿Cuáles son los beneficios y los riesgos potenciales de la aplicación de la biotecnología en el no envejecimiento?",
+    "¿Cómo se pueden integrar las terapias de no envejecimiento basadas en biotecnología en la atención médica actual?"
+  ]
+}

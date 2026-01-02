@@ -1,0 +1,47 @@
+{
+  "terms": {
+    "primary_terms": [
+      "ia",
+      "conflictos",
+      "manejo"
+    ],
+    "synonyms": {
+      "ia": [
+        "ai",
+        "intelligence",
+        "artificial_intelligence"
+      ],
+      "conflictos": [
+        "conflict",
+        "dispute",
+        "resolution"
+      ],
+      "manejo": [
+        "management",
+        "resolution"
+      ]
+    },
+    "related_terms": [
+      "negociación",
+      "diplomacia",
+      "resolución_de_conflictos"
+    ],
+    "excluded_terms": [
+      "tecnología",
+      "informática"
+    ]
+  },
+  "queries": [
+    {
+      "source": "arxiv",
+      "query_string": "(ti:\"artificial intelligence\" OR abs:\"artificial intelligence\") AND (ti:\"conflict resolution\" OR abs:\"conflict resolution\")",
+      "explanation": "Se busca en arXiv artículos relacionados con la inteligencia artificial y la resolución de conflictos. La búsqueda se realiza en el título y el resumen de los artículos."
+    },
+    {
+      "source": "semantic_scholar",
+      "query_string": "\"artificial intelligence\" conflict resolution",
+      "explanation": "Se busca en Semantic Scholar artículos relacionados con la inteligencia artificial y la resolución de conflictos. La búsqueda se realiza con palabras clave relevantes."
+    }
+  ],
+  "base_boolean_query": "artificial_intelligence AND conflict_resolution"
+}

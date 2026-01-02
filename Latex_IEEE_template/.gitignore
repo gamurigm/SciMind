@@ -1,0 +1,32 @@
+# This directory is READ-ONLY template source
+# NEVER compile here - all compilations happen in outputs/session_{id}/builds/
+
+# Block all compilation artifacts
+*.aux
+*.log
+*.bbl
+*.blg
+*.out
+*.toc
+*.lof
+*.lot
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.pdf
+*.tex.bak
+
+# Block dynamic content
+SLR_Content.tex
+Bibliography.bib
+
+# Block images (copied per-session)
+*.png
+*.jpg
+*.jpeg
+
+# Only keep essential template files:
+# - IEEEtran.cls
+# - IEEEtran.bst
+# - IEEEabrv.bib
+# - MTT_IEEE_Final.tex

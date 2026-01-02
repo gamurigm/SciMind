@@ -1,22 +1,24 @@
-import matplotlib.pyplot as plt
-import seaborn as sns
-import networkx as nx
-import pandas as pd
 import os
-from wordcloud import WordCloud
-from typing import List, Dict, Any, Optional
+from typing import List, Dict, Any, Optional, TYPE_CHECKING
 from pathlib import Path
-import matplotlib.patches as patches
 
-# Use Agg backend for non-interactive environments
+# Use Agg backend for non-interactive environments — must set BEFORE pyplot import
 import matplotlib
 matplotlib.use('Agg')
+
+import matplotlib.pyplot as plt
+import matplotlib.patches as patches
+
+if TYPE_CHECKING:
+    import pandas as pd
 
 class VisualizationService:
     """Service to generate attractive statistical visualizations for SLR reports."""
     
     def __init__(self, output_dir: str = "outputs"):
         self.output_dir = Path(output_dir)
+        # Lazy import seaborn to avoid heavy top-level imports during multiprocessing spawn
+        import seaborn as sns
         sns.set_theme(style="whitegrid", palette="muted")
         # Custom color palette for premium look
         self.colors = ["#2ecc71", "#3498db", "#9b59b6", "#e74c3c", "#f39c12", "#1abc9c"]
@@ -31,6 +33,9 @@ class VisualizationService:
         results = {}
         viz_dir = self._ensure_dir(session_id)
         
+        # Local import to avoid heavy startup cost
+        import pandas as pd
+
         df = pd.DataFrame(papers)
         if df.empty:
             return {}
@@ -55,10 +60,11 @@ class VisualizationService:
         
         return results
 
-    def plot_yearly_trend(self, viz_dir: Path, df: pd.DataFrame, year_range: Optional[tuple] = None) -> str:
+    def plot_yearly_trend(self, viz_dir: Path, df: Any, year_range: Optional[tuple] = None) -> str:
         if 'year' not in df or df['year'].isnull().all():
             return ""
         
+        import pandas as pd
         df = df.copy()
         df['year'] = pd.to_numeric(df['year'], errors='coerce')
         
@@ -80,6 +86,8 @@ class VisualizationService:
         all_years = range(int(min_allowed_year), int(max_allowed_year) + 1)
         counts = df['year'].value_counts().reindex(all_years, fill_value=0).sort_index()
         
+        import seaborn as sns
+
         sns.lineplot(x=counts.index, y=counts.values, marker='o', markersize=8, linewidth=3, color='#3498db', label='Artículos por año')
         plt.fill_between(counts.index, counts.values, alpha=0.15, color='#3498db')
         
@@ -100,13 +108,14 @@ class VisualizationService:
         plt.close()
         return str(path)
 
-    def plot_publisher_dist(self, viz_dir: Path, df: pd.DataFrame) -> str:
+    def plot_publisher_dist(self, viz_dir: Path, df: Any) -> str:
         if 'source' not in df:
             return ""
-        
+        import seaborn as sns
+
         plt.figure(figsize=(10, 6))
         source_counts = df['source'].value_counts()
-        
+
         sns.barplot(x=source_counts.index, y=source_counts.values, palette="viridis")
         
         plt.title('Distribución por Fuente / Base de Datos', fontsize=15, pad=20)
@@ -119,14 +128,16 @@ class VisualizationService:
         plt.close()
         return str(path)
 
-    def plot_keyword_analysis(self, viz_dir: Path, df: pd.DataFrame) -> Dict[str, str]:
+    def plot_keyword_analysis(self, viz_dir: Path, df: Any) -> Dict[str, str]:
         # Extract keywords from abstract or keywords field if available
+        import numpy as np
+        from wordcloud import WordCloud
+
         text = " ".join(df['abstract'].dropna())
         if not text:
             return {}
 
         # 1. Word Cloud
-        import numpy as np
         wc = WordCloud(width=800, height=400, background_color='white', colormap='plasma', max_words=50).generate(text)
         
         # Convert to array manually to avoid compatibility issues with some numpy/wordcloud versions
@@ -154,6 +165,7 @@ class VisualizationService:
         if common:
             plt.figure(figsize=(10, 6))
             labels, values = zip(*common)
+            import seaborn as sns
             sns.barplot(x=list(values), y=list(labels), palette="magma")
             plt.title('Top 10 Términos Frecuentes', fontsize=15)
             freq_path = viz_dir / "keyword_freq.png"
@@ -204,7 +216,7 @@ class VisualizationService:
         plt.close()
         return str(path)
 
-    def plot_quality_scores(self, viz_dir: Path, df: pd.DataFrame) -> str:
+    def plot_quality_scores(self, viz_dir: Path, df: Any) -> str:
         # Check if quality data exists in 'quality' column (from dict)
         scores = []
         for q in df.get('quality', []):
@@ -215,6 +227,8 @@ class VisualizationService:
             # Fallback to relevance_score if quality assessment wasn't run
             scores = df.get('relevance_score', []).tolist()
             if not any(scores): return ""
+
+        import seaborn as sns
 
         plt.figure(figsize=(10, 6))
         sns.histplot(scores, kde=True, color="#9b59b6", bins=10)
@@ -229,10 +243,13 @@ class VisualizationService:
         plt.close()
         return str(path)
 
-    def plot_knowledge_network(self, viz_dir: Path, df: pd.DataFrame) -> str:
+    def plot_knowledge_network(self, viz_dir: Path, df: Any) -> str:
         """Generates a Knowledge Network Graph showing connections between topics/papers."""
+        import networkx as nx
+        import re
+
         G = nx.Graph()
-        
+
         # Simplified: Connect papers that share common high-frequency words in title
         # In a real scenario, this would use Graphiti nodes/edges
         titles = df['title'].tolist()
@@ -274,4 +291,4 @@ class VisualizationService:
         plt.close()
         return str(path)
 
-import re # Needed for the regex calls
+ 

@@ -1,0 +1,41 @@
+{
+  "terms": {
+    "primary_terms": [
+      "machine learning",
+      "mathematics"
+    ],
+    "synonyms": {
+      "machine learning": [
+        "ML",
+        "artificial intelligence",
+        "deep learning"
+      ],
+      "mathematics": [
+        "matematicas",
+        "matematica"
+      ]
+    },
+    "related_terms": [
+      "aplicaciones",
+      "tecnologias",
+      "modelos"
+    ],
+    "excluded_terms": [
+      "teoria",
+      "historia"
+    ]
+  },
+  "queries": [
+    {
+      "source": "arxiv",
+      "query_string": "(ti:\"machine learning\" OR abs:\"machine learning\") AND (ti:mathematics OR abs:mathematics)",
+      "explanation": "Se buscan artículos de investigación que aborden la aplicación de la inteligencia artificial en las matemáticas. Se incluyen términos como \"machine learning\", \"mathematics\", \"aplicaciones\" y se excluyen términos como \"teoria\" y \"historia\"."
+    },
+    {
+      "source": "semantic_scholar",
+      "query_string": "\"machine learning\" mathematics",
+      "explanation": "Se buscan artículos de investigación que aborden la aplicación de la inteligencia artificial en las matemáticas. Se incluyen términos como \"machine learning\" y \"mathematics\"."
+    }
+  ],
+  "base_boolean_query": "machine learning AND mathematics AND (aplicaciones OR tecnologias OR modelos) AND NOT (teoria OR historia)"
+}

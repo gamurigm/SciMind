@@ -1,0 +1,24 @@
+{
+  "improved_questions": [
+    {
+      "original": "los prendizajes en biotecnologia antienvejecimiento",
+      "improved": "¿Cuáles son los aprendizajes adquiridos en la biotecnología relacionados con el antienvejecimiento?",
+      "reasoning": "Se precisa una formulación clara y concisa de la pregunta, enfocándose en los aprendizajes específicos en biotecnología antienvejecimiento. Esto facilita la búsqueda y selección de estudios relevantes.",
+      "keywords_extracted": [
+        "prendizajes",
+        "biotecnología",
+        "antienvejecimiento"
+      ],
+      "population": "investigadores, profesionales y estudiantes en el campo de la biotecnología",
+      "intervention": "aprendizajes en biotecnología relacionados con el antienvejecimiento",
+      "comparison": null,
+      "outcome": "adquisición de conocimientos y habilidades en biotecnología antienvejecimiento",
+      "context": "entornos académicos, laboratorios y centros de investigación"
+    }
+  ],
+  "general_suggestions": "Es recomendable reformular las preguntas de investigación para enfocarse en resultados específicos y medibles, y considerar la inclusión de variables de contexto relevantes.",
+  "suggested_secondary_questions": [
+    "¿Cuáles son los principales obstáculos para la adquisición de conocimientos y habilidades en biotecnología antienvejecimiento?",
+    "¿Qué estrategias de enseñanza y aprendizaje son más efectivas para desarrollar competencias en biotecnología antienvejecimiento?"
+  ]
+}

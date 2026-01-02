@@ -101,10 +101,15 @@ export default function GraphExplorer() {
                             </svg>
                         </Link>
                         <div className="h-6 w-px bg-white/10" />
-                        <div>
-                            <h1 className="text-sm font-bold text-white uppercase tracking-wider">Graphiti Explorer</h1>
-                            <p className="text-[10px] text-blue-400 font-mono">{sessionId}</p>
-                        </div>
+                        <Link href="/" className="flex items-center gap-3 hover:opacity-80 transition-opacity cursor-pointer">
+                            <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-blue-500 to-cyan-500 flex items-center justify-center shadow-[0_0_10px_rgba(59,130,246,0.3)]">
+                                <span className="text-xs font-bold text-white">S</span>
+                            </div>
+                            <div>
+                                <h1 className="text-sm font-bold text-white uppercase tracking-wider">Graphiti Explorer</h1>
+                                <p className="text-[10px] text-blue-400 font-mono">{sessionId}</p>
+                            </div>
+                        </Link>
                     </div>
 
                     <div className="hidden md:flex items-center gap-6 text-[11px] font-bold uppercase tracking-widest text-slate-500">

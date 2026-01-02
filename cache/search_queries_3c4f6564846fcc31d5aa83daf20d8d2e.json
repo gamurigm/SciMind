@@ -1,0 +1,41 @@
+{
+  "terms": {
+    "primary_terms": [
+      "ia",
+      "educacion_inicial",
+      "aplicaciones",
+      "educacion"
+    ],
+    "synonyms": {
+      "ia": [
+        "intelligence_artificial",
+        "machine_learning"
+      ],
+      "educacion_inicial": [
+        "educacion_primaria",
+        "educacion_infantil"
+      ]
+    },
+    "related_terms": [
+      "aprendizaje",
+      "enseñanza",
+      "educacion_tecnologica"
+    ],
+    "excluded_terms": [
+      "tecnologia_en_la_educacion"
+    ]
+  },
+  "queries": [
+    {
+      "source": "arxiv",
+      "query_string": "(ti:\"artificial intelligence\" OR abs:\"artificial intelligence\") AND (ti:\"primary education\" OR abs:\"primary education\")",
+      "explanation": "Se buscan artículos de investigación sobre las aplicaciones de la inteligencia artificial en la educación inicial. Se incluyen términos como inteligencia artificial, educación primaria y educación infantil. Se excluye la tecnología en la educación."
+    },
+    {
+      "source": "semantic_scholar",
+      "query_string": "\"artificial intelligence\" \"primary education\"",
+      "explanation": "Se buscan artículos de investigación sobre las aplicaciones de la inteligencia artificial en la educación inicial. Se incluyen términos como inteligencia artificial y educación primaria."
+    }
+  ],
+  "base_boolean_query": "artificial intelligence AND (primary education OR infant education)"
+}

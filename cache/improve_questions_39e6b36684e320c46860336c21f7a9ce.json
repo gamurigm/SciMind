@@ -1,0 +1,40 @@
+{
+  "improved_questions": [
+    {
+      "original": "¿Cómo se relaciona la evasión de impuestos de los ricos con la desigualdad?",
+      "improved": "¿Qué efectos tiene la evasión de impuestos de los ricos en la desigualdad de ingresos en diferentes contextos económicos?",
+      "reasoning": "Se mejora la pregunta para incluir el concepto de 'efectos' y 'contextos económicos', lo que permite una mayor precisión y generalidad en la investigación.",
+      "keywords_extracted": [
+        "evasión de impuestos",
+        "desigualdad de ingresos",
+        "contextos económicos"
+      ],
+      "population": "población rica",
+      "intervention": "evasión de impuestos",
+      "comparison": null,
+      "outcome": "desigualdad de ingresos",
+      "context": "diferentes contextos económicos"
+    },
+    {
+      "original": "¿Qué tan común es la evasión de impuestos entre los ricos en diferentes países?",
+      "improved": "¿Qué frecuencia y magnitud de la evasión de impuestos se observan entre la población rica en diferentes países y contextos económicos?",
+      "reasoning": "Se mejora la pregunta para incluir la frecuencia y magnitud de la evasión de impuestos, lo que permite una mayor precisión y generalidad en la investigación.",
+      "keywords_extracted": [
+        "evasión de impuestos",
+        "población rica",
+        "frecuencia",
+        "magnitud"
+      ],
+      "population": "población rica en diferentes países",
+      "intervention": "evasión de impuestos",
+      "comparison": null,
+      "outcome": "frecuencia y magnitud de la evasión de impuestos",
+      "context": "diferentes contextos económicos"
+    }
+  ],
+  "general_suggestions": "Se sugiere que las preguntas de investigación se centren en la relación entre la evasión de impuestos y la desigualdad de ingresos, y que se incluyan diferentes contextos económicos para aumentar la generalidad de la investigación.",
+  "suggested_secondary_questions": [
+    "¿Qué políticas y estrategias pueden implementarse para reducir la evasión de impuestos y disminuir la desigualdad de ingresos?",
+    "¿Cómo se relaciona la evasión de impuestos con otros factores que contribuyen a la desigualdad de ingresos, como la educación y el acceso a la educación?"
+  ]
+}

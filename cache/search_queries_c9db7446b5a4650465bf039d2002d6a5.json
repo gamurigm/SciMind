@@ -1,0 +1,40 @@
+{
+  "terms": {
+    "primary_terms": [
+      "tax evasion",
+      "wealthy",
+      "inequality"
+    ],
+    "synonyms": {
+      "tax evasion": [
+        "tax avoidance",
+        "tax noncompliance"
+      ],
+      "wealthy": [
+        "rich",
+        "high net worth"
+      ]
+    },
+    "related_terms": [
+      "income inequality",
+      "wealth distribution"
+    ],
+    "excluded_terms": [
+      "tax reform",
+      "tax policy"
+    ]
+  },
+  "queries": [
+    {
+      "source": "arxiv",
+      "query_string": "(ti:tax evasion OR abs:tax evasion) AND (ti:wealthy OR abs:wealthy)",
+      "explanation": "Se buscan artículos que relacionen la evasión de impuestos de los ricos con la desigualdad económica. Se consideran términos como 'evasión de impuestos', 'adinerados', 'desigualdad' y 'distribución de la riqueza'."
+    },
+    {
+      "source": "semantic_scholar",
+      "query_string": "tax evasion wealthy inequality",
+      "explanation": "Se buscan artículos que relacionen la evasión de impuestos de los ricos con la desigualdad económica. Se consideran términos como 'evasión de impuestos', 'adinerados', 'desigualdad' y 'distribución de la riqueza'."
+    }
+  ],
+  "base_boolean_query": "tax evasion AND (wealthy OR rich) AND inequality"
+}

@@ -1,5 +1,6 @@
 import json
 import logging
+import asyncio
 from typing import List, Dict, Any, Optional
 import asyncpg
 from app.core.interfaces import IVectorRepository
@@ -14,14 +15,21 @@ class PostgresVectorRepository(IVectorRepository):
     def __init__(self, pg_url: str):
         self.pg_url = pg_url
         self.pool: Optional[asyncpg.Pool] = None
+        self._pool_lock: Optional[asyncio.Lock] = None
 
     async def _get_pool(self) -> asyncpg.Pool:
-        if not self.pool:
-            self.pool = await asyncpg.create_pool(
-                self.pg_url,
-                min_size=1,
-                max_size=10
-            )
+        if self._pool_lock is None:
+            self._pool_lock = asyncio.Lock()
+            
+        async with self._pool_lock:
+            if not self.pool:
+                self.pool = await asyncpg.create_pool(
+                    self.pg_url,
+                    min_size=1,
+                    max_size=10,
+                    command_timeout=60,
+                    timeout=20
+                )
         return self.pool
 
     async def search(self, query_vector: List[float], limit: int = 10, metric: str = "cosine") -> List[Dict[str, Any]]:

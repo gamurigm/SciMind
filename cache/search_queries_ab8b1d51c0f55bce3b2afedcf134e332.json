@@ -1,0 +1,45 @@
+{
+  "terms": {
+    "primary_terms": [
+      "mobile applications",
+      "taxi service",
+      "ride sharing"
+    ],
+    "synonyms": {
+      "mobile applications": [
+        "mobile apps",
+        "apps móviles"
+      ],
+      "taxi service": [
+        "taxi service",
+        "servicio de taxis"
+      ],
+      "ride sharing": [
+        "ride sharing",
+        "compartir viajes"
+      ]
+    },
+    "related_terms": [
+      "uber",
+      "lyft",
+      "transporte público"
+    ],
+    "excluded_terms": [
+      "review",
+      "survey"
+    ]
+  },
+  "queries": [
+    {
+      "source": "arxiv",
+      "query_string": "(ti:mobile applications OR abs:mobile applications) AND (ti:taxi service OR abs:taxi service)",
+      "explanation": "Se buscan artículos relacionados con aplicaciones móviles para servicios de taxis en la base de datos de arXiv. Se utilizan términos como 'mobile applications' y 'taxi service' para buscar en el título y resumen de los artículos."
+    },
+    {
+      "source": "semantic_scholar",
+      "query_string": "mobile applications taxi service",
+      "explanation": "Se buscan artículos relacionados con aplicaciones móviles para servicios de taxis en la base de datos de Semantic Scholar. Se utiliza el término 'mobile applications' para buscar en el título y resumen de los artículos."
+    }
+  ],
+  "base_boolean_query": "mobile applications AND taxi service AND (ride sharing OR compartir viajes)"
+}

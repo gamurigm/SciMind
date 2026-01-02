@@ -1,0 +1,42 @@
+{
+  "improved_questions": [
+    {
+      "original": "s",
+      "improved": "¿Qué características de diseño y funcionalidad de las aplicaciones móviles para servicio de taxis influyen en la satisfacción del usuario?",
+      "reasoning": "Se precisa una definición clara de la pregunta de investigación para poder abordarla mediante una revisión sistemática de la literatura. La pregunta original es muy genérica y no proporciona información sobre la población, intervención, comparación, resultado ni contexto.",
+      "keywords_extracted": [
+        "aplicaciones móviles",
+        "servicio de taxis",
+        "diseño",
+        "funcionalidad",
+        "satisfacción del usuario"
+      ],
+      "population": "usuarios de aplicaciones móviles para servicio de taxis",
+      "intervention": "aplicaciones móviles para servicio de taxis",
+      "comparison": null,
+      "outcome": "satisfacción del usuario",
+      "context": "servicio de taxis en línea"
+    },
+    {
+      "original": "s",
+      "improved": "¿Cuáles son los efectos de la implementación de aplicaciones móviles para servicio de taxis en la eficiencia operativa y la reducción de costos?",
+      "reasoning": "Se precisa una definición clara de la pregunta de investigación para poder abordarla mediante una revisión sistemática de la literatura. La pregunta original es muy genérica y no proporciona información sobre la población, intervención, comparación, resultado ni contexto.",
+      "keywords_extracted": [
+        "aplicaciones móviles",
+        "servicio de taxis",
+        "eficiencia operativa",
+        "reducción de costos"
+      ],
+      "population": "empresas de servicio de taxis",
+      "intervention": "aplicaciones móviles para servicio de taxis",
+      "comparison": null,
+      "outcome": "eficiencia operativa y reducción de costos",
+      "context": "servicio de taxis en línea"
+    }
+  ],
+  "general_suggestions": "Es recomendable que las preguntas de investigación sean específicas, claramente definidas y estén enfocadas en una pregunta central. Además, es importante considerar la población, intervención, comparación, resultado y contexto para poder abordar la pregunta de investigación de manera efectiva.",
+  "suggested_secondary_questions": [
+    "¿Qué características de seguridad y privacidad deben tener las aplicaciones móviles para servicio de taxis?",
+    "¿Cómo pueden las aplicaciones móviles para servicio de taxis mejorar la experiencia del usuario en términos de tiempo de espera y recorrido?"
+  ]
+}

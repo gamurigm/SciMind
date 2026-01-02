@@ -3,12 +3,20 @@ from typing import List, Dict, Any, Optional
 from pydantic import BaseModel
 from concurrent.futures import ThreadPoolExecutor
 import logging
+import time
+from datetime import datetime, timezone
 
 from search_adapters.arxiv_adapter import ArxivAdapter
 from search_adapters.google_scholar_adapter import GoogleScholarAdapter
 from search_adapters.semantic_scholar_adapter import SemanticScholarAdapter
 from search_adapters.scopus_adapter import ScopusAdapter
 from app.schemas import Paper, SearchSource, PaperStatus
+from app.utils.workflow_timing import merge_timings
+
+try:
+    import logfire
+except Exception:  # pragma: no cover
+    logfire = None
 
 logger = logging.getLogger("scimind")
 
@@ -17,6 +25,10 @@ async def search_node(state: Any) -> Dict[str, Any]:
     Executes search across multiple academic sources based on the protocol.
     """
     print("--- Search Agent: Multi-Source Search ---")
+
+    phase = "search"
+    started_at = datetime.now(timezone.utc).isoformat()
+    t0 = time.perf_counter()
     
     # Extract data from state (handles both dict and ResearchState)
     if isinstance(state, dict):
@@ -50,10 +62,30 @@ async def search_node(state: Any) -> Dict[str, Any]:
                 current_prisma["identification"] = {"name": "Identification", "count": unique_papers_count}
                 current_prisma["screening"] = {"name": "Screening", "count": unique_papers_count}
 
+        ended_at = datetime.now(timezone.utc).isoformat()
+        dt = round(time.perf_counter() - t0, 6)
+
+        timings_existing = (state.get("timings", {}) if isinstance(state, dict) else getattr(state, "timings", {})) or {}
+        timings = merge_timings(
+            timings_existing,
+            {
+                "phases": {
+                    phase: {
+                        "started_at": started_at,
+                        "ended_at": ended_at,
+                        "seconds": dt,
+                        "skipped": True,
+                        "papers_existing": unique_papers_count,
+                    }
+                }
+            },
+        )
+
         return {
             "papers": existing_papers_raw,
             "prisma": current_prisma,
-            "current_step": "screen"
+            "current_step": "screen",
+            "timings": timings
         }
 
     # Resolve active sources and queries
@@ -113,7 +145,12 @@ async def search_node(state: Any) -> Dict[str, Any]:
             tasks.append(run_search(source, topic))
 
     if tasks:
-        results_list = await asyncio.gather(*tasks)
+        if logfire:
+            with logfire.span("workflow.phase", phase=phase):
+                results_list = await asyncio.gather(*tasks)
+        else:
+            results_list = await asyncio.gather(*tasks)
+
         for papers in results_list:
             all_found_papers.extend(papers)
 
@@ -144,8 +181,28 @@ async def search_node(state: Any) -> Dict[str, Any]:
     # Convert to dicts for state compatibility
     final_papers = [p.model_dump() if not isinstance(p, dict) else p for p in unique_papers]
     
+    ended_at = datetime.now(timezone.utc).isoformat()
+    dt = round(time.perf_counter() - t0, 6)
+    timings_existing = (state.get("timings", {}) if isinstance(state, dict) else getattr(state, "timings", {})) or {}
+    timings = merge_timings(
+        timings_existing,
+        {
+            "phases": {
+                phase: {
+                    "started_at": started_at,
+                    "ended_at": ended_at,
+                    "seconds": dt,
+                    "papers_found": len(all_found_papers),
+                    "papers_unique": len(unique_papers),
+                    "sources": [s.value if hasattr(s, "value") else str(s) for s in source_enums],
+                }
+            }
+        },
+    )
+
     return {
         "papers": final_papers,
         "prisma": current_prisma,
-        "current_step": "screen"
+        "current_step": "screen",
+        "timings": timings
     }

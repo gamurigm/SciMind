@@ -27,7 +27,7 @@ NEMOTRON_PARSE_API_KEY = KEY_NEMOTRON
 MODELS = {
     "thinking": os.getenv("MODEL_THINKING", "qwen/qwen3-next-80b-a3b-thinking"),
     "writing": os.getenv("MODEL_WRITING", "meta/llama-3.1-405b-instruct"),
-    "screening": os.getenv("MODEL_SCREENING", "nvidia/nemotron-3-nano-30b-a3b"),
+    "screening": os.getenv("MODEL_SCREENING", "meta/llama-3.1-8b-instruct"),
     "parsing": os.getenv("MODEL_PARSING", "nvidia/nemotron-parse"),
     "minimax": "minimaxai/minimax-m2",
     "embedding": os.getenv("MODEL_EMBEDDING", "nvidia/llama-3.2-nemoretriever-300m-embed-v2"),

@@ -1,0 +1,39 @@
+{
+  "improved_questions": [
+    {
+      "original": "What is the impact of AI in medicine?",
+      "improved": "¿Cuál es el impacto de la Inteligencia Artificial en la medicina?",
+      "reasoning": "Esta pregunta es demasiado amplia y no especifica qué aspecto del impacto de la IA en medicina se está investigando. Es necesario mejorarla para incluir más detalles sobre la población, la intervención, el resultado y el contexto.",
+      "keywords_extracted": [
+        "impacto",
+        "IA",
+        "medicina"
+      ],
+      "population": "población de pacientes y profesionales de la salud",
+      "intervention": "uso de modelos de IA en la toma de decisiones médicas",
+      "comparison": null,
+      "outcome": "mejora en la precisión de los diagnósticos y tratamientos",
+      "context": "ambiente clínico y hospitalario"
+    },
+    {
+      "original": "How to use transformer models?",
+      "improved": "¿Cómo aplicar modelos de transformadores en la medicina para mejorar la toma de decisiones?",
+      "reasoning": "Esta pregunta es demasiado genérica y no especifica qué aspecto de los modelos de transformadores se está investigando. Es necesario mejorarla para incluir más detalles sobre la población, la intervención, el resultado y el contexto.",
+      "keywords_extracted": [
+        "transformadores",
+        "aplicación",
+        "medicina"
+      ],
+      "population": "población de desarrolladores y profesionales de la salud",
+      "intervention": "uso de modelos de transformadores en la toma de decisiones médicas",
+      "comparison": null,
+      "outcome": "mejora en la precisión de los diagnósticos y tratamientos",
+      "context": "ambiente de desarrollo y clínico"
+    }
+  ],
+  "general_suggestions": "Las preguntas de investigación deben ser específicas, precisas y tener un enfoque claro. Es importante incluir más detalles sobre la población, la intervención, el resultado y el contexto para mejorar la calidad de la investigación.",
+  "suggested_secondary_questions": [
+    "¿Cuál es el impacto de la IA en la precisión de los diagnósticos en pacientes con enfermedades crónicas?",
+    "¿Cómo se pueden aplicar los modelos de transformadores en la medicina para mejorar la toma de decisiones en pacientes con enfermedades complejas?"
+  ]
+}

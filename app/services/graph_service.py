@@ -66,9 +66,9 @@ RESEARCH CONTENT:
             graph_documents = transformer.convert_to_graph_documents(documents)
             
             # 3. Persistence
-            self.repo.manual_add_graph_documents(graph_documents, include_source=True)
+            self.repo.manual_add_graph_documents(graph_documents, session_id=session_id, include_source=True)
             self.repo.add_paper_metadata(session_id, paper_data)
-            self.repo.connect_entities_to_paper(title)
+            self.repo.connect_entities_to_paper(session_id, title)
             
             logger.info(f"Successfully indexed graph for: {title}")
             return True
@@ -81,9 +81,9 @@ RESEARCH CONTENT:
         """Perform cross-paper analysis (similarity)."""
         self.repo.create_paper_similarity(session_id)
 
-    async def query(self, nl_query: str) -> List[Dict[str, Any]]:
-        """Natural language query to the graph."""
-        return self.repo.query_graph(nl_query)
+    async def query(self, session_id: str, nl_query: str) -> List[Dict[str, Any]]:
+        """Natural language query to the graph (scoped to a session)."""
+        return self.repo.query_graph(session_id, nl_query)
 
 # Singleton instance
 graph_service = GraphService()

@@ -69,3 +69,8 @@ outputs/session_*/
 tmp/
 node_modules/
 .next/
+
+
+#dirs
+docs/
+

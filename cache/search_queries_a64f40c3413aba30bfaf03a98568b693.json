@@ -1,0 +1,45 @@
+{
+  "terms": {
+    "primary_terms": [
+      "financial system",
+      "ai",
+      "fintech"
+    ],
+    "synonyms": {
+      "financial system": [
+        "financial sector",
+        "financial markets"
+      ],
+      "ai": [
+        "artificial intelligence",
+        "machine learning"
+      ],
+      "fintech": [
+        "financial technology",
+        "digital finance"
+      ]
+    },
+    "related_terms": [
+      "banking",
+      "payments",
+      "lending"
+    ],
+    "excluded_terms": [
+      "review",
+      "survey"
+    ]
+  },
+  "queries": [
+    {
+      "source": "arxiv",
+      "query_string": "(ti:\"financial system\" OR abs:\"financial system\") AND (ti:\"ai\" OR abs:\"ai\") AND (ti:\"fintech\" OR abs:\"fintech\")",
+      "explanation": "Se buscan artículos relacionados con el sistema financiero, la inteligencia artificial y el fintech en la base de datos de arXiv. La búsqueda se realiza en el título y el resumen de los artículos."
+    },
+    {
+      "source": "semantic_scholar",
+      "query_string": "\"financial system\" ai fintech",
+      "explanation": "Se buscan artículos relacionados con el sistema financiero, la inteligencia artificial y el fintech en la base de datos de Semantic Scholar. La búsqueda se realiza con palabras clave relevantes."
+    }
+  ],
+  "base_boolean_query": "financial system AND ai AND fintech"
+}

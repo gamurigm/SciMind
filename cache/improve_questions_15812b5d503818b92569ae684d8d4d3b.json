@@ -1,0 +1,41 @@
+{
+  "improved_questions": [
+    {
+      "original": "¿Cuál es el impacto de la IA en el manejo de conflictos?",
+      "improved": "¿Cuál es el efecto de la Inteligencia Artificial en la resolución y gestión de conflictos?",
+      "reasoning": "Se debe mejorar la pregunta para incluir el enfoque de resolución y gestión de conflictos, en lugar de simplemente 'manejo de conflictos', lo que facilita una búsqueda más específica y relevante en la literatura.",
+      "keywords_extracted": [
+        "IA",
+        "conflictos",
+        "resolución de conflictos",
+        "gestión de conflictos"
+      ],
+      "population": "individuos y organizaciones que enfrentan conflictos",
+      "intervention": "uso de la Inteligencia Artificial",
+      "comparison": null,
+      "outcome": "impacto en la resolución y gestión de conflictos",
+      "context": "entornos de trabajo y relaciones personales"
+    },
+    {
+      "original": "¿Cómo se aplica la IA en la resolución de conflictos?",
+      "improved": "¿Cómo se utiliza la Inteligencia Artificial en la resolución y gestión efectiva de conflictos?",
+      "reasoning": "Se debe mejorar la pregunta para incluir el enfoque de gestión efectiva de conflictos, lo que permite una búsqueda más específica y relevante en la literatura.",
+      "keywords_extracted": [
+        "IA",
+        "conflictos",
+        "resolución de conflictos",
+        "gestión de conflictos"
+      ],
+      "population": "profesionales y expertos en resolución de conflictos",
+      "intervention": "uso de la Inteligencia Artificial",
+      "comparison": null,
+      "outcome": "aplicación efectiva en la resolución y gestión de conflictos",
+      "context": "entornos de trabajo y relaciones personales"
+    }
+  ],
+  "general_suggestions": "Se recomienda una búsqueda más específica en la literatura, utilizando términos como 'resolución de conflictos' y 'gestión de conflictos' para mejorar la precisión de los resultados.",
+  "suggested_secondary_questions": [
+    "¿Cuáles son los beneficios y desventajas del uso de la IA en la resolución de conflictos?",
+    "¿Cómo se puede integrar la IA en los procesos de resolución de conflictos en organizaciones?"
+  ]
+}

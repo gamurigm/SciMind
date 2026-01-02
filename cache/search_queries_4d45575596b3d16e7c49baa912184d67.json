@@ -1,0 +1,41 @@
+{
+  "terms": {
+    "primary_terms": [
+      "artificial intelligence",
+      "biochemistry",
+      "laboratory"
+    ],
+    "synonyms": {
+      "artificial intelligence": [
+        "machine learning",
+        "deep learning",
+        "neural networks"
+      ],
+      "biochemistry": [
+        "biological chemistry",
+        "molecular biology"
+      ]
+    },
+    "related_terms": [
+      "computational biology",
+      "biomedical engineering"
+    ],
+    "excluded_terms": [
+      "review",
+      "survey"
+    ]
+  },
+  "queries": [
+    {
+      "source": "arxiv",
+      "query_string": "(ti:\"artificial intelligence\" OR abs:\"artificial intelligence\") AND (ti:\"biochemistry\" OR abs:\"biochemistry\")",
+      "explanation": "Se buscan artículos de investigación en arXiv que aborden la inteligencia artificial en los laboratorios de bioquímica. Se incluyen términos relacionados con la computación biológica y la ingeniería biomédica, y se excluyen revisiones y estudios de revisión."
+    },
+    {
+      "source": "semantic_scholar",
+      "query_string": "\"artificial intelligence\" biochemistry",
+      "explanation": "Se buscan artículos de investigación en Semantic Scholar que aborden la inteligencia artificial en los laboratorios de bioquímica. Se incluyen términos relacionados con la computación biológica y la ingeniería biomédica, y se excluyen revisiones y estudios de revisión."
+    }
+  ],
+  "base_boolean_query": "artificial intelligence AND biochemistry AND (computational biology OR biomedical engineering) -review -survey"
+}

@@ -188,6 +188,7 @@ class PaperStatus(str, Enum):
     DOWNLOADED = "downloaded"
     PARSED = "parsed"
     ERROR = "error"
+    CONTENT_MISSING = "content_missing"
 
 
 class ScreeningDecision(BaseModel):
@@ -326,3 +327,6 @@ class ResearchState(BaseModel):
     
     # Knowledge Graph (Graphiti) fields
     graph_session_id: Optional[str] = Field(None, description="Graphiti session/group ID for this research")
+
+    # Timing metrics (per phase + totals)
+    timings: Dict[str, Any] = Field(default_factory=dict, description="Timing metrics for the workflow")

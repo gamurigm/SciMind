@@ -1,0 +1,48 @@
+{
+  "terms": {
+    "primary_terms": [
+      "biotecnologia",
+      "antienvejecimiento",
+      "prendizajes"
+    ],
+    "synonyms": {
+      "biotecnologia": [
+        "biotechnology",
+        "genética",
+        "genómica"
+      ],
+      "antienvejecimiento": [
+        "antiaging",
+        "longevidad",
+        "regeneración"
+      ],
+      "prendizajes": [
+        "aprendizaje",
+        "educación",
+        "formación"
+      ]
+    },
+    "related_terms": [
+      "biología",
+      "ciencia",
+      "innovación"
+    ],
+    "excluded_terms": [
+      "review",
+      "survey"
+    ]
+  },
+  "queries": [
+    {
+      "source": "arxiv",
+      "query_string": "(ti:biotechnology OR abs:biotechnology) AND (ti:antiaging OR abs:antiaging) AND (ti:learning OR abs:learning)",
+      "explanation": "Se buscan artículos en arXiv relacionados con la biotecnología, el anti-envejecimiento y los aprendizajes. La búsqueda se enfoca en títulos y resúmenes para encontrar resultados relevantes."
+    },
+    {
+      "source": "semantic_scholar",
+      "query_string": "biotechnology AND antiaging AND learning",
+      "explanation": "Se buscan artículos en Semantic Scholar relacionados con la biotecnología, el anti-envejecimiento y los aprendizajes. La búsqueda se enfoca en encontrar resultados relevantes en la base de datos."
+    }
+  ],
+  "base_boolean_query": "biotecnologia AND antiaging AND (aprendizaje OR educación OR formación)"
+}

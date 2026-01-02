@@ -1,0 +1,41 @@
+{
+  "improved_questions": [
+    {
+      "original": "¿Cuál es el impacto de la inteligencia artificial en los laboratorios de bioquímica?",
+      "improved": "¿Cuál es el efecto de la implementación de la inteligencia artificial en el rendimiento y la eficiencia de los laboratorios de bioquímica?",
+      "reasoning": "La pregunta original es demasiado amplia y no especifica qué aspectos de la IA se están considerando. La versión mejorada se centra en el impacto específico de la IA en el rendimiento y la eficiencia de los laboratorios.",
+      "keywords_extracted": [
+        "inteligencia artificial",
+        "laboratorios de bioquímica",
+        "rendimiento",
+        "eficiencia"
+      ],
+      "population": "laboratorios de bioquímica",
+      "intervention": "implementación de la inteligencia artificial",
+      "comparison": null,
+      "outcome": "efecto en el rendimiento y la eficiencia",
+      "context": "laboratorios de bioquímica"
+    },
+    {
+      "original": "b",
+      "improved": "¿Cuál es el papel de la inteligencia artificial en la automatización de procesos en los laboratorios de bioquímica?",
+      "reasoning": "La versión original es incompleta. La versión mejorada se centra en el papel específico de la IA en la automatización de procesos en los laboratorios de bioquímica.",
+      "keywords_extracted": [
+        "inteligencia artificial",
+        "automatización",
+        "procesos",
+        "laboratorios de bioquímica"
+      ],
+      "population": "laboratorios de bioquímica",
+      "intervention": "implementación de la inteligencia artificial",
+      "comparison": null,
+      "outcome": "papel en la automatización de procesos",
+      "context": "laboratorios de bioquímica"
+    }
+  ],
+  "general_suggestions": "Para mejorar las preguntas de investigación, es importante especificar qué aspectos de la IA se están considerando y qué resultados se buscan. También es importante considerar el contexto en el que se está implementando la IA.",
+  "suggested_secondary_questions": [
+    "¿Cuáles son los beneficios y limitaciones de la implementación de la inteligencia artificial en los laboratorios de bioquímica?",
+    "¿Cómo se puede evaluar el impacto de la inteligencia artificial en el rendimiento y la eficiencia de los laboratorios de bioquímica?"
+  ]
+}

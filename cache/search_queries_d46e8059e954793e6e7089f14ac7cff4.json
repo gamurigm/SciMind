@@ -1,0 +1,47 @@
+{
+  "terms": {
+    "primary_terms": [
+      "depression",
+      "men",
+      "young adults",
+      "18 to 30"
+    ],
+    "synonyms": {
+      "depression": [
+        "major depressive disorder",
+        "mood disorder"
+      ],
+      "men": [
+        "male",
+        "males"
+      ],
+      "young adults": [
+        "adultos jóvenes",
+        "jóvenes adultos"
+      ]
+    },
+    "related_terms": [
+      "mental health",
+      "psychology",
+      "psychiatry"
+    ],
+    "excluded_terms": [
+      "treatment",
+      "therapy",
+      "symptoms"
+    ]
+  },
+  "queries": [
+    {
+      "source": "arxiv",
+      "query_string": "(ti:depression OR abs:depression) AND (ti:men OR abs:men) AND (ti:young adults OR abs:young adults)",
+      "explanation": "Se buscan artículos en arXiv relacionados con la depresión en hombres jóvenes de 18 a 30 años. La búsqueda se enfoca en títulos y resúmenes que contengan términos como 'depresión', 'hombres', 'jóvenes adultos'."
+    },
+    {
+      "source": "semantic_scholar",
+      "query_string": "depression men young adults",
+      "explanation": "Se buscan artículos en Semantic Scholar relacionados con la depresión en hombres jóvenes de 18 a 30 años. La búsqueda se enfoca en términos como 'depresión', 'hombres', 'jóvenes adultos'."
+    }
+  ],
+  "base_boolean_query": "depression AND (men OR young adults)"
+}

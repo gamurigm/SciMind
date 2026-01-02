@@ -1,0 +1,24 @@
+{
+  "improved_questions": [
+    {
+      "original": "¿Cuáles son las aplicaciones de la inteligencia artificial en la educación inicial?",
+      "improved": "¿Cuáles son los efectos de la implementación de la inteligencia artificial en los procesos de enseñanza y aprendizaje en la educación inicial?",
+      "reasoning": "Se debe precisar el objetivo de la investigación y centrarse en los resultados específicos que se buscan. Además, es importante incluir el contexto en el que se aplicará la IA en la educación inicial.",
+      "keywords_extracted": [
+        "inteligencia artificial",
+        "educación inicial",
+        "aprendizaje"
+      ],
+      "population": "Necesidades educativas de los niños en la etapa de educación inicial",
+      "intervention": "Implementación de tecnologías de inteligencia artificial en la educación inicial",
+      "comparison": null,
+      "outcome": "Efectividad de la IA en la mejora del aprendizaje y la enseñanza en la educación inicial",
+      "context": "Centros educativos y entornos virtuales de aprendizaje"
+    }
+  ],
+  "general_suggestions": "Es recomendable centrarse en resultados específicos y precisos, y considerar el contexto en el que se aplicará la IA en la educación inicial. También es importante considerar la comparación con métodos tradicionales de enseñanza.",
+  "suggested_secondary_questions": [
+    "¿Cuáles son los beneficios y desventajas de la implementación de la IA en la educación inicial?",
+    "¿Cómo se puede evaluar la efectividad de la IA en la mejora del aprendizaje y la enseñanza en la educación inicial?"
+  ]
+}

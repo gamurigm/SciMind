@@ -1,11 +1,21 @@
 import uuid
 import logging
+import os
+import time
+from datetime import datetime, timezone
 from typing import List, Dict, Any, Optional, Tuple
 from app.repositories.session_repository import session_repo
 from app.schemas import (
     SLRProtocol, ResearchQuestion, Paper, PRISMAMatrix, 
     SearchSource, ResearchState, PaperStatus
 )
+
+from app.utils.workflow_timing import merge_timings, write_timing_log
+
+try:
+    import logfire
+except Exception:  # pragma: no cover
+    logfire = None
 
 logger = logging.getLogger("scimind.service")
 
@@ -224,8 +234,11 @@ class ResearchService:
              raise ValueError("A graph generation process is already running. Please wait.")
              
         async with self._generation_lock:
-            session = session_repo.get_by_id(session_id)
-            if not session: raise ValueError("Session not found")
+            started_at = datetime.now(timezone.utc).isoformat()
+            t0 = time.perf_counter()
+            try:
+                session = session_repo.get_by_id(session_id)
+                if not session: raise ValueError("Session not found")
             
             protocol = session["protocol"]
             papers = session.get("papers", [])
@@ -242,7 +255,13 @@ class ResearchService:
                 papers=[Paper(**p) for p in papers],
                 protocol=SLRProtocol(**protocol),
                 current_step="screener",
-                graph_session_id=f"graph_{session_id}"
+                graph_session_id=f"graph_{session_id}",
+                timings={
+                    "session_id": session_id,
+                    "started_at": started_at,
+                    "started_at_epoch": time.time(),
+                    "phases": {},
+                }
             )
             
             session["logs"].append("Iniciando flujo de trabajo con LangGraph...")
@@ -259,7 +278,11 @@ class ResearchService:
             
             # Execute graph
             logger.info("Starting ainvoke...")
-            final_state = await executor.ainvoke(initial_state.model_dump())
+            if logfire:
+                with logfire.span("workflow.generate_knowledge_graph", session_id=session_id):
+                    final_state = await executor.ainvoke(initial_state.model_dump())
+            else:
+                final_state = await executor.ainvoke(initial_state.model_dump())
             logger.info("ainvoke finished.")
             
             # Helper to get values from state
@@ -281,6 +304,37 @@ class ResearchService:
             
             session["documents"] = [d.model_dump() if hasattr(d, "model_dump") else d for d in raw_docs]
             session["artifacts"] = [a.model_dump() if hasattr(a, "model_dump") else a for a in raw_artifacts]
+
+            # Timing summary log (only once PDF exists)
+            try:
+                timings_existing = get_state_val(final_state, "timings", {}) or {}
+                total_seconds = round(time.perf_counter() - t0, 6)
+                ended_at = datetime.now(timezone.utc).isoformat()
+
+                pdf_path = ""
+                for d in session.get("documents", []):
+                    if isinstance(d, dict) and d.get("type") == "pdf":
+                        cand = d.get("path")
+                        if cand and os.path.exists(cand):
+                            pdf_path = cand
+                            break
+
+                summary = merge_timings(
+                    timings_existing,
+                    {
+                        "session_id": session_id,
+                        "started_at": timings_existing.get("started_at") or started_at,
+                        "ended_at": ended_at,
+                        "total_seconds": total_seconds,
+                        "pdf_path": pdf_path,
+                        "pdf_exists": bool(pdf_path),
+                    },
+                )
+
+                if pdf_path:
+                    write_timing_log(session_id, summary, log_dir="logs")
+            except Exception as te:
+                logger.warning(f"Failed to write timing log: {te}")
             
             session["logs"].append("Procesamiento completado y reporte generado.")
             session["progress"] = 100
@@ -292,13 +346,33 @@ class ResearchService:
             pdf_files = glob.glob(os.path.join("outputs", f"SLR_Report_{session_id}_*.pdf"))
             pdf_filename = os.path.basename(max(pdf_files, key=os.path.getctime)) if pdf_files else None
             
-            return {
-                "status": "completed",
-                "graph_session_id": get_state_val(final_state, "graph_session_id"),
-                "papers_processed": len(final_papers),
-                "result_synthesis": synthesis,
-                "pdf_filename": pdf_filename
-            }
+                return {
+                    "status": "completed",
+                    "graph_session_id": get_state_val(final_state, "graph_session_id"),
+                    "papers_processed": len(final_papers),
+                    "result_synthesis": synthesis,
+                    "pdf_filename": pdf_filename
+                }
+            except Exception as e:
+                logger.error(f"Graph generation failed: {e}", exc_info=True)
+                try:
+                    total_seconds = round(time.perf_counter() - t0, 6)
+                    ended_at = datetime.now(timezone.utc).isoformat()
+                    write_timing_log(
+                        session_id,
+                        {
+                            "session_id": session_id,
+                            "started_at": started_at,
+                            "ended_at": ended_at,
+                            "total_seconds": total_seconds,
+                            "status": "error",
+                            "error": str(e),
+                        },
+                        log_dir="logs",
+                    )
+                except Exception:
+                    pass
+                raise
 
 # Global instance
 research_service = ResearchService()
