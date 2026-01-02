@@ -16,12 +16,9 @@ async def init_db():
         await conn.execute("CREATE EXTENSION IF NOT EXISTS vector")
         
         # 2. Create doc_sections table
-        print("Dropping existing doc_sections table if exists...")
-        await conn.execute("DROP TABLE IF EXISTS doc_sections CASCADE")
-        
-        print("Creating doc_sections table...")
+        print("Creating doc_sections table if not exists...")
         await conn.execute("""
-            CREATE TABLE doc_sections (
+            CREATE TABLE IF NOT EXISTS doc_sections (
                 id SERIAL PRIMARY KEY,
                 url TEXT,
                 title TEXT,
@@ -31,12 +28,31 @@ async def init_db():
             )
         """)
         
-        # 3. Create index for vector search
-        print("Creating vector index (HNSW) if not exists...")
+        # 3. Create stored_documents table
+        print("Creating stored_documents table if not exists...")
+        await conn.execute("""
+            CREATE TABLE IF NOT EXISTS stored_documents (
+                id SERIAL PRIMARY KEY,
+                session_id TEXT,
+                filename TEXT,
+                file_type TEXT,
+                content_binary BYTEA,
+                doi TEXT,
+                source_url TEXT,
+                metadata JSONB DEFAULT '{}'::jsonb,
+                created_at TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP
+            )
+        """)
+        
+        # 4. Create indexes
+        print("Creating indexes...")
         await conn.execute("""
             CREATE INDEX IF NOT EXISTS doc_sections_embedding_idx 
             ON doc_sections USING hnsw (embedding vector_l2_ops);
         """)
+        await conn.execute("CREATE INDEX IF NOT EXISTS idx_stored_docs_session ON stored_documents(session_id)")
+        await conn.execute("CREATE INDEX IF NOT EXISTS idx_stored_docs_doi ON stored_documents(doi)")
+        await conn.execute("CREATE INDEX IF NOT EXISTS idx_stored_docs_url ON stored_documents(source_url)")
         
         print("DATABASE INITIALIZED SUCCESSFULLY")
         await conn.close()

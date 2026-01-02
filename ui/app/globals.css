@@ -137,8 +137,13 @@ body {
 }
 
 @keyframes mesh-rotate {
-  from { transform: rotate(0deg); }
-  to { transform: rotate(360deg); }
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
 }
 
 .animate-mesh {
@@ -147,7 +152,7 @@ body {
   left: -50%;
   width: 200%;
   height: 200%;
-  background: 
+  background:
     radial-gradient(circle at 30% 30%, rgba(59, 130, 246, 0.15) 0%, transparent 50%),
     radial-gradient(circle at 70% 20%, rgba(30, 58, 138, 0.25) 0%, transparent 50%),
     radial-gradient(circle at 50% 80%, rgba(6, 182, 212, 0.12) 0%, transparent 50%),
@@ -156,4 +161,58 @@ body {
   z-index: -10;
   filter: blur(60px);
   pointer-events: none;
+}
+
+/* Wave Animation */
+.wave-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.wave {
+  position: absolute;
+  border-radius: 50%;
+  border: 1px solid var(--wave-color);
+  opacity: 0;
+  animation: wave-animation 15s infinite linear;
+  box-shadow: 0 0 50px var(--wave-color);
+}
+
+.wave-1 {
+  animation-delay: 0s;
+}
+
+.wave-2 {
+  animation-delay: 4s;
+}
+
+.wave-3 {
+  animation-delay: 8s;
+}
+
+.wave-4 {
+  animation-delay: 12s;
+}
+
+@keyframes wave-animation {
+  0% {
+    width: 0;
+    height: 0;
+    opacity: 0.8;
+  }
+
+  100% {
+    width: 200vw;
+    height: 200vw;
+    opacity: 0;
+  }
 }

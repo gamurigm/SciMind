@@ -18396,5 +18396,1681 @@
       "Ejecutando agentes: Screener -> Parser -> Graphiti -> Writer..."
     ],
     "progress": 30
+  },
+  "slr_b370975b": {
+    "protocol": {
+      "research_topic": "bitcoin en la economia mundial",
+      "research_title": "SLR: bitcoin en la economia mundial",
+      "research_questions": [],
+      "objectives": [],
+      "criteria": {
+        "inclusion": [
+          {
+            "id": "IC1",
+            "description": "Artículos publicados en los últimos 5 años (2021-2026)"
+          },
+          {
+            "id": "IC2",
+            "description": "Trabajos académicos de fuentes primarias"
+          }
+        ],
+        "exclusion": [
+          {
+            "id": "EC1",
+            "description": "Artículos previos a 2021"
+          },
+          {
+            "id": "EC2",
+            "description": "Literatura gris o no académica"
+          }
+        ]
+      },
+      "quality_criteria": {
+        "criteria": [
+          {
+            "id": "Q1",
+            "question": "Is the research objective clearly stated?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q2",
+            "question": "Is the methodology adequately described?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q3",
+            "question": "Are the results clearly presented?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q4",
+            "question": "Are limitations discussed?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q5",
+            "question": "Are conclusions supported by data?",
+            "max_score": 1,
+            "weight": 1.0
+          }
+        ],
+        "min_score_threshold": 0.6
+      },
+      "search_strategy": {
+        "primary_terms": [
+          "bitcoin",
+          "economia",
+          "mundial"
+        ],
+        "synonyms": {
+          "bitcoin": [
+            "criptomoneda",
+            "moneda digital"
+          ],
+          "economia": [
+            "mercado",
+            "finanzas"
+          ]
+        },
+        "boolean_query": "bitcoin AND (economia OR mercado OR finanzas)",
+        "source_queries": [
+          {
+            "source": "arxiv",
+            "query_string": "(ti:bitcoin OR abs:bitcoin) AND (ti:economia OR abs:economia)",
+            "explanation": "Se buscan artículos en arXiv relacionados con bitcoin y su impacto en la economía mundial. Se utilizan términos de título y resumen para capturar resultados relevantes."
+          },
+          {
+            "source": "semantic_scholar",
+            "query_string": "bitcoin economia",
+            "explanation": "Se buscan artículos en Semantic Scholar relacionados con bitcoin y su impacto en la economía mundial. Se utiliza un enfoque simple para capturar resultados relevantes."
+          }
+        ]
+      },
+      "active_sources": [
+        "arxiv",
+        "semantic_scholar"
+      ],
+      "date_range": [
+        2021,
+        2026
+      ],
+      "languages": [
+        "en",
+        "es"
+      ]
+    },
+    "papers": [
+      {
+        "id": "24e85419",
+        "title": "El Impacto de las Criptomonedas en la Economía Global y su Regulación",
+        "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=10041219",
+        "abstract": "… Se discuten las implicaciones de esta tecnología disruptiva para la economía mundial, resaltando su capacidad para mejorar la inclusión financiera, facilitar transacciones …",
+        "authors": [
+          "YR Castaño",
+          "MP Prieto",
+          "ER Carvajal"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "dad48dbb",
+        "title": "Criptomonedas como la herramienta para el desarrollo de la economía global",
+        "url": "http://edoc.bseu.by:8080/bitstream/edoc/93003/1/Garmaza_P._D._83_84.pdf",
+        "abstract": "… que en la economía global contemporánea las criptomonedas … Las criptomonedas proporcionan más libertad en el mundo … , empresas y gobiernos, a desarrollar la economía …",
+        "authors": [
+          "P Garmaza",
+          "A Yanchenko"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "ad0bea4c",
+        "title": "El mercado del Bitcoin y su incidencia en",
+        "url": "https://www.researchgate.net/profile/Maritza-Linares/publication/379805466_El_mercado_del_bitcoin_y_su_incidencia_en_sistema_financiero_como_medio_de_pago_en_El_Salvador/links/661aa97166ba7e2359c98ba8/El-mercado-del-bitcoin-y-su-incidencia-en-sistema-financiero-como-medio-de-pago-en-El-Salvador.pdf",
+        "abstract": "… La aparición de la primera criptomoneda, que es el bitcoin, se da en el momento que la economía mundial estaba sufriendo una crisis económica, 2008-2009, originada en Estado …",
+        "authors": [
+          "MYL García"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "73b8f030",
+        "title": "La institucionalización financiera del bitcoin y otras criptomonedas en el mercado económico mundial y su incidencia en el estado venezolano",
+        "url": "https://investigacionuft.net.ve/revista/index.php/adultus/article/view/253",
+        "abstract": "… Bitcoin both … cryptocurrency, when the flags of Bitcoin and other cryptocurrencies are the financial freedom of their holders without state regulations, it can also be concluded that Bitcoin …",
+        "authors": [
+          "M Duin"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "def03c3c",
+        "title": "El Bitcoin y su evolución desde 2009 hasta 2021",
+        "url": "https://revistas.ufps.edu.co/index.php/RC/article/view/3556",
+        "abstract": "… atributos, Bitcoin tiene el potencial de impactar la economía mundial en muchas … economía: cambio de inversiones mundiales de activos tradicionales a activos digitales como el Bitcoin…",
+        "authors": [
+          "BM Serrano-Villamizar"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "99baa447",
+        "title": "Criptomonedas: funcionamiento, oportunidades y amenazas: Cryptocurrency: operation, opportunities and threats",
+        "url": "https://revistas.ecotec.edu.ec/index.php/rnv/article/view/604",
+        "abstract": "… El presente estudio tiene como propósito mostrar el funcionamiento de las criptomonedas, … , lo cual desencadenó una crisis financiera a nivel mundial afectando así a la población en …",
+        "authors": [
+          "JP Cadena",
+          "XE Herrera",
+          "SC Llaguno"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "dd0e1ec5",
+        "title": "Criptomoneda “Bitcoin” y la nueva forma de hacer transacciones financieras en el mundo (2008-2021)",
+        "url": "https://repository.udca.edu.co/bitstream/11158/5391/1/CastiblancoTF.pdf",
+        "abstract": "… Bitcoin y el problema ambiental generado por la minería de criptomonedas, así como su alto … Bitcoin la más reconocida a nivel mundial, tal y como puede ser revisado en los diferentes …",
+        "authors": [
+          "LD Castiblanco Bejarano"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "816408b1",
+        "title": "Bitcoin: Redefiniendo la Economía y la Propiedad en la Era Digital",
+        "url": "https://www.academia.edu/download/115972988/Bitcoin_Redefiniendo_la_economia_y_la_propiedad_en_la_era_digital.pdf",
+        "abstract": "… de la economía global. Su capacidad … Bitcoin, al ofrecer una nueva forma de energía económica digital, tiene el potencial de transformar radicalmente la estructura financiera mundial y …",
+        "authors": [
+          "MSLG Guzmán"
+        ],
+        "year": null,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "f29b40ef",
+        "title": "Criptomonedas y Blockchain en el ámbito financiero: un análisis de correlación",
+        "url": "https://www.econstor.eu/handle/10419/286293",
+        "abstract": "… El S&P 500 aunque es uno de los índices más representativos de la economía mundial, solo tiene en cuenta la evolución de empresas estadounidenses. Por ello, a continuación, …",
+        "authors": [
+          "D Patricio Lozano"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "461b75e3",
+        "title": "El Bitcoin: una revisión de las ventajas y desventajas de las transacciones comerciales con dinero virtual",
+        "url": "https://ciencialatina.org/index.php/cienciala/article/view/1306",
+        "abstract": "… Se sustenta en la tecnología Blockchain, que posee el potencial para revolucionar la economía mundial. Así mismo coincide Juanpere (2019), quien describe a esta moneda digital, …",
+        "authors": [
+          "AR Portillo",
+          "SAN Gill"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "647161d5",
+        "title": "El mundo de las criptomonedas y su importancia en el comercio virtual",
+        "url": "https://www.revistapublicando.org/revista/index.php/crv/article/view/2351",
+        "abstract": "… Con estos antecedentes, este documento tiene como propósito mostrar la evolución en el uso de las criptomonedas y blockchain a nivel mundial y plantearse esa necesidad que surge …",
+        "authors": [
+          "A Cárdenas-Pérez",
+          "L Lascano-Pérez"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "d67bb71e",
+        "title": "EL PROCESO BITCOIN",
+        "url": "",
+        "abstract": "",
+        "authors": [
+          "SJ Scala Mayo",
+          "AA Torres González"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "967dde3b",
+        "title": "Poder y dinero en la era del bitcoin: una historia de la moneda digital",
+        "url": "https://books.google.com/books?hl=en&lr=&id=veoFEQAAQBAJ&oi=fnd&pg=PT2&dq=bitcoin+en+la+economia+mundial&ots=ceMshx5haA&sig=87CZ1bkb9WQDsFxgFbUSost3Fe8",
+        "abstract": "… bitcoin, a la vez que plantea preguntas fundamentales sobre el futuro de nuestra economía … se están produciendo en el panorama financiero mundial. Con un enfoque que equilibra …",
+        "authors": [
+          "M Mallamaci"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "bcdc0d7a",
+        "title": "CAPITULO 2 DEL AVANCE TECNO-ECONÓMICO, A LA DISRUPCIÓN DE LAS CRIPTOMONEDAS EN EL COMERCIO INTERNACIONAL",
+        "url": "https://www.researchgate.net/profile/Nelmarie-Mercado/publication/377160572_Revista_faces_2023/links/6597ea0a6f6e450f19ce186e/Revista-faces-2023.pdf#page=20",
+        "abstract": "… se quedaron estancados en el sector primario de la economía, y cuando se presentaron caídas de los … de la economía mundial. Monetización de la economía y el dominio tecnológico …",
+        "authors": [
+          "A Chirivella"
+        ],
+        "year": null,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "a76ab6a5",
+        "title": "Criptomonedas al día. La guía sobre Bitcoin y la nueva economía digital",
+        "url": "https://books.google.com/books?hl=en&lr=&id=WrrIEAAAQBAJ&oi=fnd&pg=PT12&dq=bitcoin+en+la+economia+mundial&ots=YUgxz8LNWI&sig=8NlEHvuqhQbinmdPrCXTXKCUOok",
+        "abstract": "… En 2018, cuando comencé el canal de YouTube Bit-Boy Crypto y me dediqué a las criptomonedas a tiempo completo: vendimos nuestra casa para poder sobrevivir. ¡Fue una locura! …",
+        "authors": [
+          "B Armstrong"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "71343f2a",
+        "title": "El Impacto de las Criptomonedas en los Modelos Económicos Tradicionales",
+        "url": "https://www.revistas-manglareditores.org/index.php/espacio-para-la-ciencia/article/view/97",
+        "abstract": "… de las criptomonedas en la economía mundial, con un enfoque especial en Bitcoin, la … Se explora cómo Bitcoin y otras criptomonedas han reformulado las prácticas bancarias y …",
+        "authors": [
+          "HRC Lascano"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "91692131",
+        "title": "Las criptomonedas y la economía digital, una visión en el Ecuador",
+        "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=9124139",
+        "abstract": "… El impacto de las criptomonedas a pesar de sus riesgos es importante en la economía mundial y la reacción de los gobiernos debe responder a esta realidad. Los países tienen …",
+        "authors": [
+          "ER Ramos",
+          "DR Pazmiño"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "a49bd7f3",
+        "title": "Criptomonedas e inversión:¿ es bitcoin el nuevo oro?",
+        "url": "https://uvadoc.uva.es/handle/10324/71522",
+        "abstract": "… Las criptomonedas han evolucionado hasta convertirse en activos de gran … la economía mundial, quedando reflejada esta situación en la gran capitalización total de las criptomonedas …",
+        "authors": [
+          "T García Carrascal"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "4aba2291",
+        "title": "El fenómeno de las criptomonedas: La experiencia de Ecuador",
+        "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=8383994",
+        "abstract": "… permitido la creación de una economía digital con impacto global. El impacto de las criptomonedas a pesar de sus riesgos es importante en la economía mundial y la reacción de los …",
+        "authors": [
+          "DEP Sierra",
+          "AER Salas",
+          "VSS Benítez"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "975df8c4",
+        "title": "Crypto Y Bitcoin: Una Mentalidad Millonaria Para Oportunidades",
+        "url": "",
+        "abstract": "",
+        "authors": [
+          "MA Duniec"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "8ea9655a",
+        "title": "Análisis de fuentes de datos para seguir la evolución de Bitcoin",
+        "url": "https://www.semanticscholar.org/paper/An%C3%A1lisis-de-fuentes-de-datos-para-seguir-la-de-Carb%C3%B3-Jahanshahloo/efac7aaf35b34c6f996ae8875d021fc24dc8df4c",
+        "abstract": "",
+        "authors": [
+          "José Manuel Carbó",
+          "Hossein Jahanshahloo",
+          "José Carlos Piqueras"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "afd54905",
+        "title": "análise comparativa entre bitcoin e ouro como reserva de valor",
+        "url": "https://www.semanticscholar.org/paper/an%C3%A1lise-comparativa-entre-bitcoin-e-ouro-como-de-Silva-Jorge/0cf6c424906ca5cc0369f7a36b46b26e82f110a9",
+        "abstract": "",
+        "authors": [
+          "Daniel Sousa da Silva",
+          "Marco Antonio Jorge"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "55c68e3c",
+        "title": "Rebranding El Salvador: una economía pequeña con grandes ambiciones",
+        "url": "https://www.semanticscholar.org/paper/Rebranding-El-Salvador%3A-una-econom%C3%ADa-peque%C3%B1a-con-Entrena/4d077992e1ee919fd3d5bee34ac1947fea1e34e0",
+        "abstract": "",
+        "authors": [
+          "Guillermo Fanjul Entrena"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "78f25eca",
+        "title": "Economía Computacional y el Uso de Machine Learning en la Predicción de Ciclos Económicos y Toma de Decisiones Financieras.",
+        "url": "https://www.semanticscholar.org/paper/Econom%C3%ADa-Computacional-y-el-Uso-de-Machine-Learning-Intriago/01109ec00a73b9f1ee91e6b32f1d5c9c3ab41a28",
+        "abstract": "",
+        "authors": [
+          "Denis Josué Plaza Intriago"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "3d863614",
+        "title": "Economía política de las criptomonedas",
+        "url": "https://www.semanticscholar.org/paper/Econom%C3%ADa-pol%C3%ADtica-de-las-criptomonedas-Brice%C3%B1o-Hurtado/e6e670d278c17caa6164c51c4240acfa3dffff7d",
+        "abstract": "",
+        "authors": [
+          "Alberto José Hurtado Briceño",
+          "Sadcidi Zerpa de Hurtado"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "13a41fc4",
+        "title": "O impacto das criptomoedas no mercado financeiro: um estudo multi-caso sobre desafios e oportunidades na economia global",
+        "url": "https://www.semanticscholar.org/paper/O-impacto-das-criptomoedas-no-mercado-financeiro%3A-e-Bigaton-Botelho/e7c1238b7b15de6aaf0d9377fd5818f1917b3e75",
+        "abstract": "",
+        "authors": [
+          "Ramon Passarini Bigaton",
+          "João Pedro Machado Botelho",
+          "Gabriela Ladeia da Silva",
+          "M. G. Q. D. Santos",
+          "P. L. C. Silva",
+          "Paulo Renato Pakes"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "b406bdca",
+        "title": "La necesidad de la regulación contable, legal y fiscal del bitcoin en México, un tema de actualidad",
+        "url": "https://www.semanticscholar.org/paper/La-necesidad-de-la-regulaci%C3%B3n-contable%2C-legal-y-del-Medina-Z%C3%A1rate/2bd17555774a2e20c2de9182195d4696cca6e7bf",
+        "abstract": "",
+        "authors": [
+          "M. Medina",
+          "C. Zárate",
+          "Leticia Murcia López"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "35416f51",
+        "title": "Cenário e perspectiva da criptomoeda bitcoin no Brasil",
+        "url": "https://www.semanticscholar.org/paper/Cen%C3%A1rio-e-perspectiva-da-criptomoeda-bitcoin-no-Pinheiro-J%C3%BAnior/403fac7f9da0a959f2d7989b1b2d3f51c1443265",
+        "abstract": "",
+        "authors": [
+          "Genisson Dos Santos Pinheiro",
+          "Alvani Bomfim de Sousa Júnior",
+          "Josivan dos Santos Moura"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "43101833",
+        "title": "Planejamento Tributário Internacional Aplicável à Exploração Comercial de Bitcoin no Brasil",
+        "url": "https://www.semanticscholar.org/paper/Planejamento-Tribut%C3%A1rio-Internacional-Aplic%C3%A1vel-%C3%A0-Almeida-Pinto/865f3427bde3f9956f1b992df731609e27178dc6",
+        "abstract": "",
+        "authors": [
+          "C. Almeida",
+          "R. A. L. Pinto"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      }
+    ],
+    "prisma": {
+      "identification": {
+        "name": "Identification",
+        "count": 29,
+        "papers": [
+          "24e85419",
+          "dad48dbb",
+          "ad0bea4c",
+          "73b8f030",
+          "def03c3c",
+          "99baa447",
+          "dd0e1ec5",
+          "816408b1",
+          "f29b40ef",
+          "461b75e3",
+          "647161d5",
+          "d67bb71e",
+          "967dde3b",
+          "bcdc0d7a",
+          "a76ab6a5",
+          "71343f2a",
+          "91692131",
+          "a49bd7f3",
+          "4aba2291",
+          "975df8c4",
+          "8ea9655a",
+          "afd54905",
+          "55c68e3c",
+          "78f25eca",
+          "3d863614",
+          "13a41fc4",
+          "b406bdca",
+          "35416f51",
+          "43101833"
+        ]
+      },
+      "duplicates_removed": {
+        "name": "Duplicates Removed",
+        "count": 0,
+        "papers": []
+      },
+      "screening": {
+        "name": "Screening",
+        "count": 0,
+        "papers": []
+      },
+      "excluded_screening": {
+        "name": "Excluded (Screening)",
+        "count": 0,
+        "papers": []
+      },
+      "eligibility": {
+        "name": "Eligibility",
+        "count": 0,
+        "papers": []
+      },
+      "excluded_eligibility": {
+        "name": "Excluded (Eligibility)",
+        "count": 0,
+        "papers": []
+      },
+      "included": {
+        "name": "Included",
+        "count": 0,
+        "papers": []
+      }
+    },
+    "step": "error",
+    "logs": [
+      "Sesión iniciada.",
+      "Protocolo de investigación creado.",
+      "Iniciando flujo de trabajo con LangGraph (v3)...",
+      "Ejecutando agentes: Screener -> Parser -> Graphiti -> Writer...",
+      "Error crítico durante la generación: relation \"stored_documents\" does not exist"
+    ],
+    "progress": 30
+  },
+  "slr_67bc6694": {
+    "protocol": {
+      "research_topic": "bitcoin en la economia actual",
+      "research_title": "SLR: bitcoin en la economia actual",
+      "research_questions": [],
+      "objectives": [],
+      "criteria": {
+        "inclusion": [
+          {
+            "id": "IC1",
+            "description": "Artículos publicados en los últimos 5 años (2021-2026)"
+          },
+          {
+            "id": "IC2",
+            "description": "Trabajos académicos de fuentes primarias"
+          }
+        ],
+        "exclusion": [
+          {
+            "id": "EC1",
+            "description": "Artículos previos a 2021"
+          },
+          {
+            "id": "EC2",
+            "description": "Literatura gris o no académica"
+          }
+        ]
+      },
+      "quality_criteria": {
+        "criteria": [
+          {
+            "id": "Q1",
+            "question": "Is the research objective clearly stated?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q2",
+            "question": "Is the methodology adequately described?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q3",
+            "question": "Are the results clearly presented?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q4",
+            "question": "Are limitations discussed?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q5",
+            "question": "Are conclusions supported by data?",
+            "max_score": 1,
+            "weight": 1.0
+          }
+        ],
+        "min_score_threshold": 0.6
+      },
+      "search_strategy": {
+        "primary_terms": [
+          "bitcoin",
+          "economia",
+          "actual"
+        ],
+        "synonyms": {
+          "bitcoin": [
+            "criptomoneda",
+            "moneda digital"
+          ],
+          "economia": [
+            "mercado",
+            "finanzas"
+          ]
+        },
+        "boolean_query": "bitcoin AND (economia OR mercado OR finanzas)",
+        "source_queries": [
+          {
+            "source": "arxiv",
+            "query_string": "(ti:bitcoin OR abs:bitcoin) AND (ti:economia OR abs:economia)",
+            "explanation": "Se buscan artículos de investigación sobre Bitcoin en la economía actual en la base de datos de arXiv."
+          },
+          {
+            "source": "semantic_scholar",
+            "query_string": "bitcoin economia",
+            "explanation": "Se buscan artículos de investigación sobre Bitcoin en la economía actual en la base de datos de Semantic Scholar."
+          }
+        ]
+      },
+      "active_sources": [
+        "arxiv",
+        "semantic_scholar"
+      ],
+      "date_range": [
+        2021,
+        2026
+      ],
+      "languages": [
+        "en",
+        "es"
+      ]
+    },
+    "papers": [
+      {
+        "id": "4858b2f0",
+        "title": "Análisis y estudio de la viabilidad de las criptomonedas como modelo de pago en la economía actual",
+        "url": "https://riunet.upv.es/entities/publication/b6f644c0-9421-4c1a-a656-e07bba841629",
+        "abstract": "[ES] En este trabajo se hará una gran introducción de uno de los temas más innovadores de los últimos años: las criptomonedas. Se definirán todas las tecnologías que permiten el …",
+        "authors": [
+          "Y Carro Carmuega"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: [ES] En este trabajo se hará una gran introducción de uno de los temas más innovadores de los últimos años: las criptomonedas. Se definirán todas las tecnologías que permiten el …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "03e3f4d2",
+        "title": "Criptomonedas en Francia: situacion actual",
+        "url": "https://sedici.unlp.edu.ar/handle/10915/149799",
+        "abstract": "… Se trataba de definir las criptomonedas y en particular el bitcoin en el ámbito económico, jurídico y financiero. El artículo … El bitcoin en la economía, las finanzas y el mundo de las cifras …",
+        "authors": [
+          "I Meoni"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … Se trataba de definir las criptomonedas y en particular el bitcoin en el ámbito económico, jurídico y financiero. El artículo … El bitcoin en la economía, las finanzas y el mundo de las cifras …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "b2b7d4b4",
+        "title": "Criptomonedas como la herramienta para el desarrollo de la economía global",
+        "url": "http://edoc.bseu.by:8080/bitstream/edoc/93003/1/Garmaza_P._D._83_84.pdf",
+        "abstract": "… cómo las empresas pueden usar las criptomonedas y la blockchain para atraer nuevos … en la economía actual es el aumento de la fuerza y la importancia de las criptomonedas y de la …",
+        "authors": [
+          "P Garmaza",
+          "A Yanchenko"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full extracted content of Criptomonedas como la herramienta para el desarrollo de la economía global. Source: verified PDF.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ],
+          "db_file_id": 1
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "deb4f9df",
+        "title": "El Impacto de las Criptomonedas en los Modelos Económicos Tradicionales",
+        "url": "https://www.revistas-manglareditores.org/index.php/espacio-para-la-ciencia/article/view/97",
+        "abstract": "… Este análisis se propone brindar una perspectiva sobre la evolución de las criptomonedas y su papel en la economía actual, así como las implicancias para el futuro de los sistemas …",
+        "authors": [
+          "HRC Lascano"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … Este análisis se propone brindar una perspectiva sobre la evolución de las criptomonedas y su papel en la economía actual, así como las implicancias para el futuro de los sistemas …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "b29670a8",
+        "title": "Actualidad de la regulación jurídica del mercado Bitcoin en Latinoamérica y sus efectos en la economía colombiana",
+        "url": "https://repository.uniminuto.edu/bitstream/10656/18113/1/T.AF_RestrepoStiven-ChaverraJulian-RamirezViviana_2023.pdf",
+        "abstract": "… la situación actual en cuanto a la regulación del mercado de Bitcoin en América Latina y su posible influencia en la economía de Colombia. El mercado de criptomonedas ha …",
+        "authors": [
+          "S Restrepo Tejada",
+          "J Chaverra Herrera"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full extracted content of Actualidad de la regulación jurídica del mercado Bitcoin en Latinoamérica y sus efectos en la economía colombiana. Source: verified PDF.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ],
+          "db_file_id": 2
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "4316e1b0",
+        "title": "Bitcoin: Redefiniendo la Economía y la Propiedad en la Era Digital",
+        "url": "https://www.academia.edu/download/115972988/Bitcoin_Redefiniendo_la_economia_y_la_propiedad_en_la_era_digital.pdf",
+        "abstract": "… En el contexto actual, Bitcoin es frecuentemente considerado un criptoactivo en lugar de una divisa tradicional. Si se percibe como una alternativa que compite con el dólar …",
+        "authors": [
+          "MSLG Guzmán"
+        ],
+        "year": null,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … En el contexto actual, Bitcoin es frecuentemente considerado un criptoactivo en lugar de una divisa tradicional. Si se percibe como una alternativa que compite con el dólar …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "3ebe9bf6",
+        "title": "Criptomonedas al día. La guía sobre Bitcoin y la nueva economía digital",
+        "url": "https://books.google.com/books?hl=en&lr=&id=WrrIEAAAQBAJ&oi=fnd&pg=PT12&dq=bitcoin+en+la+economia+actual&ots=YUgxz8MGQJ&sig=abP_XyonUyq5bHK2VjGTvQBmkvk",
+        "abstract": "… de YouTube Bit-Boy Crypto y me dediqué a las criptomonedas a tiempo completo: vendimos … por los gigantes tecnológicos que dominan nuestro mundo actual ni será de su propiedad. …",
+        "authors": [
+          "B Armstrong"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … de YouTube Bit-Boy Crypto y me dediqué a las criptomonedas a tiempo completo: vendimos … por los gigantes tecnológicos que dominan nuestro mundo actual ni será de su propiedad. …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "00a6b8ee",
+        "title": "Funcionamiento de las criptomonedas y su uso comercial en la economía actual de Colombia",
+        "url": "http://repository.unilibre.edu.co/handle/10901/24191",
+        "abstract": "… realizar un análisis de contexto actual de las criptomonedas, generando un acercamiento a … presentación de las criptomonedas más importantes, principalmente el Bitcoin; además de …",
+        "authors": [
+          "JD Duque Cárdenas",
+          "MC Rodríguez Lombana"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … realizar un análisis de contexto actual de las criptomonedas, generando un acercamiento a … presentación de las criptomonedas más importantes, principalmente el Bitcoin; además de …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "74680089",
+        "title": "Las criptomonedas y la economía digital, una visión en el Ecuador",
+        "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=9124139",
+        "abstract": "… las criptomonedas, su efecto en países como El Salvador, Venezuela y China; además, se empieza un análisis de lo que es una economía … la situación actual de la temática planteada. …",
+        "authors": [
+          "ER Ramos",
+          "DR Pazmiño"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … las criptomonedas, su efecto en países como El Salvador, Venezuela y China; además, se empieza un análisis de lo que es una economía … la situación actual de la temática planteada. …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "d44fa53b",
+        "title": "Educación financiera basada en el bitcoin y la inclusión en planes de estudio",
+        "url": "https://www.scielo.org.mx/scielo.php?pid=S2007-74672021000100185&script=sci_arttext",
+        "abstract": "… bitcoin, sin duda, es uno de los casos que está revolucionado la economía global. … Cómo es que el valor actual del bitcoin rebasa el precio del euro? ¿Las universidades de México …",
+        "authors": [
+          "SG Ordóñez Sánchez"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … bitcoin, sin duda, es uno de los casos que está revolucionado la economía global. … Cómo es que el valor actual del bitcoin rebasa el precio del euro? ¿Las universidades de México …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "c7de5c6a",
+        "title": "El Bitcoin y su evolución desde 2009 hasta 2021",
+        "url": "https://revistas.ufps.edu.co/index.php/RC/article/view/3556",
+        "abstract": "… su empleo y aplicación en el mercado actual. Su modelo, a partir … , Bitcoin tiene el potencial de impactar la economía mundial … esta criptomoneda puede afectar la economía: cambio de …",
+        "authors": [
+          "BM Serrano-Villamizar"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … su empleo y aplicación en el mercado actual. Su modelo, a partir … , Bitcoin tiene el potencial de impactar la economía mundial … esta criptomoneda puede afectar la economía: cambio de …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "95c10e9a",
+        "title": "Criptomonedas: funcionamiento, oportunidades y amenazas: Cryptocurrency: operation, opportunities and threats",
+        "url": "https://revistas.ecotec.edu.ec/index.php/rnv/article/view/604",
+        "abstract": "… Este artículo analizará la situación actual de la criptomoneda digital Bitcoin, además contribuirá … un protagonismo considerable en la economía actual. Las criptomonedas han sido una …",
+        "authors": [
+          "JP Cadena",
+          "XE Herrera",
+          "SC Llaguno"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … Este artículo analizará la situación actual de la criptomoneda digital Bitcoin, además contribuirá … un protagonismo considerable en la economía actual. Las criptomonedas han sido una …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "09978284",
+        "title": "El Impacto de las Criptomonedas en la Economía Global y su Regulación",
+        "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=10041219",
+        "abstract": "… buscan abordar una variedad de desafíos y oportunidades en el panorama financiero actual, con el potencial de transformar la forma en que las personas interactúan con el dinero y …",
+        "authors": [
+          "YR Castaño",
+          "MP Prieto",
+          "ER Carvajal"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … buscan abordar una variedad de desafíos y oportunidades en el panorama financiero actual, con el potencial de transformar la forma en que las personas interactúan con el dinero y …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "cfd9d6af",
+        "title": "Panorama actual del bitcóin. Una descripción práctica y jurídica de las criptomonedas en Colombia y Ecuador",
+        "url": "http://scielo.senescyt.gob.ec/scielo.php?script=sci_arttext&pid=S2631-24842021000200049",
+        "abstract": "El bitcóin es una tecnología originada en el año 2009 que pretende implementar un sistema de pagos descentralizado entre personas. El presente trabajo se realiza con el fin de dar a …",
+        "authors": [
+          "FD Valencia Marín"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: El bitcóin es una tecnología originada en el año 2009 que pretende implementar un sistema de pagos descentralizado entre personas. El presente trabajo se realiza con el fin de dar a …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "9d259c62",
+        "title": "Criptomonedas. Breve análisis desde la perspectiva económica y financiera",
+        "url": "http://scielo.sld.cu/scielo.php?pid=S2073-60612021000200016&script=sci_arttext&tlng=pt",
+        "abstract": "… de su economía, hecho que influyó en la caída del valor del bitcoin en enero de 2018. … Es muy probable que el bitcoin y el ripple estén entre ellas, pues dominan el mercado actual, …",
+        "authors": [
+          "LJ Blanco Encinosa"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … de su economía, hecho que influyó en la caída del valor del bitcoin en enero de 2018. … Es muy probable que el bitcoin y el ripple estén entre ellas, pues dominan el mercado actual, …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "6f38bf82",
+        "title": "El impacto en la Economía de las Criptomonedas.",
+        "url": "https://uvadoc.uva.es/handle/10324/71659",
+        "abstract": "… Este fue el pionero en este mercado y su gran aportación económica y su aportación tecnológica genera que muchas de las criptomonedas que hay en el mercado actual dependan de …",
+        "authors": [
+          "J Amor Saavedra"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … Este fue el pionero en este mercado y su gran aportación económica y su aportación tecnológica genera que muchas de las criptomonedas que hay en el mercado actual dependan de …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "791b8eae",
+        "title": "Criptomonedas, stablecoins y la cripto-economía: el estado de la cuestión",
+        "url": "https://media.realinstitutoelcano.org/wp-content/uploads/2022/04/dt-2022-otero-oliver-criptomonedas-stablecoins-y-la-cripto-economia-el-estado-de-la-cuestion-1.pdf",
+        "abstract": "… Este documento de trabajo pretende presentar el actual estado de la cuestión2 del mercado de cripto activos que facilite la comprensión de este fenómeno para no expertos. Tiene, por …",
+        "authors": [
+          "MO Iglesias",
+          "PO Llorente"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full extracted content of Criptomonedas, stablecoins y la cripto-economía: el estado de la cuestión. Source: verified PDF.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ],
+          "db_file_id": 3
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "f844cb28",
+        "title": "Criptomoneda “Bitcoin” y la nueva forma de hacer transacciones financieras en el mundo (2008-2021)",
+        "url": "https://repository.udca.edu.co/bitstream/11158/5391/1/CastiblancoTF.pdf",
+        "abstract": "… Bitcoin y el problema ambiental generado por la minería de criptomonedas, así como su … In the same vein, the subject related to the regulation that affects Bitcoin and the environmental …",
+        "authors": [
+          "LD Castiblanco Bejarano"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full extracted content of Criptomoneda “Bitcoin” y la nueva forma de hacer transacciones financieras en el mundo (2008-2021). Source: verified PDF.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ],
+          "db_file_id": 4
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "f3f3ea4d",
+        "title": "Bitcoin lo cambia todo: implicaciones sociales y económicas de la invención más importante del siglo XXI",
+        "url": "https://books.google.com/books?hl=en&lr=&id=Evs0EAAAQBAJ&oi=fnd&pg=PT3&dq=bitcoin+en+la+economia+actual&ots=i5phwICyfy&sig=OUXJ47Z4VCEeooU5XKAFEiRQL04",
+        "abstract": "… explotarlo hasta destruir la economía nacional como vemos … Bitcoin representa un territorio inexplorado que tiene el potencial para corregir muchas de las injusticias del sistema actual. …",
+        "authors": [
+          "GS Smith"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … explotarlo hasta destruir la economía nacional como vemos … Bitcoin representa un territorio inexplorado que tiene el potencial para corregir muchas de las injusticias del sistema actual. …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "d7758d9f",
+        "title": "Criptomonedas e inversión:¿ es bitcoin el nuevo oro?",
+        "url": "https://uvadoc.uva.es/handle/10324/71522",
+        "abstract": "… la situación actual de las criptomonedas con … del bitcoin marcó una nueva etapa en la economía. Por ello, es vital estudiar las diferentes consecuencias del uso de las criptomonedas. …",
+        "authors": [
+          "T García Carrascal"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … la situación actual de las criptomonedas con … del bitcoin marcó una nueva etapa en la economía. Por ello, es vital estudiar las diferentes consecuencias del uso de las criptomonedas. …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "f8b45559",
+        "title": "Análisis de fuentes de datos para seguir la evolución de Bitcoin",
+        "url": "https://www.semanticscholar.org/paper/An%C3%A1lisis-de-fuentes-de-datos-para-seguir-la-de-Carb%C3%B3-Jahanshahloo/efac7aaf35b34c6f996ae8875d021fc24dc8df4c",
+        "abstract": "",
+        "authors": [
+          "José Manuel Carbó",
+          "Hossein Jahanshahloo",
+          "José Carlos Piqueras"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: ",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "7bd16101",
+        "title": "análise comparativa entre bitcoin e ouro como reserva de valor",
+        "url": "https://www.semanticscholar.org/paper/an%C3%A1lise-comparativa-entre-bitcoin-e-ouro-como-de-Silva-Jorge/0cf6c424906ca5cc0369f7a36b46b26e82f110a9",
+        "abstract": "",
+        "authors": [
+          "Daniel Sousa da Silva",
+          "Marco Antonio Jorge"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: ",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "0b7592a7",
+        "title": "Rebranding El Salvador: una economía pequeña con grandes ambiciones",
+        "url": "https://www.semanticscholar.org/paper/Rebranding-El-Salvador%3A-una-econom%C3%ADa-peque%C3%B1a-con-Entrena/4d077992e1ee919fd3d5bee34ac1947fea1e34e0",
+        "abstract": "",
+        "authors": [
+          "Guillermo Fanjul Entrena"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: ",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "942450dc",
+        "title": "Economía política de las criptomonedas",
+        "url": "https://www.semanticscholar.org/paper/Econom%C3%ADa-pol%C3%ADtica-de-las-criptomonedas-Brice%C3%B1o-Hurtado/e6e670d278c17caa6164c51c4240acfa3dffff7d",
+        "abstract": "",
+        "authors": [
+          "Alberto José Hurtado Briceño",
+          "Sadcidi Zerpa de Hurtado"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: ",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "5390d364",
+        "title": "Economía Computacional y el Uso de Machine Learning en la Predicción de Ciclos Económicos y Toma de Decisiones Financieras.",
+        "url": "https://www.semanticscholar.org/paper/Econom%C3%ADa-Computacional-y-el-Uso-de-Machine-Learning-Intriago/01109ec00a73b9f1ee91e6b32f1d5c9c3ab41a28",
+        "abstract": "",
+        "authors": [
+          "Denis Josué Plaza Intriago"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: ",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "8888d968",
+        "title": "O impacto das criptomoedas no mercado financeiro: um estudo multi-caso sobre desafios e oportunidades na economia global",
+        "url": "https://www.semanticscholar.org/paper/O-impacto-das-criptomoedas-no-mercado-financeiro%3A-e-Bigaton-Botelho/e7c1238b7b15de6aaf0d9377fd5818f1917b3e75",
+        "abstract": "",
+        "authors": [
+          "Ramon Passarini Bigaton",
+          "João Pedro Machado Botelho",
+          "Gabriela Ladeia da Silva",
+          "M. G. Q. D. Santos",
+          "P. L. C. Silva",
+          "Paulo Renato Pakes"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: ",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "1d4a0f6f",
+        "title": "La necesidad de la regulación contable, legal y fiscal del bitcoin en México, un tema de actualidad",
+        "url": "https://www.semanticscholar.org/paper/La-necesidad-de-la-regulaci%C3%B3n-contable%2C-legal-y-del-Medina-Z%C3%A1rate/2bd17555774a2e20c2de9182195d4696cca6e7bf",
+        "abstract": "",
+        "authors": [
+          "M. Medina",
+          "C. Zárate",
+          "Leticia Murcia López"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: ",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "006f64e7",
+        "title": "Cenário e perspectiva da criptomoeda bitcoin no Brasil",
+        "url": "https://www.semanticscholar.org/paper/Cen%C3%A1rio-e-perspectiva-da-criptomoeda-bitcoin-no-Pinheiro-J%C3%BAnior/403fac7f9da0a959f2d7989b1b2d3f51c1443265",
+        "abstract": "",
+        "authors": [
+          "Genisson Dos Santos Pinheiro",
+          "Alvani Bomfim de Sousa Júnior",
+          "Josivan dos Santos Moura"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: ",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "1def7ce8",
+        "title": "Planejamento Tributário Internacional Aplicável à Exploração Comercial de Bitcoin no Brasil",
+        "url": "https://www.semanticscholar.org/paper/Planejamento-Tribut%C3%A1rio-Internacional-Aplic%C3%A1vel-%C3%A0-Almeida-Pinto/865f3427bde3f9956f1b992df731609e27178dc6",
+        "abstract": "",
+        "authors": [
+          "C. Almeida",
+          "R. A. L. Pinto"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: ",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      }
+    ],
+    "prisma": {
+      "identification": {
+        "name": "Identification",
+        "count": 29,
+        "papers": [
+          "4858b2f0",
+          "03e3f4d2",
+          "b2b7d4b4",
+          "deb4f9df",
+          "b29670a8",
+          "4316e1b0",
+          "3ebe9bf6",
+          "00a6b8ee",
+          "74680089",
+          "d44fa53b",
+          "c7de5c6a",
+          "95c10e9a",
+          "09978284",
+          "cfd9d6af",
+          "9d259c62",
+          "6f38bf82",
+          "791b8eae",
+          "f844cb28",
+          "f3f3ea4d",
+          "d7758d9f",
+          "f8b45559",
+          "7bd16101",
+          "0b7592a7",
+          "942450dc",
+          "5390d364",
+          "8888d968",
+          "1d4a0f6f",
+          "006f64e7",
+          "1def7ce8"
+        ]
+      },
+      "duplicates_removed": {
+        "name": "Duplicates Removed",
+        "count": 0,
+        "papers": []
+      },
+      "screening": {
+        "name": "Screening",
+        "count": 0,
+        "papers": []
+      },
+      "excluded_screening": {
+        "name": "Excluded (Screening)",
+        "count": 0,
+        "papers": []
+      },
+      "eligibility": {
+        "name": "Eligibility",
+        "count": 0,
+        "papers": []
+      },
+      "excluded_eligibility": {
+        "name": "Excluded (Eligibility)",
+        "count": 0,
+        "papers": []
+      },
+      "included": {
+        "name": "Included",
+        "count": 0,
+        "papers": []
+      }
+    },
+    "step": "graph_completed",
+    "logs": [
+      "Sesión iniciada.",
+      "Protocolo de investigación creado.",
+      "Iniciando flujo de trabajo con LangGraph (v3)...",
+      "Ejecutando agentes: Screener -> Parser -> Graphiti -> Writer...",
+      "Procesamiento completado y reporte generado."
+    ],
+    "progress": 100,
+    "result_synthesis": "",
+    "documents": [
+      {
+        "id": "draft_md_graph_slr_67bc6694",
+        "type": "markdown",
+        "title": "Draft Report - A Systematic Literature Review on the Economic Impact of Bitcoin in Contemporary Economy",
+        "path": "outputs\\graph_slr_67bc6694\\draft_report.md",
+        "created_at": "2026-01-02T12:46:19.185807",
+        "metadata": {}
+      },
+      {
+        "id": "pdf_graph_slr_67bc6694",
+        "type": "pdf",
+        "title": "Final Report - A Systematic Literature Review on the Economic Impact of Bitcoin in Contemporary Economy",
+        "path": "C:\\Users\\gamur\\OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE\\SciMind\\SciMind\\outputs\\graph_slr_67bc6694\\final_report.pdf",
+        "created_at": "2026-01-02T12:46:19.186416",
+        "metadata": {}
+      }
+    ],
+    "artifacts": []
   }
 }
