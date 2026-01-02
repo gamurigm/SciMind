@@ -4,73 +4,104 @@ Uses pydantic-graph to define the PRISMA flow structure and generates Mermaid di
 """
 from __future__ import annotations
 from dataclasses import dataclass
-from typing import Dict
+from typing import Dict, Any
 from pydantic_graph import BaseNode, Graph, GraphRunContext, End
 
-# PRISMA Node Definitions
-# These nodes define the PRISMA flow structure using pydantic-graph
-# The graph structure is used to generate the Mermaid diagram automatically
+def save_prisma_image(prisma_counts: Dict[str, int], output_path: str) -> bool:
+    """
+    Generate and save PRISMA diagram as PNG using pydantic-graph's built-in mermaid_save.
+    Dynamically creates nodes to include counts in the diagram.
+    
+    Args:
+        prisma_counts: Dictionary with counts for each PRISMA stage.
+        output_path: Path to save the PNG file.
+        
+    Returns:
+        bool: True if successful, False otherwise.
+    """
+    # Extract counts
+    id_count = prisma_counts.get("identification", 0)
+    dup_count = prisma_counts.get("duplicates_removed", 0)
+    screen_count = prisma_counts.get("screening", 0)
+    excl_screen = prisma_counts.get("excluded_screening", 0)
+    elig_count = prisma_counts.get("eligibility", 0)
+    excl_elig = prisma_counts.get("excluded_eligibility", 0)
+    inc_count = prisma_counts.get("included", 0)
+    
+    # Define dynamic classes to include counts in names
+    # We use underscores as spaces are not allowed in class names
+    
+    @dataclass
+    class INCLUIDOS_n(BaseNode[None, None, None]):
+        """Studies included in qualitative synthesis."""
+        async def run(self, ctx: GraphRunContext[None]) -> End[None]:
+            return End(None)
+    INCLUIDOS_n.__name__ = f"INCLUIDOS_n_{inc_count}"
 
-@dataclass
-class IdentificationNode(BaseNode[None]):
-    """Records identified from databases."""
-    async def run(self, ctx: GraphRunContext[None]) -> DuplicatesRemovedNode:
-        return DuplicatesRemovedNode()
+    @dataclass
+    class Excluidos_Evaluacion_n(BaseNode[None, None, None]):
+        """Full-text articles excluded during eligibility assessment."""
+        async def run(self, ctx: GraphRunContext[None]) -> End[None]:
+            return End(None)
+    Excluidos_Evaluacion_n.__name__ = f"Excluidos_Evaluacion_n_{excl_elig}"
 
-@dataclass
-class DuplicatesRemovedNode(BaseNode[None]):
-    """Records after duplicates removed."""
-    async def run(self, ctx: GraphRunContext[None]) -> ScreeningNode:
-        return ScreeningNode()
+    @dataclass
+    class Evaluacion_Texto_Completo_n(BaseNode[None]):
+        """Full-text articles assessed for eligibility."""
+        async def run(self, ctx: GraphRunContext[None]) -> Excluidos_Evaluacion_n | INCLUIDOS_n:
+            return INCLUIDOS_n()
+    Evaluacion_Texto_Completo_n.__name__ = f"Evaluacion_Texto_Completo_n_{elig_count}"
 
-@dataclass
-class ScreeningNode(BaseNode[None]):
-    """Records screened."""
-    async def run(self, ctx: GraphRunContext[None]) -> ExcludedScreeningNode | EligibilityNode:
-        # PRISMA flow: screening leads to both excluded and eligibility assessment
-        # We return both to show the branching in the graph
-        # In practice, we'll generate the diagram showing both paths
-        return EligibilityNode()
+    @dataclass
+    class Excluidos_Criterios_n(BaseNode[None, None, None]):
+        """Records excluded during screening."""
+        async def run(self, ctx: GraphRunContext[None]) -> End[None]:
+            return End(None)
+    Excluidos_Criterios_n.__name__ = f"Excluidos_Criterios_n_{excl_screen}"
 
-@dataclass
-class ExcludedScreeningNode(BaseNode[None, None, None]):
-    """Records excluded during screening."""
-    async def run(self, ctx: GraphRunContext[None]) -> End[None]:
-        return End(None)
+    @dataclass
+    class Criterios_Inclusion_n(BaseNode[None]):
+        """Records screened."""
+        async def run(self, ctx: GraphRunContext[None]) -> Excluidos_Criterios_n | Evaluacion_Texto_Completo_n:
+            return Evaluacion_Texto_Completo_n()
+    Criterios_Inclusion_n.__name__ = f"Criterios_Inclusion_n_{screen_count}"
 
-@dataclass
-class EligibilityNode(BaseNode[None]):
-    """Full-text articles assessed for eligibility."""
-    async def run(self, ctx: GraphRunContext[None]) -> ExcludedEligibilityNode | IncludedNode:
-        # PRISMA flow: eligibility leads to both excluded and included
-        return IncludedNode()
+    @dataclass
+    class Registros_Unicos_n(BaseNode[None]):
+        """Records after duplicates removed."""
+        async def run(self, ctx: GraphRunContext[None]) -> Criterios_Inclusion_n:
+            return Criterios_Inclusion_n()
+    Registros_Unicos_n.__name__ = f"Registros_Unicos_n_{dup_count}"
 
-@dataclass
-class ExcludedEligibilityNode(BaseNode[None, None, None]):
-    """Full-text articles excluded during eligibility assessment."""
-    async def run(self, ctx: GraphRunContext[None]) -> End[None]:
-        return End(None)
+    @dataclass
+    class Busqueda_Inicial_n(BaseNode[None]):
+        """Records identified from databases."""
+        async def run(self, ctx: GraphRunContext[None]) -> Registros_Unicos_n:
+            return Registros_Unicos_n()
+    Busqueda_Inicial_n.__name__ = f"Busqueda_Inicial_n_{id_count}"
 
-@dataclass
-class IncludedNode(BaseNode[None, None, None]):
-    """Studies included in qualitative synthesis."""
-    async def run(self, ctx: GraphRunContext[None]) -> End[None]:
-        return End(None)
+    # Create the graph with dynamic nodes
+    dynamic_graph = Graph(
+        nodes=[
+            Busqueda_Inicial_n,
+            Registros_Unicos_n,
+            Criterios_Inclusion_n,
+            Excluidos_Criterios_n,
+            Evaluacion_Texto_Completo_n,
+            Excluidos_Evaluacion_n,
+            INCLUIDOS_n,
+        ]
+    )
 
-# Create the PRISMA graph
-# This graph structure defines the flow and can generate Mermaid diagrams automatically
-prisma_graph = Graph(
-    nodes=[
-        IdentificationNode,
-        DuplicatesRemovedNode,
-        ScreeningNode,
-        ExcludedScreeningNode,
-        EligibilityNode,
-        ExcludedEligibilityNode,
-        IncludedNode,
-    ]
-)
+    try:
+        # Use the library's built-in method to save the image
+        dynamic_graph.mermaid_save(output_path, start_node=Busqueda_Inicial_n)
+        return True
+    except Exception as e:
+        print(f"Error generating PRISMA PNG with pydantic-graph: {e}")
+        return False
 
+# Legacy function kept for compatibility if needed, but save_prisma_image is preferred
 def generate_prisma_mermaid(prisma_counts: Dict[str, int]) -> str:
     """
     Generate Mermaid diagram code for PRISMA flow using pydantic-graph.

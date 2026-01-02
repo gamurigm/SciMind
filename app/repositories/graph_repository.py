@@ -64,9 +64,22 @@ class GraphRepository:
         summary = paper_data.get("abstract") or paper_data.get("summary") or (paper_data.get("content", "")[:500] + "...")
         categories = paper_data.get('categories') or []
         
+        # Normalize authors: split by comma and clean
         if isinstance(authors, str):
             authors = [a.strip() for a in authors.split(',')]
-        clean_authors = [a.strip() for a in authors if a and len(a.strip()) < 100]
+        elif not isinstance(authors, list):
+            authors = []
+        
+        # Clean and validate author names
+        clean_authors = []
+        for a in authors:
+            if not a:
+                continue
+            a_clean = str(a).strip()
+            # Skip if too long (likely corrupted data) or if it's a list representation
+            if len(a_clean) > 0 and len(a_clean) < 100 and not a_clean.startswith('['):
+                clean_authors.append(a_clean)
+        
         paper_id = title.lower()
 
         # 1. Paper Node
@@ -136,6 +149,11 @@ class GraphRepository:
             # Add Nodes
             for node in doc.nodes:
                 node_id = node.id.lower() if node.type == "Paper" else node.id
+                
+                # Skip Paper nodes extracted by LLM - they should only be created via add_paper_metadata
+                if node.type == "Paper":
+                    continue
+                
                 self.graph.query(f"""
                     MERGE (n:`{node.type}` {{session_id: $session_id, id: $id}})
                     SET n:`__Entity__`
@@ -145,48 +163,75 @@ class GraphRepository:
             
             # Add Relationships
             for rel in doc.relationships:
-                s_id = rel.source.id.lower() if rel.source.type == "Paper" else rel.source.id
-                t_id = rel.target.id.lower() if rel.target.type == "Paper" else rel.target.id
+                # Handle Source
+                if rel.source.type == "Paper":
+                    s_type = "Paper"
+                    s_id = rel.source.id.lower() # Canonical ID
+                else:
+                    s_type = rel.source.type
+                    s_id = rel.source.id
+
+                # Handle Target
+                if rel.target.type == "Paper":
+                    t_type = "Paper"
+                    t_id = rel.target.id.lower() # Canonical ID
+                else:
+                    t_type = rel.target.type
+                    t_id = rel.target.id
+                
+                # SKIP self-referencing relationships
+                if s_id == t_id and s_type == t_type:
+                    continue
+                
+                # Merge relationship using MATCH to ensure we only connect to existing nodes
+                # This restores specific relationships (USES, EVALUATES, etc.) extracted by LLM
                 self.graph.query(f"""
-                    MATCH (s:`{rel.source.type}` {session_id: $session_id, id: $s_id})
-                    MATCH (t:`{rel.target.type}` {session_id: $session_id, id: $t_id})
+                    MATCH (s:`{s_type}` {{session_id: $session_id, id: $s_id}})
+                    MATCH (t:`{t_type}` {{session_id: $session_id, id: $t_id}})
                     MERGE (s)-[r:`{rel.type}`]->(t)
                     SET r += $properties
                     SET r.session_id = $session_id
                 """, {"session_id": effective_session_id, "s_id": s_id, "t_id": t_id, "properties": rel.properties})
             
-            # Source Linking
+            # Source Linking - CREATE ONLY ONE Document node per session
+            # Document ONLY mentions Papers, not individual entities
             if include_source and hasattr(doc, 'source'):
                 src = doc.source
-                title = src.metadata.get("source_title", "Unknown")
-                doc_id = src.metadata.get("source", title)
+                # Use session_id as Document ID to ensure uniqueness per session
+                doc_id = f"doc_{effective_session_id}"
+                
                 self.graph.query("""
                     MERGE (d:Document {session_id: $session_id, id: $doc_id})
-                    SET d.source = $source, d.session_id = $session_id
-                """, {"doc_id": doc_id, "source": title, "session_id": effective_session_id})
+                    SET d.title = $title, 
+                        d.session_id = $session_id,
+                        d:__Entity__
+                """, {"doc_id": doc_id, "title": f"SLR Research Session", "session_id": effective_session_id})
                 
-                for node in doc.nodes:
-                    self.graph.query(f"""
-                        MATCH (d:Document {{session_id: $session_id, id: $doc_id}})
-                        MATCH (n:`{node.type}` {{session_id: $session_id, id: $node_id}})
-                        MERGE (d)-[:MENTIONS]->(n)
-                    """, {"session_id": effective_session_id, "doc_id": doc_id, "node_id": (node.id.lower() if node.type == "Paper" else node.id)})
+                # Connect Document to the actual Paper node ONLY (created by add_paper_metadata)
+                title = src.metadata.get("source_title", "")
+                if title:
+                    paper_id = title.lower()
+                    self.graph.query("""
+                        MATCH (d:Document {session_id: $session_id, id: $doc_id})
+                        MATCH (p:Paper {session_id: $session_id, id: $paper_id})
+                        MERGE (d)-[:MENTIONS]->(p)
+                    """, {"session_id": effective_session_id, "doc_id": doc_id, "paper_id": paper_id})
 
     def connect_entities_to_paper(self, session_id: str, title: str):
-        """Connect all entities extracted from a document back to its Paper node."""
+        """Connect all entities extracted from a document back to its Paper node via DISCUSSES."""
         paper_id = title.lower()
-        self.graph.query("""
-            MATCH (p:Paper {session_id: $session_id, id: $paper_id})
-            MATCH (d:Document {session_id: $session_id})-[:MENTIONS]->(e:__Entity__ {session_id: $session_id})
-            WHERE d.source CONTAINS $title OR d.id CONTAINS $title
-            MERGE (p)-[:DISCUSSES]->(e)
-        """, {"session_id": session_id, "paper_id": paper_id, "title": title})
         
+        # Connect Paper to ALL entities extracted for this paper (exclude Paper, Document, Author, Year)
+        # These are managed via explicit relationships (AUTHORED_BY, PUBLISHED_IN)
         self.graph.query("""
             MATCH (p:Paper {session_id: $session_id, id: $paper_id})
             MATCH (e:__Entity__ {session_id: $session_id})
-            WHERE e.source_title = $title
-            MERGE (p)-[:EXTRACTS]->(e)
+            WHERE e.source_title = $title 
+              AND NOT e:Paper 
+              AND NOT e:Document
+              AND NOT e:Author
+              AND NOT e:Year
+            MERGE (p)-[:DISCUSSES]->(e)
         """, {"session_id": session_id, "paper_id": paper_id, "title": title})
 
     def create_paper_similarity(self, session_id: str):
@@ -198,6 +243,18 @@ class GraphRepository:
             MERGE (p1)-[r:RELATED_TO]-(p2)
             SET r.shared_entities = shared,
                 r.session_id = $session_id
+        """, {"session_id": session_id})
+    
+    def remove_orphan_nodes(self, session_id: str):
+        """Remove nodes without any relationships (except Document, Paper, Author, Year nodes)."""
+        self.graph.query("""
+            MATCH (n {session_id: $session_id})
+            WHERE NOT (n)-[]-() 
+              AND NOT n:Document 
+              AND NOT n:Paper 
+              AND NOT n:Author 
+              AND NOT n:Year
+            DELETE n
         """, {"session_id": session_id})
 
     def query_graph(self, session_id: str, query: str) -> List[Dict[str, Any]]:

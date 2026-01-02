@@ -41,6 +41,19 @@ async def graph_node(state: Dict[str, Any]) -> Dict[str, Any]:
         if p.get("status") == "approved" and (p.get("content") or p.get("abstract"))
     ]
     
+    # Deduplicate papers by title (case-insensitive)
+    seen_titles = set()
+    unique_papers = []
+    for paper in approved_papers:
+        title_lower = paper.get("title", "").strip().lower()
+        if title_lower and title_lower not in seen_titles:
+            seen_titles.add(title_lower)
+            unique_papers.append(paper)
+        else:
+            logger.warning(f"Skipping duplicate paper: {paper.get('title', 'Unknown')}")
+    
+    approved_papers = unique_papers
+    
     if not approved_papers:
         logger.info("No approved papers with content found.")
         ended_at = datetime.now(timezone.utc).isoformat()

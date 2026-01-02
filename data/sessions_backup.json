@@ -15866,5 +15866,2535 @@
     "result_synthesis": "",
     "documents": [],
     "artifacts": []
+  },
+  "slr_b76b6a8a": {
+    "protocol": {
+      "research_topic": "las aplicaciones del ML en la neurociencia, ia retos",
+      "research_title": "SLR: las aplicaciones del ML en la neurociencia, ia retos",
+      "research_questions": [],
+      "objectives": [],
+      "criteria": {
+        "inclusion": [
+          {
+            "id": "IC1",
+            "description": "Artículos publicados en los últimos 5 años (2021-2026)"
+          },
+          {
+            "id": "IC2",
+            "description": "Trabajos académicos de fuentes primarias"
+          }
+        ],
+        "exclusion": [
+          {
+            "id": "EC1",
+            "description": "Artículos previos a 2021"
+          },
+          {
+            "id": "EC2",
+            "description": "Literatura gris o no académica"
+          }
+        ]
+      },
+      "quality_criteria": {
+        "criteria": [
+          {
+            "id": "Q1",
+            "question": "Is the research objective clearly stated?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q2",
+            "question": "Is the methodology adequately described?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q3",
+            "question": "Are the results clearly presented?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q4",
+            "question": "Are limitations discussed?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q5",
+            "question": "Are conclusions supported by data?",
+            "max_score": 1,
+            "weight": 1.0
+          }
+        ],
+        "min_score_threshold": 0.6
+      },
+      "search_strategy": {
+        "primary_terms": [
+          "machine learning",
+          "neuroscience",
+          "ia",
+          "retos"
+        ],
+        "synonyms": {
+          "machine learning": [
+            "ml",
+            "aprendizaje automático"
+          ],
+          "neuroscience": [
+            "neurociencia",
+            "ciencias del cerebro"
+          ],
+          "ia": [
+            "inteligencia artificial",
+            "ia"
+          ],
+          "retos": [
+            "desafíos",
+            "problemas"
+          ]
+        },
+        "boolean_query": "machine learning AND neuroscience AND ia",
+        "source_queries": [
+          {
+            "source": "arxiv",
+            "query_string": "(ti:\"machine learning\" OR abs:\"machine learning\") AND (ti:\"neuroscience\" OR abs:\"neuroscience\") AND (ti:\"ia\" OR abs:\"ia\")",
+            "explanation": "Esta búsqueda busca artículos en arXiv relacionados con las aplicaciones del aprendizaje automático en la neurociencia y la inteligencia artificial, con un enfoque en los desafíos y problemas asociados."
+          },
+          {
+            "source": "semantic_scholar",
+            "query_string": "\"machine learning\" neuroscience \"ia\"",
+            "explanation": "Esta búsqueda busca artículos en Semantic Scholar relacionados con las aplicaciones del aprendizaje automático en la neurociencia y la inteligencia artificial, con un enfoque en los desafíos y problemas asociados."
+          }
+        ]
+      },
+      "active_sources": [
+        "arxiv",
+        "semantic_scholar"
+      ],
+      "date_range": [
+        2021,
+        2026
+      ],
+      "languages": [
+        "en",
+        "es"
+      ]
+    },
+    "papers": [
+      {
+        "id": "416e0021",
+        "title": "Inteligencia artificial y neuroderechos. Retos y perspectivas",
+        "url": "https://www.scielo.org.mx/scielo.php?pid=S1405-91932022000100093&script=sci_arttext",
+        "abstract": "… una interacción entre la IA y la neurociencia, tal y como lo … la IA y sus aplicaciones para facilitar y mejorar las funciones del derecho, así como la interacción profunda entre neurociencia …",
+        "authors": [
+          "JM Gómez Rodríguez"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … una interacción entre la IA y la neurociencia, tal y como lo … la IA y sus aplicaciones para facilitar y mejorar las funciones del derecho, así como la interacción profunda entre neurociencia …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "4edf1cee",
+        "title": "AVANCES EN LAS NEUROCIENCIAS. NUEVOS RETOS EN EL SIGLO XXI",
+        "url": "https://www.ubu.es/sites/default/files/portal_page/files/leccion_inaugural_2024-25_16x23.pdf",
+        "abstract": "… El siglo XXI se ha caracterizado por un enorme avance en las Neurociencias. Gracias a la … , desarrollo de nuevos fármacos, y uso de nuevas tecnologías e inteligencia artificial. …",
+        "authors": [
+          "MEC DELGADO"
+        ],
+        "year": null,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full extracted content of AVANCES EN LAS NEUROCIENCIAS. NUEVOS RETOS EN EL SIGLO XXI. Source: verified PDF.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ],
+          "db_file_id": 69
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "d9abfb30",
+        "title": "Formación de profesionales en neuropsicología: Retos y oportunidades que plantea la inteligencia artificial en la docencia clínica",
+        "url": "https://cienciayeducacion.com/index.php/journal/article/view/zenodo.15752351",
+        "abstract": "… Este estudio analiza los retos y oportunidades que la inteligencia artificial (IA) plantea en la … retos identificados incluyen la escasa familiaridad de docentes y estudiantes con la IA, la …",
+        "authors": [
+          "CAG García",
+          "DAC Coronel"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … Este estudio analiza los retos y oportunidades que la inteligencia artificial (IA) plantea en la … retos identificados incluyen la escasa familiaridad de docentes y estudiantes con la IA, la …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "988800ff",
+        "title": "Inteligencia artificial vs. inteligencia humana: Perspectiva actual desde la neurociencia. Apertura Curso Académico 2024-2025. Universidad CEU San Pablo",
+        "url": "https://books.google.com/books?hl=en&lr=&id=_2clEQAAQBAJ&oi=fnd&pg=PA2&dq=las+aplicaciones+del+ML+en+la+neurociencia,+ia+retos&ots=hS0bWJam-f&sig=voB6Vem-k8_Qfcr1HrSgryfdD2Y",
+        "abstract": "… de la aplicación de la Inteligencia Artificial (IA) en innumerables ámbitos de la vida cotidiana, quisiera compartir con ustedes una visión desde el punto de la Neurociencia, … y retos en …",
+        "authors": [
+          "JL Lavandera Díaz"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … de la aplicación de la Inteligencia Artificial (IA) en innumerables ámbitos de la vida cotidiana, quisiera compartir con ustedes una visión desde el punto de la Neurociencia, … y retos en …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "1cd3de66",
+        "title": "Tecnologías convergentes, inteligencia artificial y las neurociencias en la formación de investigadores: una revisión sistemática.",
+        "url": "https://institutojubones.edu.ec/ojs/index.php/societec/article/view/502",
+        "abstract": "… La educación superior debe, por tanto, priorizar la formación en estas áreas para enfrentar los retos del … La aplicación de las neurociencias al campo educativo constituye la llamada …",
+        "authors": [
+          "D Ocampo-Eyzaguirre"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … La educación superior debe, por tanto, priorizar la formación en estas áreas para enfrentar los retos del … La aplicación de las neurociencias al campo educativo constituye la llamada …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "1dc50710",
+        "title": "Explorando la conducta humana a través dela Inteligencia Artificial y las Neurociencias Computacionales",
+        "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=9833468",
+        "abstract": "… Las neurociencias computacionales y la inteligencia artificial (IA) se utilizan cada vez más … previa en neurociencias y/o programación, en tópicos de neurociencia computacional y de IA …",
+        "authors": [
+          "AE Casas",
+          "TA D'Amelio",
+          "NM Bruno"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … Las neurociencias computacionales y la inteligencia artificial (IA) se utilizan cada vez más … previa en neurociencias y/o programación, en tópicos de neurociencia computacional y de IA …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "d485409e",
+        "title": "El potencial de la inteligencia artificial en la mejora del aprendizaje y bienestar estudiantil: prácticas pedagógicas innovadoras desde una neurociencia …",
+        "url": "https://revistas.ucv.edu.pe/index.php/psiquemag/article/download/3138/2401",
+        "abstract": "La inteligencia artificial representa un sistema tecnológico de vanguardia que se espera … integrando la inteligencia artificial en el contexto educativo y la función de las neurociencias …",
+        "authors": [
+          "D Díaz-Guerra"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: La inteligencia artificial representa un sistema tecnológico de vanguardia que se espera … integrando la inteligencia artificial en el contexto educativo y la función de las neurociencias …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "e97307cd",
+        "title": "Avances en neurociencia: aplicaciones e implicaciones éticas",
+        "url": "https://digital.csic.es/handle/10261/367651",
+        "abstract": "… Su comprensión y tratamiento es uno de los mayores retos a los que se enfrenta la ciencia en … Combinan la neurociencia con otros avances en inteligencia artificial, robótica, o realidad …",
+        "authors": [
+          "C Aguilar",
+          "JM Azorín Poveda",
+          "JM Carmena",
+          "J DeFelipe"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … Su comprensión y tratamiento es uno de los mayores retos a los que se enfrenta la ciencia en … Combinan la neurociencia con otros avances en inteligencia artificial, robótica, o realidad …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "141347e8",
+        "title": "INTELIGENCIA ARTIFICIAL, NEUROCIENCIAS Y DERECHO",
+        "url": "http://52.186.153.119/bitstream/123456789/5389/1/E-BOOK_DIREITO_GARBACCIO%2C%20Grace%20Ladeira_BAEZA%2C%20Valentira%20Erice_2025.pdf#page=27",
+        "abstract": "… área donde confluyen tanto la aplicación de aplicaciones móviles, incorporación de sensores … de realidad virtual, diagnóstico por Inteligencia Artificial, historias clínicas digitales (cloud …",
+        "authors": [
+          "AI Nanclares"
+        ],
+        "year": null,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full extracted content of INTELIGENCIA ARTIFICIAL, NEUROCIENCIAS Y DERECHO. Source: verified PDF.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ],
+          "db_file_id": 70
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "1252307f",
+        "title": "Neurociencia cognitiva",
+        "url": "https://www.academia.edu/download/44994216/NEUROCIENCIA_COGNITIVA_PANAMERICANA.pdf",
+        "abstract": "… análisis, hoy en día la neurociencia cognitiva intenta dar una … se ha pretendido profundizar en el reto y la responsabilidad que … En este capítulo se abordarán las bases y aplicaciones …",
+        "authors": [
+          "DR Ripoll",
+          "D Adrover-Roig",
+          "MPA Rodríguez"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … análisis, hoy en día la neurociencia cognitiva intenta dar una … se ha pretendido profundizar en el reto y la responsabilidad que … En este capítulo se abordarán las bases y aplicaciones …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "08d71d0c",
+        "title": "Neuroética. Dotación ética del cerebro humano y los retos actuales en las ciencias sociales",
+        "url": "https://aunarcali.edu.co/revistas/index.php/RDCES/article/view/228",
+        "abstract": "… de los vínculos entre las neurociencias y el entorno social, y … neuro humanidades tienen hoy en día un serio problema aún … aplicaciones diagnósticas y terapéuticas en el área de las …",
+        "authors": [
+          "JA Cuauro"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … de los vínculos entre las neurociencias y el entorno social, y … neuro humanidades tienen hoy en día un serio problema aún … aplicaciones diagnósticas y terapéuticas en el área de las …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "25bcc5ea",
+        "title": "Estudios de Derecho penal, neurociencias e inteligencia artificial, Cuenca: Ediciones de la Universidad de Castilla-La Mancha (Colección ESTUDIOS, n. º …",
+        "url": "https://www.academia.edu/download/111049950/Estudios_de_derecho_penal_neurociencias_e_inteligencia_artificial.pdf",
+        "abstract": "… Los avances desde la Neurociencia y la inteligencia artificial presentan los últimos retos de … de nuevas vacunas y la aplicación de la inteligencia artificial en los tratamientos de …",
+        "authors": [
+          "KCC Quinchuela"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … Los avances desde la Neurociencia y la inteligencia artificial presentan los últimos retos de … de nuevas vacunas y la aplicación de la inteligencia artificial en los tratamientos de …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "73947580",
+        "title": "El avance la Inteligencia Artificial en la regulación de los neuroderechos: The advance of Artificial Intelligence in regulation of neurorights",
+        "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=9718921",
+        "abstract": "… trabajan con la Inteligencia Artificial. Se concluye en la importancia de la neurociencia, los … Lo anterior, ha permitido un avance significativo en la aplicación de la Inteligencia Artificial, …",
+        "authors": [
+          "MLH Sánchez",
+          "LMC Pulido"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … trabajan con la Inteligencia Artificial. Se concluye en la importancia de la neurociencia, los … Lo anterior, ha permitido un avance significativo en la aplicación de la Inteligencia Artificial, …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "d7b6c1f0",
+        "title": "Inteligencia artificial y derecho, un reto social",
+        "url": "https://books.google.com/books?hl=en&lr=&id=iowzEAAAQBAJ&oi=fnd&pg=PT8&dq=las+aplicaciones+del+ML+en+la+neurociencia,+ia+retos&ots=6UMO6aDf6B&sig=mDlxgZmdYTCCAFJwIrZQu4BNJLo",
+        "abstract": "… Inteligencia Artificial responde correctamente al reto social que implica su irrupción en la sociedad contemporánea, las dudas de su real aplicación … los debates en las neurociencias (6) …",
+        "authors": [
+          "HR Granero"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … Inteligencia Artificial responde correctamente al reto social que implica su irrupción en la sociedad contemporánea, las dudas de su real aplicación … los debates en las neurociencias (6) …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "aa9d93ae",
+        "title": "Herramientas, retos y propuestas de la Inteligencia Artificial para la Lingüística Aplicada",
+        "url": "https://www.torrossa.com/gs/resourceProxy?an=5727131&publisher=FZ8148#page=105",
+        "abstract": "… , 2020) centrado en 10 aplicaciones móviles que se utilizan … de las aplicaciones analizadas no utilizan ninguna IA sino que, … ámbito de la psicología o la neurociencia, por ejemplo, pero …",
+        "authors": [
+          "L Bort-Mir"
+        ],
+        "year": null,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … , 2020) centrado en 10 aplicaciones móviles que se utilizan … de las aplicaciones analizadas no utilizan ninguna IA sino que, … ámbito de la psicología o la neurociencia, por ejemplo, pero …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "d9d44484",
+        "title": "Aplicación y límites constitucionales de las pruebas neurocientíficas al proceso",
+        "url": "http://repository.unilibre.edu.co/handle/10901/28254",
+        "abstract": "… de las ventajas y uso de la neurociencia, sino por el reto a nivel social, económico y jurídico de … protegerse de los avances tecnológicos, inteligencia artificial, neurociencia entre otros. …",
+        "authors": [
+          "AM Ortegón Posada",
+          "SK Velandia Castro"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … de las ventajas y uso de la neurociencia, sino por el reto a nivel social, económico y jurídico de … protegerse de los avances tecnológicos, inteligencia artificial, neurociencia entre otros. …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "f4960743",
+        "title": "Neuroética y neuroderechos",
+        "url": "https://docta.ucm.es/entities/publication/fa60aa52-87cd-4d67-9eef-08fd6fd47465",
+        "abstract": "… y aplicaciones de la neurociencia; Neurociencia de la ética, que … la medicina, la neurociencia, la inteligencia artificial y la robótica. … Greene el reto de nuestro tiempo es lograr una moral …",
+        "authors": [
+          "E Cáceres Nieto",
+          "J Diez García",
+          "E García García"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … y aplicaciones de la neurociencia; Neurociencia de la ética, que … la medicina, la neurociencia, la inteligencia artificial y la robótica. … Greene el reto de nuestro tiempo es lograr una moral …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "87f077a7",
+        "title": "Derecho penal, inteligencia artificial y neurociencias/Diritto penale, intelligenza artificiale e neuroscienze",
+        "url": "https://books.google.com/books?hl=en&lr=&id=PRuuEAAAQBAJ&oi=fnd&pg=PA7&dq=las+aplicaciones+del+ML+en+la+neurociencia,+ia+retos&ots=X8mNDwjYNt&sig=OIyyb90XBTABU_Qzcd1Uc7rgn8s",
+        "abstract": "… Neurociencia e inteligencia artificial en la teoría del delito … La peligrosidad de la inteligencia artificial en la aplicación de … de la cuestión, así como los retos futuros del derecho penal. Un …",
+        "authors": [
+          "A Massaro",
+          "JMP Riera"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … Neurociencia e inteligencia artificial en la teoría del delito … La peligrosidad de la inteligencia artificial en la aplicación de … de la cuestión, así como los retos futuros del derecho penal. Un …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "a031b1b0",
+        "title": "Los neuroderechos. Una nueva frontera para los derechos humanos",
+        "url": "https://revistas.pucp.edu.pe/index.php/agendainternacional/article/view/26019",
+        "abstract": "… los retos actuales que significan los recientes desarrollos e impactos de las neurociencias y … y la dignidad del ser humano respecto de las aplicaciones de la biología y la medicina, …",
+        "authors": [
+          "R Orias"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … los retos actuales que significan los recientes desarrollos e impactos de las neurociencias y … y la dignidad del ser humano respecto de las aplicaciones de la biología y la medicina, …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "1340e0fe",
+        "title": "Neuroeducación y tecnologías emergentes: Como las TIC y la IA pueden transformar el aprendizaje de las asignaturas de contenido económico en ESO, Bachillerato …",
+        "url": "https://titula.universidadeuropea.com/handle/20.500.12880/13464",
+        "abstract": "… la normalización de la aplicación de la IA en diferentes áreas. … : la neuroeducación fusiona la neurociencia con la educación y … retos pueden ser superados. Para ello, sería necesario la …",
+        "authors": [
+          "J Ferres González"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … la normalización de la aplicación de la IA en diferentes áreas. … : la neuroeducación fusiona la neurociencia con la educación y … retos pueden ser superados. Para ello, sería necesario la …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "acd0e82a",
+        "title": "Simple Behavioral Analysis (SimBA) as a platform for explainable machine learning in behavioral neuroscience",
+        "url": "https://www.semanticscholar.org/paper/Simple-Behavioral-Analysis-(SimBA)-as-a-platform-in-Goodwin-Choong/7ed8fe3040aff3bc489695a907b46f12beed5c9f",
+        "abstract": "This paper presents SimBA, an open-source platform for automated, explainable machine learning analysis of behavior, which comes with extensive documentation, a graphical interface and an active community and works with any organism tracked by pose estimation.\nExpand",
+        "authors": [
+          "Nastacia L. Goodwin",
+          "J. Choong",
+          "Sam A. Golden"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: This paper presents SimBA, an open-source platform for automated, explainable machine learning analysis of behavior, which comes with extensive documentation, a graphical interface and an active community and works with any organism tracked by pose estimation.\nExpand",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "2963f649",
+        "title": "A Review of Neuroscience-Inspired Machine Learning",
+        "url": "https://www.semanticscholar.org/paper/A-Review-of-Neuroscience-Inspired-Machine-Learning-Ororbia-Mali/0586bffa0c06b3980713b9e249b8ff94e26c84f2",
+        "abstract": "Several vital algorithms that model bio-plausible rules of credit assignment in artificial neural networks are surveyed, discussing the solutions they provide for different scientific fields as well as their advantages on CPUs, GPUs, and novel implementations of neuromorphic hardware.\nExpand",
+        "authors": [
+          "Alexander Ororbia",
+          "A. Mali",
+          "Adam Kohan",
+          "Beren Millidge",
+          "Tommaso Salvatori"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: Several vital algorithms that model bio-plausible rules of credit assignment in artificial neural networks are surveyed, discussing the solutions they provide for different scientific fields as well as their advantages on CPUs, GPUs, and novel implementations of neuromorphic hardware.\nExpand",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "e924ca18",
+        "title": "Advancing social behavioral neuroscience by integrating ethology and comparative psychology methods through machine learning",
+        "url": "https://www.semanticscholar.org/paper/Advancing-social-behavioral-neuroscience-by-and-Bordes-Miranda/180ec24975685d70c11168b9de88483c3366b91d",
+        "abstract": "",
+        "authors": [
+          "J. Bordes",
+          "Lucas Miranda",
+          "B. Müller-Myhsok",
+          "Mathias V. Schmidt"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: ",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "733591ee",
+        "title": "Applications of machine learning in neuroscience and inspiration of reinforcement learning for computational neuroscience",
+        "url": "https://www.semanticscholar.org/paper/Applications-of-machine-learning-in-neuroscience-of-Jiang/974201a47532996de306795d49176a02c0d91850",
+        "abstract": "The help and achievements of machine learning for neuroscience in recent years specially in fMRI image recognition are reviewed and the possibilities for the future development of neural networks are looked at due to the recent development of the computational neuroscience in psychiatry of the temporal difference model for dopamine and serotonin.\nExpand",
+        "authors": [
+          "Weihang Jiang"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: The help and achievements of machine learning for neuroscience in recent years specially in fMRI image recognition are reviewed and the possibilities for the future development of neural networks are looked at due to the recent development of the computational neuroscience in psychiatry of the temporal difference model for dopamine and serotonin.\nExpand",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "130e32f5",
+        "title": "Real-Time Machine Learning Strategies for a New Kind of Neuroscience Experiments",
+        "url": "https://www.semanticscholar.org/paper/Real-Time-Machine-Learning-Strategies-for-a-New-of-Vermani-Dowling/4d9534eeb9355d1ed403ce459a571caa8f9ab909",
+        "abstract": "The importance of large-scale integrative neuroscience initiatives and the role of meta-learning in overcoming challenges are emphasized, representing promising research directions that could redefine the landscape of neuroscience experiments and brain-machine interfaces, facilitating breakthroughs in understanding brain function, and treatment of neurological disorders.\nExpand",
+        "authors": [
+          "Ayesha Vermani",
+          "Matthew Dowling",
+          "Il Park"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: The importance of large-scale integrative neuroscience initiatives and the role of meta-learning in overcoming challenges are emphasized, representing promising research directions that could redefine the landscape of neuroscience experiments and brain-machine interfaces, facilitating breakthroughs in understanding brain function, and treatment of neurological disorders.\nExpand",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "cc1536a2",
+        "title": "Editorial: Advances in machine learning methods facilitating collaborative image-based decision making for neuroscience",
+        "url": "https://www.semanticscholar.org/paper/Editorial%3A-Advances-in-machine-learning-methods-for-Wang-Zhang/8a8c2c403c15b78d18ba26b13d5ce913ed06120a",
+        "abstract": "Advances in machine learning methods facilitating collaborative image-based decision making for neuroscience is facilitated by new approaches to reinforcement learning.\nExpand",
+        "authors": [
+          "Chengjia Wang",
+          "Heye Zhang",
+          "Georgios Papanastasiou",
+          "Guan Yang"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: Advances in machine learning methods facilitating collaborative image-based decision making for neuroscience is facilitated by new approaches to reinforcement learning.\nExpand",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "96c0a6a8",
+        "title": "Toward the explainability, transparency, and universality of machine learning for behavioral classification in neuroscience",
+        "url": "https://www.semanticscholar.org/paper/Toward-the-explainability%2C-transparency%2C-and-of-for-Goodwin-Nilsson/ef91e83bcfda1bfe7147c975d98af6c54121e3f2",
+        "abstract": "",
+        "authors": [
+          "Nastacia L. Goodwin",
+          "S. Nilsson",
+          "J. Choong",
+          "S. Golden"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: ",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "409875a9",
+        "title": "Human learning versus machine learning: Analogies that can be used to approach Cognitive Neuroscience in Continuing Education for Basic Education teachers",
+        "url": "https://www.semanticscholar.org/paper/Human-learning-versus-machine-learning%3A-Analogies-Urubatan-Lib%C3%B3rio/0fd05fe841a3fe17f349a913194b4e828a3ffe87",
+        "abstract": "Concepts from the field of computing and the development of machine learning are related to the learning process in the human brain to facilitate understanding of the learning process in the human brain.\nExpand",
+        "authors": [
+          "Edson Urubatan",
+          "Patrícia Libório"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: Concepts from the field of computing and the development of machine learning are related to the learning process in the human brain to facilitate understanding of the learning process in the human brain.\nExpand",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "273653da",
+        "title": "Editorial: Machine-learning/deep-learning methods in neuromarketing and consumer neuroscience",
+        "url": "https://www.semanticscholar.org/paper/Editorial%3A-Machine-learning-deep-learning-methods-Bilucaglia-Mainardi/7018a4ac7841e473ffa2366412e54625a1154532",
+        "abstract": "",
+        "authors": [
+          "M. Bilucaglia",
+          "Luca T. Mainardi",
+          "T. Ramsøy",
+          "Paul J. Zak",
+          "M. Zito",
+          "Vincenzo Russo"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: ",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "37417a44",
+        "title": "Task relevant autoencoding enhances machine learning for human neuroscience",
+        "url": "https://www.semanticscholar.org/paper/Task-relevant-autoencoding-enhances-machine-for-Orouji-Taschereau-Dumouchel/d4641d13ccd0ba1d9b922cf639c50a91638b47e9",
+        "abstract": "A Task-Relevant Autoencoder via Classifier Enhancement (TRACE) designed to identify behaviorally-relevant target neural patterns and outperformed alternative models nearly unilaterally, showing up to 12% increased classification accuracy and up to 56% improvement in discovering “cleaner”, task-relevant representations.\nExpand",
+        "authors": [
+          "S. Orouji",
+          "Vincent Taschereau-Dumouchel",
+          "Megan A. K. Peters"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: A Task-Relevant Autoencoder via Classifier Enhancement (TRACE) designed to identify behaviorally-relevant target neural patterns and outperformed alternative models nearly unilaterally, showing up to 12% increased classification accuracy and up to 56% improvement in discovering “cleaner”, task-relevant representations.\nExpand",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      }
+    ],
+    "prisma": {
+      "identification": {
+        "name": "Identification",
+        "count": 30,
+        "papers": [
+          "416e0021",
+          "4edf1cee",
+          "d9abfb30",
+          "988800ff",
+          "1cd3de66",
+          "1dc50710",
+          "d485409e",
+          "e97307cd",
+          "141347e8",
+          "1252307f",
+          "08d71d0c",
+          "25bcc5ea",
+          "73947580",
+          "d7b6c1f0",
+          "aa9d93ae",
+          "d9d44484",
+          "f4960743",
+          "87f077a7",
+          "a031b1b0",
+          "1340e0fe",
+          "acd0e82a",
+          "2963f649",
+          "e924ca18",
+          "733591ee",
+          "130e32f5",
+          "cc1536a2",
+          "96c0a6a8",
+          "409875a9",
+          "273653da",
+          "37417a44"
+        ]
+      },
+      "duplicates_removed": {
+        "name": "Duplicates Removed",
+        "count": 0,
+        "papers": []
+      },
+      "screening": {
+        "name": "Screening",
+        "count": 0,
+        "papers": []
+      },
+      "excluded_screening": {
+        "name": "Excluded (Screening)",
+        "count": 0,
+        "papers": []
+      },
+      "eligibility": {
+        "name": "Eligibility",
+        "count": 0,
+        "papers": []
+      },
+      "excluded_eligibility": {
+        "name": "Excluded (Eligibility)",
+        "count": 0,
+        "papers": []
+      },
+      "included": {
+        "name": "Included",
+        "count": 0,
+        "papers": []
+      }
+    },
+    "step": "graph_completed",
+    "logs": [
+      "Sesión iniciada.",
+      "Protocolo de investigación creado.",
+      "Iniciando flujo de trabajo con LangGraph (v3)...",
+      "Ejecutando agentes: Screener -> Parser -> Graphiti -> Writer...",
+      "Procesamiento completado y reporte generado."
+    ],
+    "progress": 100,
+    "result_synthesis": "",
+    "documents": [],
+    "artifacts": []
+  },
+  "slr_355f862a": {
+    "protocol": {
+      "research_topic": "consecuencias de fumar marihuna antes de los 30 ",
+      "research_title": "SLR: consecuencias de fumar marihuna antes de los 30 ",
+      "research_questions": [],
+      "objectives": [],
+      "criteria": {
+        "inclusion": [
+          {
+            "id": "IC1",
+            "description": "Artículos publicados en los últimos 5 años (2021-2026)"
+          },
+          {
+            "id": "IC2",
+            "description": "Trabajos académicos de fuentes primarias"
+          }
+        ],
+        "exclusion": [
+          {
+            "id": "EC1",
+            "description": "Artículos previos a 2021"
+          },
+          {
+            "id": "EC2",
+            "description": "Literatura gris o no académica"
+          }
+        ]
+      },
+      "quality_criteria": {
+        "criteria": [
+          {
+            "id": "Q1",
+            "question": "Is the research objective clearly stated?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q2",
+            "question": "Is the methodology adequately described?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q3",
+            "question": "Are the results clearly presented?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q4",
+            "question": "Are limitations discussed?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q5",
+            "question": "Are conclusions supported by data?",
+            "max_score": 1,
+            "weight": 1.0
+          }
+        ],
+        "min_score_threshold": 0.6
+      },
+      "search_strategy": {
+        "primary_terms": [
+          "marijuana",
+          "cannabis",
+          "smoking",
+          "consequences",
+          "young adults"
+        ],
+        "synonyms": {
+          "marijuana": [
+            "cannabis",
+            "weed",
+            "pot"
+          ],
+          "smoking": [
+            "consumo",
+            "uso"
+          ]
+        },
+        "boolean_query": "marijuana AND smoking AND (young adults OR adolescent development)",
+        "source_queries": [
+          {
+            "source": "arxiv",
+            "query_string": "(ti:\"marijuana\" OR abs:\"marijuana\") AND (ti:\"smoking\" OR abs:\"smoking\") AND (ti:\"young adults\" OR abs:\"young adults\")",
+            "explanation": "Esta búsqueda busca artículos en arXiv relacionados con el consumo de marihuana y su impacto en adultos jóvenes. Se buscan artículos que mencionen el consumo de marihuana y su relación con efectos negativos en la salud de personas menores de 30 años."
+          },
+          {
+            "source": "semantic_scholar",
+            "query_string": "\"marijuana\" \"smoking\" \"young adults\"",
+            "explanation": "Esta búsqueda busca artículos en Semantic Scholar relacionados con el consumo de marihuana y su impacto en adultos jóvenes. Se buscan artículos que mencionen el consumo de marihuana y su relación con efectos negativos en la salud de personas menores de 30 años."
+          }
+        ]
+      },
+      "active_sources": [
+        "arxiv",
+        "semantic_scholar"
+      ],
+      "date_range": [
+        2021,
+        2026
+      ],
+      "languages": [
+        "en",
+        "es"
+      ]
+    },
+    "papers": [
+      {
+        "id": "56e9c20b",
+        "title": "Consecuencias médico-legales del uso y abuso de la marihuana",
+        "url": "http://criminalia.com.mx/index.php/revista/article/view/113",
+        "abstract": "… marihuana se encuentra escrita desde hace 400 años antes … y 30 años de edad quienes fumaron marihuana diariamente … tres semanas encontró que fumar marihuana se asocia con …",
+        "authors": [
+          "PPC Sánchez"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "7486e8a1",
+        "title": "Impacto de la legalización del consumo recreativo del cannabis Impact of the legalisation of recreational cannabis use",
+        "url": "https://www.researchgate.net/profile/Isorna-Folgar-Manuel/publication/360098953_Impacto_de_la_legalizacion_del_consumo_recreativo_del_cannabis/links/6267cf7c8cb84a40ac8c32ae/Impacto-de-la-legalizacion-del-consumo-recreativo-del-cannabis.pdf",
+        "abstract": "… recreativo sobre su consumo y sus consecuencias. En general, las … Durante la gestación, en 2013 declararon fumar marihuana … diurnos con THC positivo aumentó del 8% antes de las …",
+        "authors": [
+          "M Isorna",
+          "F Pascual",
+          "E Aso",
+          "F Arias"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "8e92b5a9",
+        "title": "Impacto de la legalización del consumo recreativo del cannabis",
+        "url": "https://diposit.ub.edu/dspace/handle/2445/189199",
+        "abstract": "… recreativo sobre su consumo y sus consecuencias. En general, las … Durante la gestación, en 2013 declararon fumar marihuana … diurnos con THC positivo aumentó del 8% antes de las …",
+        "authors": [
+          "M Isorna",
+          "F Pascual",
+          "E Aso Pérez",
+          "F Arias"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "234da0d1",
+        "title": "Consumo de Cannabis en Estudiantes de Bachillerato e Impacto en el Rendimiento Académico",
+        "url": "https://repository.uaeh.edu.mx/revistas/index.php/ICSA/article/view/10005",
+        "abstract": "… made up of a population of 30 third-semester students between … marihuana, aquellos que eran usuarios diarios antes de los … llegar a desarrollar consecuencias físicas y psicológicas; el …",
+        "authors": [
+          "FN Morales-Reyes",
+          "ID Chew-Montiel"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "0d16df37",
+        "title": "Factores asociados al consumo frecuente de marihuana en jóvenes antes de su ingreso a centros juveniles de diagnóstico y rehabilitación en Perú",
+        "url": "https://search.proquest.com/openview/2c5bc85d1b9149eb2a90c69ace9a4023/1?pq-origsite=gscholar&cbl=2032270",
+        "abstract": "… de marihuana fueron el sexo masculino, huir de casa antes … frecuente de marihuana en jóvenes antes de ingresar a los … haber trabajado a los 14 años o antes. La edad hasta la que el …",
+        "authors": [
+          "",
+          "C Baquedano-Rojas",
+          "G De La Borda-Prazak"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "82e345c4",
+        "title": "El consumo de cannabis en la población española: desde la infoxicación hasta la evidencia científica",
+        "url": "https://www.scielo.org.ar/scielo.php?pid=S1667-89902023000200288&script=sci_arttext",
+        "abstract": "… (CBD); 20,21 en consecuencia, el contenido menor de CBD … mediante alguno de estos productos en los últimos 30 días (2… ingieran varias porciones seguidas antes de experimentar el …",
+        "authors": [
+          "MI Folgar"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "3f97e755",
+        "title": "Factores que diferencian el consumo frecuente y esporádico de marihuana en estudiantes universitarios",
+        "url": "http://www.scielo.org.co/scielo.php?pid=S0123-91552022000100087&script=sci_arttext",
+        "abstract": "… marihuana en los últimos 30 días (n = 158; 51.3 % mujeres). Dicha encuesta interrogaba sobre el consumo de marihuana y las consecuencias … evitan consumir marihuana antes de ir a …",
+        "authors": [
+          "A Pilatti",
+          "GR Montejano",
+          "M Nillus"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "dc2bc867",
+        "title": "Asociación sobre uso de cigarrillos electrónicos y/o tabaco en la vida con consumo de marihuana en el último año en estudiantes universitarios. Perú 2016",
+        "url": "https://repositorioacademico.upc.edu.pe/handle/10757/659274",
+        "abstract": "… Esta exposición a nicotina se da principalmente al fumar … El consumo de marihuana tiene consecuencias en la salud … y otro (30). También el uso de tabaco y cigarrillo electrónico con …",
+        "authors": [
+          "L Sangster Carrasco",
+          "A García Valenzuela"
+        ],
+        "year": null,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "e114eec6",
+        "title": "El control del cannabis: de las políticas nacionales al régimen global",
+        "url": "http://www.scielo.org.co/scielo.php?pid=S0124-40352021000100255&script=sci_arttext",
+        "abstract": "… El cannabis había sido prohibido antes de la creación del … de estas dos drogas, su uso no tiene consecuencias fatales. … hubo alguna producción de marihuana medicinal con apoyo del …",
+        "authors": [
+          "A LÓPEZ-RESTREPO"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "998ca4ac",
+        "title": "Consecuencias Físicas y Psicológicas por Consumo de Drogas en Adolescentes.",
+        "url": "http://www.investigarmqr.com/ojs/index.php/mqr/article/view/713",
+        "abstract": "… El objetivo de este estudio es analizar las consecuencias … consumidas por los adolescentes es la marihuana, el tabaco, el … En cambio, las consecuencias con mayor prevalencia son el …",
+        "authors": [
+          "AD Castro-Jalca",
+          "DM Jaya-Campos"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "1db06783",
+        "title": "Cannabis: consumo, efectos y consideraciones sobre legalización y tratamiento",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0304541223003128",
+        "abstract": "El cannabis es la droga ilegal más consumida en el mundo, generando una gran repercusión en la salud física y mental. Existen diferentes factores de riesgo que pueden aumentar la …",
+        "authors": [
+          "CC Toledo",
+          "L Gutiérrez-Rojas",
+          "RM Molina-Ruiz"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "eda7012d",
+        "title": "Técnica de entrenamiento en habilidades sociales y factores de riesgo en adolescentes con adicción a la marihuana: una revisión bibliográfica",
+        "url": "https://journalprosciences.com/index.php/ps/article/view/486",
+        "abstract": "… Así mismo, varias son las causas de que los adolescentes … alcohol con el 50%, marihuana con el 30%, base de cocaína con … Los resultados que se obtuvieron antes de la aplicación del …",
+        "authors": [
+          "JAY García",
+          "DFÁ Saquinaula"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "bbf3b51f",
+        "title": "Relación entre las motivaciones para consumir y el consumo problemático de cannabis",
+        "url": "https://www.adicciones.es/index.php/adicciones/article/view/1221",
+        "abstract": "… Antes de empezar con el estudio, el entrevistador informaba … de consumo en los últimos 30 días, frecuencia de consumo en … pública para minimizar las consecuencias negativas y los …",
+        "authors": [
+          "CC Kögel",
+          "H López-Pelayo",
+          "C Oliveras",
+          "J Colom"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "530971fa",
+        "title": "La despenalización de la marihuana y las consecuencias socio-jurídicas en el Ecuador",
+        "url": "https://dspace.uniandes.edu.ec/handle/123456789/17075",
+        "abstract": "… que antes fueron impuestas … 30 años, a no tener un cambio, además de seguir creyendo como un acto de criminalidad, ataque y estigmatización la posesión y consumo de marihuana, …",
+        "authors": [
+          "LM Guarco Villa"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "7b7be085",
+        "title": "Alteraciones en la distribución del consumo de alcohol y la frecuencia de uso de marihuana durante el aislamiento preventivo por COVID-19 en Argentina",
+        "url": "https://notablesdelaciencia.conicet.gov.ar/handle/11336/136459",
+        "abstract": "… las mujeres, la cantidad de consecuencias negativas inducidas por el … La recolección de datos se inició el 30 de marzo, 11 días … Entre quienes reportaron consumir marihuana antes o …",
+        "authors": [
+          "YN Michelini",
+          "A Pilatti",
+          "RM Pautassi"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "31cbaafd",
+        "title": "Legalización del consumo de cannabis recreativo en adultos y problemas de salud mentales",
+        "url": "https://scielo.isciii.es/scielo.php?pid=S2340-98942023000400004&script=sci_arttext",
+        "abstract": "… , señalan posibles consecuencias negativas atribuidas a … alrededor de 2 a 3 años antes que los no consumidores). … primer segundo, en el tiempo 30 . Es importante destacar que, …",
+        "authors": [
+          "P Amariles"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "2d525c93",
+        "title": "Cannabis: Un retrato por Chris Duvall",
+        "url": "https://books.google.com/books?hl=en&lr=&id=qzTPEAAAQBAJ&oi=fnd&pg=PT12&dq=consecuencias+de+fumar+marihuana+antes+de+los+30&ots=YC79SR7T8R&sig=OzIVnwBpmEuT0VuQFSiv1pTth0s",
+        "abstract": "… crónicos que prueben y califiquen la marihuana” antes de administrarla a sujetos de prueba. [… psicoactivo en todos los casos, porque fumar marihuana es común en la actualidad. Esta …",
+        "authors": [
+          "C Duvall"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "f417d3db",
+        "title": "El uso de marihuana de los jóvenes: tras la legalización, la educación parece ser importante.",
+        "url": "https://go.gale.com/ps/i.do?p=IFME&sw=w&issn=&v=2.1&it=r&id=GALE%7CA759560920&sid=googleScholar&linkaccess=abs",
+        "abstract": "… Antes de la legislación, un 23 por ciento de los jóvenes … consecuencias sociales negativas, comentaron los investigadores. … Es posible que haya menos consecuencias sociales ahora …",
+        "authors": [
+          "C Murez"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "6068f71a",
+        "title": "Consumo de alcohol, tabaco y marihuana en adolescentes de secundaria de la zona rural",
+        "url": "https://ciencialatina.org/index.php/cienciala/article/view/1798",
+        "abstract": "… conlleva una serie de secuelas psicológicas como demencia … Existen algunas pruebas donde se refiere que fumar … Por lo antes mencionado es de suma importancia contar con …",
+        "authors": [
+          "RC Díaz",
+          "FV Rivas",
+          "NV Hernández"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "8e5d6735",
+        "title": "Serie Cannabis Legal: Evolución de la normativa mundial",
+        "url": "https://repositorio.uniandes.edu.co/items/8f3ae3f4-2cd2-4170-a66b-ca59055ab988",
+        "abstract": "… de las más afectadas por las consecuencias adversas de los … de agua o en cigarros de marihuana. Otro tipo de consumo … legal del cannabis comenzó incluso antes de la Convención …",
+        "authors": [
+          "PC Zuleta González",
+          "T Martínez Ferro"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "c100d6c8",
+        "title": "Patterns in Mental Health Symptomatology and Cigarette, E-cigarette and Marijuana Use among Texas Youth and Young Adults Amid the COVID-19 Pandemic.",
+        "url": "https://www.semanticscholar.org/paper/Patterns-in-Mental-Health-Symptomatology-and-and-Clendennen-Chen/0530bc43a63cba5c6fb84b0c3742b5d895ec98b4",
+        "abstract": "Findings warrant health messaging and interventions that address the significant impact of worse mental health on increased smoking and vaping behavior, especially during crises like COVID-19 that may exacerbate mental health and substance use behaviors.\nExpand",
+        "authors": [
+          "S. Clendennen",
+          "Baojiang Chen",
+          "Aslesha Sumbe",
+          "M. Harrell"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "fd6f8000",
+        "title": "Marijuana use initiation among young adults in the USA: the role of family and peer socialization",
+        "url": "https://www.semanticscholar.org/paper/Marijuana-use-initiation-among-young-adults-in-the-Roghani-Nyarko/0cab3a1279c6e81648f5371d36cfccd669dae967",
+        "abstract": "",
+        "authors": [
+          "A. Roghani",
+          "S. Nyarko"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "1c37ec20",
+        "title": "Case Reports on the Failure of Smoking Marijuana to Prevent Relapse to Use of Opiates in Adolescents/Young Adults With Opiate Use Disorder",
+        "url": "https://www.semanticscholar.org/paper/Case-Reports-on-the-Failure-of-Smoking-Marijuana-to-Jaffe/1f5e3253974529d80af974056c6207e03a1c61ca",
+        "abstract": "",
+        "authors": [
+          "S. Jaffe"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "ef309eb2",
+        "title": "Stress, Dependence, and COVID-19–related Changes in Past 30-day Marijuana, Electronic Cigarette, and Cigarette Use among Youth and Young Adults",
+        "url": "https://www.semanticscholar.org/paper/Stress%2C-Dependence%2C-and-COVID-19%E2%80%93related-Changes-in-Clendennen-Case/f7eb8c033f49f9fe80766ea020b1f8da903b7970",
+        "abstract": "Most youth and young adults did not decrease their substance use amid a global, respiratory disease pandemic and health messaging and interventions that address the health effects of smoking and vaping as well as factors like stress and dependence that may be barriers to decreasing use are vital in curbing the COVID-19 pandemic.\nExpand",
+        "authors": [
+          "S. Clendennen",
+          "K. Case",
+          "Aslesha Sumbe",
+          "Dale S. Mantey",
+          "Emily J. Mason",
+          "M. Harrell"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "90424ff6",
+        "title": "Mode of Marijuana Use among Young Adults: Perceptions, Use Profiles, and Future Use",
+        "url": "https://www.semanticscholar.org/paper/Mode-of-Marijuana-Use-among-Young-Adults%3A-Use-and-Romm-West/77eabf871b41595836927b6ec949cac643f1fc9a",
+        "abstract": "O Ongoing surveillance is needed to understand marijuana use patterns over time across different user groups (particularly by mode) and to inform interventions promoting abstinence.\nExpand",
+        "authors": [
+          "Katelyn F. Romm",
+          "Carly D West",
+          "C. Berg"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "6034eb02",
+        "title": "The Effects of E-Cigarette Use on Alcohol and Marijuana Abuse Symptoms in an Ethnically Diverse Sample of Young Adults",
+        "url": "https://www.semanticscholar.org/paper/The-Effects-of-E-Cigarette-Use-on-Alcohol-and-Abuse-Pokhrel-Elwir/0362f1be050e79d5a3c3d72fc2607f8b167c9f5c",
+        "abstract": "Examination of e-cigarette use as a prospective predictor of alcohol and marijuana abuse symptoms in a sample consisting of Native Hawaiian and Other Pacific Islander (NHPI), Filipino, Asian (i.e., Japanese, Chinese, Korean), and White young adults found ethnicity was found to significantly moderate the relationship between baseline e-cigarettes use and problem marijuana use later.\nExpand",
+        "authors": [
+          "Pallav Pokhrel",
+          "Taha Elwir",
+          "Hannah Mettias",
+          "C. Kawamoto",
+          "Nabin Oli",
+          "Scott K. Okamoto"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "7c1e287d",
+        "title": "Recent Marijuana Use Among Young Adults, 2015–2018, USA",
+        "url": "https://www.semanticscholar.org/paper/Recent-Marijuana-Use-Among-Young-Adults%2C-2015%E2%80%932018%2C-Vidourek-Yockey/5531458331e9949d0c919b74cb2dc556825cceab",
+        "abstract": "Individuals who identify as African American or multi-racial, gay/lesbian, bisexual, reported their health as poor, not covered by health insurance, reported prior drug use, or who had reported any thoughts/plans of suicide were at risk for use.\nExpand",
+        "authors": [
+          "Rebecca A. Vidourek",
+          "R. Yockey",
+          "K. King",
+          "Alexander P. Oliver"
+        ],
+        "year": 2015,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "fe82eb8e",
+        "title": "Marijuana Use among Young Adults: Findings from the 2015-2018 National Survey on Drug Use and Health",
+        "url": "https://www.semanticscholar.org/paper/Marijuana-Use-among-Young-Adults%3A-Findings-from-the-Yockey-Stryker/8afeb43b07ff8b351841d64fde79887c7ac28927",
+        "abstract": "Individuals who identify as African American or Multi-Racial, Gay/Lesbian, Bisexual, reported their health as poor, not covered by health insurance, reported prior drug use, or who had reported any thoughts/plans of suicide were at risk for use.\nExpand",
+        "authors": [
+          "Andrew Yockey",
+          "S. Stryker"
+        ],
+        "year": 2015,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "766fdd0a",
+        "title": "Disparities in heart failure between White, Black, and Hispanic young adults: insights from the National Health and Nutrition Examination Survey",
+        "url": "https://www.semanticscholar.org/paper/Disparities-in-heart-failure-between-White%2C-Black%2C-Talha-Almas/e32a98dcf5774841568e791d378581a1f183fc79",
+        "abstract": "NH Black young to middle-aged adults were more likely to have HF which may be related to higher blood pressure given the largely similar burden of clinically relevant comorbidities compared with other racial and ethnic groups.\nExpand",
+        "authors": [
+          "Khawaja M Talha",
+          "Talal Almas",
+          "Muhammad Shahzeb Khan"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      }
+    ],
+    "prisma": {
+      "identification": {
+        "name": "Identification",
+        "count": 29,
+        "papers": [
+          "56e9c20b",
+          "7486e8a1",
+          "8e92b5a9",
+          "234da0d1",
+          "0d16df37",
+          "82e345c4",
+          "3f97e755",
+          "dc2bc867",
+          "e114eec6",
+          "998ca4ac",
+          "1db06783",
+          "eda7012d",
+          "bbf3b51f",
+          "530971fa",
+          "7b7be085",
+          "31cbaafd",
+          "2d525c93",
+          "f417d3db",
+          "6068f71a",
+          "8e5d6735",
+          "c100d6c8",
+          "fd6f8000",
+          "1c37ec20",
+          "ef309eb2",
+          "90424ff6",
+          "6034eb02",
+          "7c1e287d",
+          "fe82eb8e",
+          "766fdd0a"
+        ]
+      },
+      "duplicates_removed": {
+        "name": "Duplicates Removed",
+        "count": 0,
+        "papers": []
+      },
+      "screening": {
+        "name": "Screening",
+        "count": 0,
+        "papers": []
+      },
+      "excluded_screening": {
+        "name": "Excluded (Screening)",
+        "count": 0,
+        "papers": []
+      },
+      "eligibility": {
+        "name": "Eligibility",
+        "count": 0,
+        "papers": []
+      },
+      "excluded_eligibility": {
+        "name": "Excluded (Eligibility)",
+        "count": 0,
+        "papers": []
+      },
+      "included": {
+        "name": "Included",
+        "count": 0,
+        "papers": []
+      }
+    },
+    "step": "search_completed",
+    "logs": [
+      "Sesión iniciada.",
+      "Protocolo de investigación creado.",
+      "Iniciando flujo de trabajo con LangGraph (v3)...",
+      "Ejecutando agentes: Screener -> Parser -> Graphiti -> Writer..."
+    ],
+    "progress": 30
+  },
+  "slr_6c4c9d68": {
+    "protocol": {
+      "research_topic": "el software en la computacion cuantica",
+      "research_title": "SLR: el software en la computacion cuantica",
+      "research_questions": [],
+      "objectives": [],
+      "criteria": {
+        "inclusion": [
+          {
+            "id": "IC1",
+            "description": "Artículos publicados en los últimos 5 años (2021-2026)"
+          },
+          {
+            "id": "IC2",
+            "description": "Trabajos académicos de fuentes primarias"
+          }
+        ],
+        "exclusion": [
+          {
+            "id": "EC1",
+            "description": "Artículos previos a 2021"
+          },
+          {
+            "id": "EC2",
+            "description": "Literatura gris o no académica"
+          }
+        ]
+      },
+      "quality_criteria": {
+        "criteria": [
+          {
+            "id": "Q1",
+            "question": "Is the research objective clearly stated?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q2",
+            "question": "Is the methodology adequately described?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q3",
+            "question": "Are the results clearly presented?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q4",
+            "question": "Are limitations discussed?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q5",
+            "question": "Are conclusions supported by data?",
+            "max_score": 1,
+            "weight": 1.0
+          }
+        ],
+        "min_score_threshold": 0.6
+      },
+      "search_strategy": {
+        "primary_terms": [
+          "quantum_computing",
+          "quantum_software"
+        ],
+        "synonyms": {
+          "quantum_computing": [
+            "quantum_computation",
+            "quantum_information_processing"
+          ],
+          "quantum_software": [
+            "quantum_programming",
+            "quantum_algorithm"
+          ]
+        },
+        "boolean_query": "computación cuántica AND software",
+        "source_queries": [
+          {
+            "source": "arxiv",
+            "query_string": "(ti:quantum_computing OR abs:quantum_computing) AND (ti:software OR abs:software)",
+            "explanation": "Se buscan artículos relacionados con el software en la computación cuántica. Se utilizan términos como 'computación cuántica' y 'software' para buscar en título y resumen."
+          },
+          {
+            "source": "semantic_scholar",
+            "query_string": "quantum_computing software",
+            "explanation": "Se buscan artículos relacionados con el software en la computación cuántica. Se utilizan términos como 'computación cuántica' y 'software' para buscar en el título."
+          }
+        ]
+      },
+      "active_sources": [
+        "arxiv",
+        "semantic_scholar"
+      ],
+      "date_range": [
+        2021,
+        2026
+      ],
+      "languages": [
+        "en",
+        "es"
+      ]
+    },
+    "papers": [
+      {
+        "id": "08aac6e1",
+        "title": "Tendencias emergentes y desafíos de las arquitecturas de software en la computación cuántica. Una revisión sistemática de la literatura",
+        "url": "https://revistas.udistrital.edu.co/index.php/revcie/article/view/22793",
+        "abstract": "… propósito de establecer un panorama amplio en torno al estudio de la arquitectura de software desde el punto de vista de la computación cuántica, se llevó a cabo una revisión …",
+        "authors": [
+          "CE Orozco",
+          "CJP Calvache"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "c3ac1707",
+        "title": "Tendencias emergentes y desafíos de las arquitecturas de software en la computación cuántica. Una revisión sistemática de la literatura.",
+        "url": "https://search.ebscohost.com/login.aspx?direct=true&profile=ehost&scope=site&authtype=crawler&jrnl=01242253&AN=185465596&h=%2BYVbNc73RTmm%2Fjgfhsyqc9XtYk7dA8KZMgZx%2BaJB2c39x8Enrgy6Od0djMKUb3m8KpWmpmgkNBrneBMGhO1tXA%3D%3D&crl=c",
+        "abstract": "… propósito de establecer un panorama amplio en torno al estudio de la arquitectura de software desde el punto de vista de la computación cuántica, se llevó a cabo una revisión …",
+        "authors": [
+          "C Eduardo Orozco",
+          "CJP Calvache"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "ee9bf728",
+        "title": "Introducción a la computación cuántica y aspectos de ingeniería de software y bases de datos NoSQL para el desarrollo de sistemas de software híbridos",
+        "url": "https://sedici.unlp.edu.ar/handle/10915/184278",
+        "abstract": "… Además, la computación cuántica en la nube o Quantum Cloud … el acceso a la computación cuántica en el mundo y abren un abanico de posibilidades para la investigación, el …",
+        "authors": [
+          "L Marrero",
+          "PJ Thomas",
+          "AC Pasini"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "649e9c64",
+        "title": "Análisis detallado del algoritmo de Shor en computación cuántica",
+        "url": "https://repositorio.unican.es/xmlui/handle/10902/34759",
+        "abstract": "… utilizando el software Qiskit, se demuestra que el QPE es … El interés en la computación cuántica ha crecido … invertir grandes recursos en el desarrollo de la computación cuántica [6]. En …",
+        "authors": [
+          "D Chamizo Sánchez"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "b9b2caf5",
+        "title": "Explorando las tecnologías cuánticas: una introducción práctica a la computación cuántica para estudiantes de ciencias",
+        "url": "https://docta.ucm.es/bitstreams/b8cf51e8-f0a6-42b7-83fc-22d4694633cc/download",
+        "abstract": "… introducción a la información cuántica y computación cuántica mediante el uso de herramientas informáticas disponibles a través de aplicaciones web, o bien del software Python. Para …",
+        "authors": [
+          "Á Rivas Vargas",
+          "G Carrascal De Las Heras"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "794fd503",
+        "title": "La computación cuántica: Desarrollos actuales y perspectivas futuras",
+        "url": "http://encuentros-multidisciplinares.org/revista-78/florentino-borondo.pdf",
+        "abstract": "… El viaje hacia la computación cuántica comenzó con el desarrollo de la … en el camino de la computación cuántica. Aunque se ha avanzado mucho en el hardware cuántico, el software …",
+        "authors": [
+          "FB Rodríguez"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "310cf7a8",
+        "title": "Avances de la computación cuántica en México",
+        "url": "https://repository.uaeh.edu.mx/revistas/index.php/icbi/article/view/11467",
+        "abstract": "… lıderes en el campo de la computación cuántica, permitiendo el … México, el talento del paıs en el campo del software cuántico es … a la vanguardia en el desarrollo de software cuántico. …",
+        "authors": [
+          "L Palacios-Razo",
+          "GH Sun"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "aebae2c2",
+        "title": "Computación cuántica",
+        "url": "https://sistemas.acis.org.co/index.php/sistemas/article/view/Cara%20y%20Sello%20173",
+        "abstract": "… el estado de la computación cuántica, y todo el panorama es como un campo de batalla: ciberseguridad, software, … En resumen, creo que el impacto de la computación cuántica en Co…",
+        "authors": [
+          "DS Sosa",
+          "JGL Pulido"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "ab7d902a",
+        "title": "Modelado de software cuántico: una bibliografía comentada",
+        "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=9916810",
+        "abstract": "… Esta bibliografía anotada profundiza en el campo de la computación cuántica, … del software. Examina varios trabajos publicados que analizan el modelado de software cuántico en el …",
+        "authors": [
+          "LM Bibbo",
+          "A Fernández",
+          "JM Suarez"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "d8607e90",
+        "title": "Arquitecturas Multiprocesador en HPC: aspectos de portabilidad, eficiencia energética y computación cuántica",
+        "url": "https://sedici.unlp.edu.ar/handle/10915/184247",
+        "abstract": "… de programación y el software de … el uso de lenguajes, librerías y herramientas específicas para cada una de ellas, lo que aumenta el costo de desarrollo y mantenimiento del software …",
+        "authors": [
+          "AE De Giusti",
+          "MR Naiouf",
+          "FG Tinetti"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "3ff07a18",
+        "title": "Mapeo Sistemático para la caracterización de los requerimientos de calidad no funcionales y de las arquitecturas para computación cuántica",
+        "url": "https://sedici.unlp.edu.ar/handle/10915/176611",
+        "abstract": "… [18] identifican los desafíos que se deben enfrentar al diseñar nuevas arquitecturas de software en el contexto de la computación cuántica, a saber: que los proveedores de hardware …",
+        "authors": [
+          "OS López Erazo",
+          "J Delle Ville"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "0cfcd7a1",
+        "title": "Simulador de computación cuántica de altas dimensiones",
+        "url": "https://books.google.com/books?hl=en&lr=&id=WO-TEQAAQBAJ&oi=fnd&pg=PA3&dq=el+software+en+la+computacion+cuantica&ots=PtKyT48ykb&sig=2JGc4er5k7VKv5hiCOWk2uCD4Iw",
+        "abstract": "… el desarrollo de computación cuántica full-stack , es decir que involucra tanto productos de hardware como software … IonQ , en el año 2018 desarrolló la primera computadora cuántica …",
+        "authors": [
+          "A Giraldo Carvajal",
+          "J Hernández Gutiérrez"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "75c4785c",
+        "title": "Retos a los que se enfrenta la Ingeniería del Software Cuántico",
+        "url": "http://revistas.um.edu.uy/index.php/ingenieria/article/view/1194",
+        "abstract": "… Este análisis examina el campo de la computación cuántica y el desarrollo de … la computación cuántica para el desarrollo de software avanzado. A medida que la tecnología cuántica …",
+        "authors": [
+          "A Arismendi",
+          "SP Mott"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "fde53aec",
+        "title": "C4P: Computación Cuántica en las Clases de la Complutense",
+        "url": "https://docta.ucm.es/entities/publication/85234a64-7719-4fe7-9a87-a9c9703bb6a3",
+        "abstract": "… el estudio de la Mecánica Cuántica y animar a los estudiantes a participar activamente en el … 4), también se les ha incentivado en el uso de software libre, como Python, y han adquirido …",
+        "authors": [
+          "Á Rivas Vargas",
+          "R Delgado López"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "78dd7702",
+        "title": "Computación cuántica: lo que dicen y lo que se espera",
+        "url": "https://interelectricas.com.co/NOT/PDF/ABB_Review_1_2021_ES_72dpi..pdf#page=42",
+        "abstract": "… con el hardware y el software disponibles actualmente.¿ podría la computación cuántica … que cuestionemos y evaluemos el significado de la computación cuántica en las aplicaciones …",
+        "authors": [
+          "T Strassel",
+          "EM Borrelli"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "19fb7782",
+        "title": "Pedagogía cuántica: aplicaciones de computación cuántica en educación personalizada",
+        "url": "https://editorialinnova.com/index.php/rck/article/view/131",
+        "abstract": "… El objetivo principal de esta investigación es sintetizar la literatura existente sobre las aplicaciones potenciales de la computación cuántica en la … en el campo de la pedagogía cuántica, …",
+        "authors": [
+          "PAE Cevallos"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "46b034be",
+        "title": "Una primera aproximación a la computación cuántica.",
+        "url": "",
+        "abstract": "",
+        "authors": [
+          "D Fernández",
+          "P Palou",
+          "U Radzyminski"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "939584ca",
+        "title": "Exploración de las posibilidades de la computación cuántica para la criptografía",
+        "url": "https://cienciainteligente.com/index.php/CIN/article/view/16",
+        "abstract": "… las potenciales aplicaciones de la computación cuántica en el campo de la criptografía. Se … computacionales utilizando herramientas de software especializadas, como Qiskit de IBM y …",
+        "authors": [
+          "D Silva",
+          "R Nuñez"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "ec2b061b",
+        "title": "Programación cuántica de aplicaciones software: herramientas y ejemplos",
+        "url": "https://repositorio.upct.es/handle/10317/12804",
+        "abstract": "… El trabajo explora el potencial de la computación cuántica particularizándolo al ámbito de la factorización de números, enfocándose específicamente en el … en relación con el algoritmo …",
+        "authors": [
+          "JJ Otálora González"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "4ec40a14",
+        "title": "GRACE: Empowering LLM-based software vulnerability detection with graph structure and in-context learning",
+        "url": "https://www.semanticscholar.org/paper/GRACE%3A-Empowering-LLM-based-software-vulnerability-Lu-Ju/5c3f2b0ddc042258f7cb58c348f65a6f0c25c85e",
+        "abstract": "",
+        "authors": [
+          "Guilong Lu",
+          "Xiaolin Ju",
+          "Xiang Chen",
+          "Wenlong Pei",
+          "Zhilong Cai"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "41bf4f62",
+        "title": "LLM-Based Multi-Agent Systems for Software Engineering: Literature Review, Vision, and the Road Ahead",
+        "url": "https://www.semanticscholar.org/paper/LLM-Based-Multi-Agent-Systems-for-Software-Review%2C-He-Treude/027d9a3371c13ea567bca75e675db295022a300b",
+        "abstract": "This article performs two case studies to demonstrate the effectiveness of state-of-the-art LMA frameworks and identifies critical research gaps and proposes a comprehensive research agenda focused on enhancing individual agent capabilities and optimizing agent synergy.\nExpand",
+        "authors": [
+          "Junda He",
+          "Christoph Treude",
+          "David Lo"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "efa0d083",
+        "title": "Future of software development with generative AI",
+        "url": "https://www.semanticscholar.org/paper/Future-of-software-development-with-generative-AI-Sauvola-Tarkoma/8b910aaa410dd1a5b3c0be5134394af23bc6b848",
+        "abstract": "The software development industry needs new tools to understand the potential, limitations, and risks of generative AI, as well as guidelines for using it, and proposes four primary scenarios, model trajectories for transitions between them, and reflect against relevant software development operations.\nExpand",
+        "authors": [
+          "Jaakko Sauvola",
+          "Sasu Tarkoma",
+          "Mika Klemettinen",
+          "J. Riekki",
+          "David S. Doermann"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "843b237e",
+        "title": "Large Language Models for Software Engineering: A Systematic Literature Review",
+        "url": "https://www.semanticscholar.org/paper/Large-Language-Models-for-Software-Engineering%3A-A-Hou-Zhao/000f964393dafe113a8e66734d63b2a145844159",
+        "abstract": "A Systematic Literature Review on LLM4SE is conducted, with a particular focus on understanding how LLMs can be exploited to optimize processes and outcomes.\nExpand",
+        "authors": [
+          "Xinying Hou",
+          "Yanjie Zhao",
+          "Haoyu Wang"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "8c8cde3c",
+        "title": "Multitask-Based Evaluation of Open-Source LLM on Software Vulnerability",
+        "url": "https://www.semanticscholar.org/paper/Multitask-Based-Evaluation-of-Open-Source-LLM-on-Yin-Ni/d3443072a79d9875f39989f7561688fab9dab590",
+        "abstract": "An extensive technical evaluation of LLMs using Big-Vul covering four different common software vulnerability tasks and a pipeline for quantitatively evaluating interactive Large Language Models using publicly available datasets is proposed, providing valuable insights into the capabilities of LLMs in handling software vulnerabilities.\nExpand",
+        "authors": [
+          "Xin Yin",
+          "Chao Ni",
+          "Shaohua Wang"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "fa688741",
+        "title": "Can LLMs Replace Manual Annotation of Software Engineering Artifacts?",
+        "url": "https://www.semanticscholar.org/paper/Can-LLMs-Replace-Manual-Annotation-of-Software-Ahmed-Devanbu/e2b5f5c3205dfcd255a311821e4241d293e929c8",
+        "abstract": "This paper explores the possibility of substituting costly human subjects with much cheaper LLM queries in evaluations of code and coderelated artifacts, and proposes model-model agreement as a predictor of whether a given task is suitable for LLMs at all, and model confidence as a means to select specific samples where LLMs can safely replace human annotators.\nExpand",
+        "authors": [
+          "Toufique Ahmed",
+          "Prem Devanbu",
+          "Christoph Treude",
+          "Michael Pradel"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "aeca3bd4",
+        "title": "Software Testing With Large Language Models: Survey, Landscape, and Vision",
+        "url": "https://www.semanticscholar.org/paper/Software-Testing-With-Large-Language-Models%3A-and-Wang-Huang/f43b8a87a96f8abc2467b90538b643a6061416e9",
+        "abstract": "This work can serve as a roadmap for future research in this area, highlighting potential avenues for exploration, and identifying gaps in the current understanding of the use of LLMs in software testing.\nExpand",
+        "authors": [
+          "Junjie Wang",
+          "Yuchao Huang",
+          "Chunyang Chen",
+          "Zhe Liu",
+          "Song Wang",
+          "Qing Wang"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "807a97c7",
+        "title": "BinaryAI: Binary Software Composition Analysis via Intelligent Binary Source Code Matching",
+        "url": "https://www.semanticscholar.org/paper/BinaryAI%3A-Binary-Software-Composition-Analysis-via-Jiang-An/24b5298e5e22a48c56cac77e59d352a1fd6bc97d",
+        "abstract": "BinaryAI, a novel binary-to-source SCA technique with two-phase binary source code matching to capture both syntactic and semantic code features, is introduced, demonstrating the superior performance of BinaryAI in terms of binary source code matching and the downstream SCA task.\nExpand",
+        "authors": [
+          "Lingixao Jiang",
+          "Junwen An",
+          "Yuqun Zhang"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "05c743a2",
+        "title": "SOEN-101: Code Generation by Emulating Software Process Models Using Large Language Model Agents",
+        "url": "https://www.semanticscholar.org/paper/SOEN-101%3A-Code-Generation-by-Emulating-Software-Lin-Kim/ee655805b093401c40ce8093f53a65006db33e1b",
+        "abstract": "FlowGen - a code generation framework that emulates software process models based on multiple Large Language Model agents by assigning LLM agents to embody roles that correspond to everyday development activities and organize their communication patterns, highlights the effectiveness of software process models in enhancing the quality and stability of LLM-generated code.\nExpand",
+        "authors": [
+          "Feng Lin",
+          "Dong Jae Kim",
+          "Tse-Hsun Chen"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "ff2ac820",
+        "title": "AgileCoder: Dynamic Collaborative Agents for Software Development based on Agile Methodology",
+        "url": "https://www.semanticscholar.org/paper/AgileCoder%3A-Dynamic-Collaborative-Agents-for-based-Nguyen-Chau/502d27f7034157cf80c3c9a08a6fd073f0811fb4",
+        "abstract": "AgileCoder is introduced, a multi-agent system that incorporates Agile Methodology (AM) principles, assigning specialized agents to roles such as Product Manager, Developer, and Tester for collaborative, iterative development.\nExpand",
+        "authors": [
+          "Minh Huynh Nguyen",
+          "Thang Phan Chau",
+          "Phong X. Nguyen",
+          "Nghi D. Q. Bui"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      }
+    ],
+    "prisma": {
+      "identification": {
+        "name": "Identification",
+        "count": 29,
+        "papers": [
+          "08aac6e1",
+          "c3ac1707",
+          "ee9bf728",
+          "649e9c64",
+          "b9b2caf5",
+          "794fd503",
+          "310cf7a8",
+          "aebae2c2",
+          "ab7d902a",
+          "d8607e90",
+          "3ff07a18",
+          "0cfcd7a1",
+          "75c4785c",
+          "fde53aec",
+          "78dd7702",
+          "19fb7782",
+          "46b034be",
+          "939584ca",
+          "ec2b061b",
+          "4ec40a14",
+          "41bf4f62",
+          "efa0d083",
+          "843b237e",
+          "8c8cde3c",
+          "fa688741",
+          "aeca3bd4",
+          "807a97c7",
+          "05c743a2",
+          "ff2ac820"
+        ]
+      },
+      "duplicates_removed": {
+        "name": "Duplicates Removed",
+        "count": 0,
+        "papers": []
+      },
+      "screening": {
+        "name": "Screening",
+        "count": 0,
+        "papers": []
+      },
+      "excluded_screening": {
+        "name": "Excluded (Screening)",
+        "count": 0,
+        "papers": []
+      },
+      "eligibility": {
+        "name": "Eligibility",
+        "count": 0,
+        "papers": []
+      },
+      "excluded_eligibility": {
+        "name": "Excluded (Eligibility)",
+        "count": 0,
+        "papers": []
+      },
+      "included": {
+        "name": "Included",
+        "count": 0,
+        "papers": []
+      }
+    },
+    "step": "search_completed",
+    "logs": [
+      "Sesión iniciada.",
+      "Protocolo de investigación creado.",
+      "Iniciando flujo de trabajo con LangGraph (v3)...",
+      "Ejecutando agentes: Screener -> Parser -> Graphiti -> Writer..."
+    ],
+    "progress": 30
   }
 }

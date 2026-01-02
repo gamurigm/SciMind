@@ -35,16 +35,8 @@ class WriterService:
 
     def _sanitize_latex(self, text: str) -> str:
         if not text: return ""
-        # Handle special LaTeX characters
-        chars = [
-            ('&', r'\&'), ('$', r'\$'), ('%', r'\%'), ('_', r'\_'), 
-            ('#', r'\#'), ('{', r'\{'), ('}', r'\}'), ('~', r'\textasciitilde{}'),
-            ('^', r'\textasciicircum{}'), ('\\', r'\textbackslash{}')
-        ]
-        for c, r in chars:
-            text = text.replace(c, r)
         
-        # Handle common unicode characters
+        # Handle common unicode characters first
         replacements = {
             '‘': '`', '’': "'", '“': '``', '”': "''",
             '–': '--', '—': '---', '…': '...',
@@ -52,8 +44,34 @@ class WriterService:
         }
         for old, new in replacements.items():
             text = text.replace(old, new)
+
+        # Handle special LaTeX characters using regex for single-pass replacement
+        # This prevents double-escaping (e.g. \ -> \textbackslash{} -> \textbackslash\{\})
+        special_chars = {
+            '&': r'\&',
+            '$': r'\$',
+            '%': r'\%',
+            '_': r'\_',
+            '#': r'\#',
+            '{': r'\{',
+            '}': r'\}',
+            '~': r'\textasciitilde{}',
+            '^': r'\textasciicircum{}',
+            '\\': r'\textbackslash{}',
+        }
         
-        return text
+        pattern = re.compile('|'.join(re.escape(key) for key in special_chars.keys()))
+        return pattern.sub(lambda m: special_chars[m.group()], text)
+
+    def _sanitize_url_for_bibtex(self, url: str) -> str:
+        """
+        Sanitizes a URL for inclusion in a BibTeX field.
+        Escapes % to \% to prevent it from being treated as a comment.
+        """
+        if not url: return ""
+        # Only escape % for BibTeX. \url{} handles most other chars.
+        # We do NOT use _sanitize_latex here because it would break the URL structure.
+        return url.replace('%', '\\%')
 
     def _sanitize_bib_key(self, name: str) -> str:
         clean = re.sub(r'[^a-zA-Z0-9]', '', str(name).split(',')[0].split(' ')[0])
@@ -181,7 +199,7 @@ class WriterService:
         
         # PRISMA (Mermaid) - Note: LaTeX compiler won't render mermaid, but we can try to use the TikZ one if we want consistency
         # For now, let's just put a placeholder or the mermaid code
-        md_content += f"## PRISMA Flow Diagram\n\n```mermaid\n{mermaid}\n```\n\n"
+        md_content += f"## PRISMA Flow Diagram\n\n![PRISMA Flow](prisma_flow.png)\n\n"
         
         # Stats
         md_content += f"## Results\n\n### Statistical Analysis\n\n"
@@ -379,9 +397,11 @@ Instructions:
             
             title = self._sanitize_latex(p.get('title', 'Untitled'))
             url = p.get('url', '')
+            # Escape % in URL for BibTeX to avoid it being treated as a comment
+            url_bib = self._sanitize_url_for_bibtex(url)
             
             # Use @misc instead of @electronic for better compatibility
-            bib.append(f"@misc{{{key},\n  author = {{{' and '.join([self._sanitize_latex(a) for a in authors])}}},\n  title = {{{{{title}}}}},\n  year = {{{year}}},\n  howpublished = {{\\url{{{url}}}}},\n  note = {{Accessed: {datetime.datetime.now().strftime('%Y-%m-%d')}}}\n}}")
+            bib.append(f"@misc{{{key},\n  author = {{{' and '.join([self._sanitize_latex(a) for a in authors])}}},\n  title = {{{{{title}}}}},\n  year = {{{year}}},\n  howpublished = {{\\url{{{url_bib}}}}},\n  note = {{Accessed: {datetime.datetime.now().strftime('%Y-%m-%d')}}}\n}}")
         return "\n\n".join(bib), cite_map
 
     def _assemble_latex(self, draft, stats, viz, papers, contributions, prisma_counts):

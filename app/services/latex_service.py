@@ -183,7 +183,16 @@ def compile_pdf(job_basename: str, cwd: str) -> str:
             logger.error(f"pdflatex failed (code {res.returncode}).\nSTDOUT: {stdout[-1000:]}\nSTDERR: {stderr}")
         
         # 2. bibtex
-        subprocess.run(["bibtex", base_name], cwd=cwd, check=False, capture_output=True)
+        logger.debug(f"Executing: bibtex {base_name} in {cwd}")
+        bib_res = subprocess.run(["bibtex", base_name], cwd=cwd, check=False, capture_output=True)
+        bib_stdout = bib_res.stdout.decode('utf-8', errors='replace')
+        bib_stderr = bib_res.stderr.decode('utf-8', errors='replace')
+        
+        if bib_res.returncode != 0:
+             logger.error(f"bibtex failed (code {bib_res.returncode}).\nSTDOUT: {bib_stdout}\nSTDERR: {bib_stderr}")
+        else:
+             logger.debug(f"bibtex success.\nSTDOUT: {bib_stdout}")
+
         # 3. pdflatex (twice for refs)
         subprocess.run(["pdflatex", "-interaction=nonstopmode", job_basename], cwd=cwd, check=False, capture_output=True)
         subprocess.run(["pdflatex", "-interaction=nonstopmode", job_basename], cwd=cwd, check=False, capture_output=True)

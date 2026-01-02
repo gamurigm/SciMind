@@ -113,7 +113,27 @@ async def writer_node(state: Any) -> Dict[str, Any]:
         except Exception as inner_e:
             logger.error(f"Failed to write error report: {str(inner_e)}")
 
+        # Log timings even on error
+        ended_at = datetime.now(timezone.utc).isoformat()
+        dt = round(time.perf_counter() - t0, 6)
+        timings_existing = (state.get("timings") or {}) if isinstance(state, dict) else (getattr(state, "timings", {}) or {})
+        timings = merge_timings(
+            timings_existing,
+            {
+                "phases": {
+                    phase: {
+                        "started_at": started_at,
+                        "ended_at": ended_at,
+                        "seconds": dt,
+                        "error": str(e),
+                    }
+                }
+            },
+        )
+        _log_timings(timings)
+
         return {
             "draft_sections": {"Error": f"Internal processing error: {str(e)}"},
-            "current_step": "complete"
+            "current_step": "complete",
+            "timings": timings
         }
