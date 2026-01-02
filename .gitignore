@@ -1,3 +1,68 @@
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Byte-compiled / optimized / DLL files
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# Project directories to ignore
+outputs/
+logs/
+tmp/
+cache/
+downloads/
+
+# Tests / tooling
+.pytest_cache/
+.mypy_cache/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment / credentials
+.env
+.env.*
+secrets.json
+credentials.json
+*.pem
+*.key
+*.crt
+
+# Databases
+*.db
+*.sqlite
+
+# Generated artifacts (docs, images, reports)
+*.pdf
+*.png
+*.jpg
+*.jpeg
+
+# Logs
+*.log
+
+# Local config
+.local/
 # Python
 __pycache__/
 *.py[cod]
