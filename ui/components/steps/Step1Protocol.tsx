@@ -38,7 +38,7 @@ export default function Step1Protocol({
                 </p>
             </div>
 
-            <div className="bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-8 space-y-6">
+            <div className="glass rounded-2xl p-8 space-y-6">
                 {/* Research Topic */}
                 <div className="space-y-2">
                     <label className="block text-sm font-medium text-slate-300">Tema de Investigación *</label>

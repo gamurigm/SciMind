@@ -60,17 +60,29 @@ EXTRACTION INSTRUCTIONS:
 3. DO NOT create relationships where the paper references itself.
 4. For EVERY entity, provide a brief 'description' property explaining its significance.
 5. Use ONLY these relationship verbs from the allowed list:
-   - PROPOSES: The paper proposes a method, theory, or algorithm.
-   - USES_METHOD: The paper utilizes a specific method.
+   - PROPOSES: The paper proposes a new method, theory, architecture or algorithm.
+   - USES_METHOD: The paper utilizes a specific existing method or framework.
    - USES_ALGORITHM: The paper utilizes a specific algorithm.
-   - EVALUATED_ON: The method is tested on a dataset or scenario.
-   - COMPARED_TO: Comparison with baselines or other methods.
-   - ACHIEVES_RESULT: Links to a finding or result.
-   - ADDRESSES_PROBLEM: Links to the research problem.
-   - HAS_LIMITATION: Links to a limitation or constraint.
-   - BASED_ON_THEORY: Theoretical foundation.
-   - OUTPERFORMS: Indicates superior performance.
-   - CITES: Citation of another work.
+   - EVALUATED_ON: The method/system is tested on a dataset or specific scenario.
+   - COMPARED_TO: Comparison with baselines, sota, or other methods.
+   - ACHIEVES_RESULT: Links an intervention or method to a finding, accuracy, or metric.
+   - ADDRESSES_PROBLEM: Links the work to the specific research gap or problem.
+   - HAS_LIMITATION: Links the work to a specific constraint, bias, or failure case.
+   - BASED_ON_THEORY: Theoretical foundation or paradigm (e.g., Transformer, GAN).
+   - OUTPERFORMS: Indicates superior performance over a specific baseline.
+   - CITES: Direct citation of another relevant work.
+   - EXTENDS: When a method builds upon or improves a specific previous work.
+   - VALIDATES: When results support a previous hypothesis or theory.
+   - CONTRADICTS: When findings disagree with previous literature.
+   - IMPLEMENTS: Details of the implementation (software, hardware, language).
+   - MEASURED_BY: Links an entity to the metrics used (e.g., F1-score, Latency).
+   - APPLIES_TO: Specific domain or use case (e.g., Healthcare, NLP).
+   - MITIGATES: How a proposed solution reduces a specific limitation or problem.
+   - IDENTIFIES_GAP: Identifying missing research or limitations in the field.
+   - CATEGORIZES: Grouping existing studies, methods, or entities into a taxonomy.
+   - REVIEWS: An analysis or survey of a specific topic or field.
+   - DISCOVERS: Novel findings or phenomena identified in the research.
+   - HYPOTHESIZES: Theoretical conjectures proposed by the authors.
 
 RESEARCH CONTENT:
 {content[:8000]}

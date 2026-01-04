@@ -10,7 +10,7 @@ interface NavbarProps {
 
 export default function Navbar({ currentStep }: NavbarProps) {
     return (
-        <header className="border-b border-white/10 backdrop-blur-sm bg-white/5 sticky top-0 z-[50]">
+        <header className="border-b border-white/10 backdrop-blur-md bg-slate-900/60 sticky top-0 z-[50]">
             <div className="max-w-7xl mx-auto px-6 py-4">
                 <div className="flex items-center justify-between">
                     <Link href="/" className="flex items-center gap-3 hover:opacity-80 transition-opacity cursor-pointer">

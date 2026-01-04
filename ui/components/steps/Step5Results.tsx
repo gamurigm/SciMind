@@ -30,7 +30,7 @@ export default function Step5Results({
                 {papers.map((p, i) => (
                     <div
                         key={i}
-                        className="bg-white/5 border border-white/10 p-5 rounded-2xl hover:bg-white/10 transition-all group flex flex-col justify-between"
+                        className="glass p-5 rounded-2xl hover:border-blue-500/50 transition-all group flex flex-col justify-between"
                     >
                         <div>
                             <div className="flex justify-between items-start mb-2 gap-2">
@@ -41,10 +41,10 @@ export default function Step5Results({
                                     {p.source}
                                 </span>
                             </div>
-                            <p className="text-[10px] text-slate-500 mb-2">
+                            <p className="text-[10px] text-blue-300/80 mb-2">
                                 {p.authors?.slice(0, 2).join(", ")} {p.authors?.length > 2 && "et al."} ({p.year})
                             </p>
-                            <p className="text-xs text-slate-400 line-clamp-3 leading-relaxed">{p.abstract}</p>
+                            <p className="text-xs text-slate-300 line-clamp-3 leading-relaxed">{p.abstract}</p>
                         </div>
                         {p.relevance_score > 0 && (
                             <div className="mt-4 flex items-center justify-between border-t border-white/5 pt-3">

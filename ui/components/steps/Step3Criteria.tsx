@@ -32,7 +32,7 @@ export default function Step3Criteria({
                 <p className="text-slate-400">Define qué artículos serán incluidos o excluidos de tu revisión.</p>
             </div>
 
-            <div className="bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-8 space-y-8">
+            <div className="glass rounded-2xl p-8 space-y-8">
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
                     {/* Inclusion */}
                     <div className="space-y-4">

@@ -1,8 +1,8 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #020617;
+  --foreground: #f8fafc;
 }
 
 @theme inline {
@@ -12,18 +12,51 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+h1,
+h2,
+h3 {
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
 }
 
 body {
-  background: var(--background);
+  margin: 0;
+  padding: 0;
   color: var(--foreground);
   font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
   overflow-x: hidden;
+  min-height: 100vh;
+  /* Balanced, subtle animated gradient */
+  background: linear-gradient(-45deg,
+      #020617,
+      #0f172a,
+      #1e3a8a,
+      #1e40af,
+      #0f172a,
+      #020617);
+  background-size: 400% 400%;
+  animation: gradient-move 60s ease-in-out infinite;
+  background-attachment: fixed;
+}
+
+/* Global Placeholder Improvement */
+::placeholder {
+  color: rgba(255, 255, 255, 0.45) !important;
+  opacity: 1;
+  /* Firefox */
+}
+
+@keyframes gradient-move {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
 }
 
 @keyframes slideUp {
@@ -53,45 +86,14 @@ body {
 }
 
 @keyframes float {
-  0% {
+
+  0%,
+  100% {
     transform: translateY(0px);
   }
 
   50% {
     transform: translateY(-10px);
-  }
-
-  100% {
-    transform: translateY(0px);
-  }
-}
-
-@keyframes progress {
-  0% {
-    width: 0%;
-    transform: translateX(-100%);
-  }
-
-  50% {
-    width: 70%;
-    transform: translateX(0%);
-  }
-
-  100% {
-    width: 100%;
-    transform: translateX(100%);
-  }
-}
-
-@keyframes fadeIn {
-  from {
-    opacity: 0;
-    transform: translateY(20px);
-  }
-
-  to {
-    opacity: 1;
-    transform: translateY(0);
   }
 }
 
@@ -107,112 +109,39 @@ body {
   animation: float 3s ease-in-out infinite;
 }
 
-.animate-fadeIn {
-  animation: fadeIn 0.5s ease-out forwards;
-}
-
 .glass {
   background: rgba(255, 255, 255, 0.03);
+  /* Back to high transparency */
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(59, 130, 246, 0.2);
+  /* Subtle blue neon border */
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37),
+    0 0 10px rgba(59, 130, 246, 0.1);
+  /* Subtle glow */
 }
 
-.custom-scrollbar::-webkit-scrollbar {
-  width: 8px;
-  height: 8px;
+/* Global Input Styles for Neon Effect */
+input,
+textarea {
+  background: rgba(255, 255, 255, 0.05) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
 }
 
-.custom-scrollbar::-webkit-scrollbar-track {
-  background: transparent;
+input:focus,
+textarea:focus {
+  background: rgba(255, 255, 255, 0.08) !important;
+  border-color: rgba(6, 182, 212, 0.8) !important;
+  /* Brighter Cyan Neon */
+  box-shadow: 0 0 20px rgba(6, 182, 212, 0.4),
+    inset 0 0 8px rgba(6, 182, 212, 0.1) !important;
+  transform: translateY(-1px);
+  outline: none;
 }
 
-.custom-scrollbar::-webkit-scrollbar-thumb {
-  background: rgba(59, 130, 246, 0.2);
-  border-radius: 10px;
-}
-
-.custom-scrollbar::-webkit-scrollbar-thumb:hover {
-  background: rgba(59, 130, 246, 0.5);
-}
-
-@keyframes mesh-rotate {
-  from {
-    transform: rotate(0deg);
-  }
-
-  to {
-    transform: rotate(360deg);
-  }
-}
-
-.animate-mesh {
-  position: fixed;
-  top: -50%;
-  left: -50%;
-  width: 200%;
-  height: 200%;
-  background:
-    radial-gradient(circle at 30% 30%, rgba(59, 130, 246, 0.15) 0%, transparent 50%),
-    radial-gradient(circle at 70% 20%, rgba(30, 58, 138, 0.25) 0%, transparent 50%),
-    radial-gradient(circle at 50% 80%, rgba(6, 182, 212, 0.12) 0%, transparent 50%),
-    radial-gradient(circle at 80% 50%, rgba(29, 78, 216, 0.18) 0%, transparent 50%);
-  animation: mesh-rotate 40s linear infinite;
-  z-index: -10;
-  filter: blur(60px);
-  pointer-events: none;
-}
-
-/* Wave Animation */
-.wave-container {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100vw;
-  height: 100vh;
-  z-index: -1;
-  overflow: hidden;
-  pointer-events: none;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
+/* Removed Wave Animations per request */
+.wave-container,
 .wave {
-  position: absolute;
-  border-radius: 50%;
-  border: 1px solid var(--wave-color);
-  opacity: 0;
-  animation: wave-animation 15s infinite linear;
-  box-shadow: 0 0 50px var(--wave-color);
-}
-
-.wave-1 {
-  animation-delay: 0s;
-}
-
-.wave-2 {
-  animation-delay: 4s;
-}
-
-.wave-3 {
-  animation-delay: 8s;
-}
-
-.wave-4 {
-  animation-delay: 12s;
-}
-
-@keyframes wave-animation {
-  0% {
-    width: 0;
-    height: 0;
-    opacity: 0.8;
-  }
-
-  100% {
-    width: 200vw;
-    height: 200vw;
-    opacity: 0;
-  }
+  display: none;
 }

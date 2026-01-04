@@ -32,7 +32,7 @@ export default function Step2Questions({
                 </p>
             </div>
 
-            <div className="bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-8 space-y-6">
+            <div className="glass rounded-2xl p-8 space-y-6">
                 <div className="space-y-4">
                     <div className="flex items-center justify-between">
                         <label className="block text-sm font-medium text-slate-300">Tus Preguntas de Investigación</label>

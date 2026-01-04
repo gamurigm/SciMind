@@ -34,7 +34,7 @@ export default function Step4Search({
                 <p className="text-slate-400">Genera consultas optimizadas y busca en bases de datos académicas.</p>
             </div>
 
-            <div className="bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-8 space-y-6">
+            <div className="glass rounded-2xl p-8 space-y-6">
                 <div className="flex justify-between items-center bg-blue-500/10 p-4 rounded-xl border border-blue-500/30">
                     <div>
                         <h3 className="text-blue-400 font-semibold">Cadenas de Búsqueda (AI)</h3>
@@ -91,7 +91,7 @@ export default function Step4Search({
 
                             <div className="grid grid-cols-1 gap-4">
                                 {sourceQueries.map((sq, i) => (
-                                    <div key={i} className="bg-white/5 p-4 rounded-xl border border-white/10">
+                                    <div key={i} className="glass p-4 rounded-xl">
                                         <div className="flex justify-between mb-2">
                                             <span className="text-xs font-bold uppercase text-blue-400">{sq.source}</span>
                                         </div>

@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from "react";
 import { useRouter } from "next/navigation";
+import WaveBackground from "@/components/WaveBackground";
 
 // Components
 import Navbar from "@/components/common/Navbar";
@@ -344,99 +345,101 @@ export default function Home() {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-900 via-blue-900 to-slate-900">
-      <Navbar currentStep={step} />
+    <div className="min-h-screen relative">
+      <div className="relative z-10">
+        <Navbar currentStep={step} />
 
-      <main className="max-w-4xl mx-auto px-6 py-12">
-        {step === 1 && (
-          <Step1Protocol
-            topic={topic}
-            setTopic={setTopic}
-            title={title}
-            setTitle={setTitle}
-            questions={questions}
-            addQuestion={addQuestion}
-            removeQuestion={removeQuestion}
-            updateQuestion={updateQuestion}
-            handleCreateProtocol={handleCreateProtocol}
-            loading={loading}
-            error={error}
-          />
-        )}
+        <main className="max-w-4xl mx-auto px-6 py-12">
+          {step === 1 && (
+            <Step1Protocol
+              topic={topic}
+              setTopic={setTopic}
+              title={title}
+              setTitle={setTitle}
+              questions={questions}
+              addQuestion={addQuestion}
+              removeQuestion={removeQuestion}
+              updateQuestion={updateQuestion}
+              handleCreateProtocol={handleCreateProtocol}
+              loading={loading}
+              error={error}
+            />
+          )}
 
-        {step === 2 && protocol && (
-          <Step2Questions
-            sessionId={sessionId}
-            questions={questions}
-            setStep={setStep}
-            addQuestion={addQuestion}
-            updateQuestion={updateQuestion}
-            handleImproveQuestions={handleImproveQuestions}
-            loading={loading}
-            error={error}
-          />
-        )}
+          {step === 2 && protocol && (
+            <Step2Questions
+              sessionId={sessionId}
+              questions={questions}
+              setStep={setStep}
+              addQuestion={addQuestion}
+              updateQuestion={updateQuestion}
+              handleImproveQuestions={handleImproveQuestions}
+              loading={loading}
+              error={error}
+            />
+          )}
 
-        {step === 3 && (
-          <Step3Criteria
-            inclusion={inclusion}
-            exclusion={exclusion}
-            updateCriterion={updateCriterion}
-            addInclusion={addInclusion}
-            addExclusion={addExclusion}
-            handleSaveCriteria={handleSaveCriteria}
-            setStep={setStep}
-            loading={loading}
-            error={error}
-          />
-        )}
+          {step === 3 && (
+            <Step3Criteria
+              inclusion={inclusion}
+              exclusion={exclusion}
+              updateCriterion={updateCriterion}
+              addInclusion={addInclusion}
+              addExclusion={addExclusion}
+              handleSaveCriteria={handleSaveCriteria}
+              setStep={setStep}
+              loading={loading}
+              error={error}
+            />
+          )}
 
-        {step === 4 && (
-          <Step4Search
-            sourceQueries={sourceQueries}
-            comparison={comparison}
-            loading={loading}
-            isSearching={isSearching}
-            isComparing={isComparing}
-            handleGenerateQueries={handleGenerateQueries}
-            handleExecuteSearch={handleExecuteSearch}
-            handleCompareSearch={handleCompareSearch}
-            setStep={setStep}
-            error={error}
-          />
-        )}
+          {step === 4 && (
+            <Step4Search
+              sourceQueries={sourceQueries}
+              comparison={comparison}
+              loading={loading}
+              isSearching={isSearching}
+              isComparing={isComparing}
+              handleGenerateQueries={handleGenerateQueries}
+              handleExecuteSearch={handleExecuteSearch}
+              handleCompareSearch={handleCompareSearch}
+              setStep={setStep}
+              error={error}
+            />
+          )}
 
-        {step === 5 && (
-          <Step5Results
-            papers={papers}
-            isGeneratingGraph={isGeneratingGraph}
-            handleGenerateGraph={handleGenerateGraph}
-            setStep={setStep}
-            sanitizeText={sanitizeText}
-          />
-        )}
+          {step === 5 && (
+            <Step5Results
+              papers={papers}
+              isGeneratingGraph={isGeneratingGraph}
+              handleGenerateGraph={handleGenerateGraph}
+              setStep={setStep}
+              sanitizeText={sanitizeText}
+            />
+          )}
 
-        {step === 6 && (
-          <Step6Success
-            sessionId={sessionId}
-            synthesis={synthesis}
-            pdfUrl={pdfUrl}
-            setShowPdf={setShowPdf}
-            onEditReport={() => router.push(`/document/${sessionId}`)}
-          />
-        )}
-      </main>
+          {step === 6 && (
+            <Step6Success
+              sessionId={sessionId}
+              synthesis={synthesis}
+              pdfUrl={pdfUrl}
+              setShowPdf={setShowPdf}
+              onEditReport={() => router.push(`/document/${sessionId}`)}
+            />
+          )}
+        </main>
 
-      <PDFModal isOpen={showPdf} onClose={() => setShowPdf(false)} pdfUrl={pdfUrl || ""} title={topic} />
+        <PDFModal isOpen={showPdf} onClose={() => setShowPdf(false)} pdfUrl={pdfUrl || ""} title={topic} />
 
-      <LoadingOverlay
-        isVisible={loading || isSearching || isGeneratingGraph}
-        type={isSearching ? "searching" : isGeneratingGraph ? "graphing" : "generic"}
-        executionTime={executionTime}
-        statusMessage={statusMessage}
-        statusLogs={statusLogs}
-        loadingPhrase={loadingPhrases[loadingPhraseIndex]}
-      />
+        <LoadingOverlay
+          isVisible={loading || isSearching || isGeneratingGraph}
+          type={isSearching ? "searching" : isGeneratingGraph ? "graphing" : "generic"}
+          executionTime={executionTime}
+          statusMessage={statusMessage}
+          statusLogs={statusLogs}
+          loadingPhrase={loadingPhrases[loadingPhraseIndex]}
+        />
+      </div>
     </div>
   );
 }

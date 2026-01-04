@@ -20072,5 +20072,928 @@
       }
     ],
     "artifacts": []
+  },
+  "slr_76e58e9c": {
+    "protocol": {
+      "research_topic": "ley genius en el impacto financiero futuro ",
+      "research_title": "SLR: ley genius en el impacto financiero futuro ",
+      "research_questions": [],
+      "objectives": [],
+      "criteria": {
+        "inclusion": [
+          {
+            "id": "IC1",
+            "description": "Artículos publicados en los últimos 5 años (2021-2026)"
+          },
+          {
+            "id": "IC2",
+            "description": "Trabajos académicos de fuentes primarias"
+          }
+        ],
+        "exclusion": [
+          {
+            "id": "EC1",
+            "description": "Artículos previos a 2021"
+          },
+          {
+            "id": "EC2",
+            "description": "Literatura gris o no académica"
+          }
+        ]
+      },
+      "quality_criteria": {
+        "criteria": [
+          {
+            "id": "Q1",
+            "question": "Is the research objective clearly stated?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q2",
+            "question": "Is the methodology adequately described?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q3",
+            "question": "Are the results clearly presented?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q4",
+            "question": "Are limitations discussed?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q5",
+            "question": "Are conclusions supported by data?",
+            "max_score": 1,
+            "weight": 1.0
+          }
+        ],
+        "min_score_threshold": 0.6
+      },
+      "search_strategy": {
+        "primary_terms": [
+          "genius law",
+          "financial impact",
+          "future"
+        ],
+        "synonyms": {
+          "genius law": [
+            "genius economy",
+            "genius capitalism"
+          ],
+          "financial impact": [
+            "economic impact",
+            "financial effects"
+          ],
+          "future": [
+            "futuro",
+            "prospective"
+          ]
+        },
+        "boolean_query": "genius law AND financial impact AND future",
+        "source_queries": [
+          {
+            "source": "arxiv",
+            "query_string": "(ti:\"genius law\" OR abs:\"genius law\") AND (ti:\"financial impact\" OR abs:\"financial impact\")",
+            "explanation": "Se buscan artículos que aborden la ley del genio en relación con su impacto financiero futuro. Se consideran términos relacionados como innovación y emprendimiento, y se excluyen términos teóricos o modelos."
+          },
+          {
+            "source": "semantic_scholar",
+            "query_string": "\"genius law\" financial impact future",
+            "explanation": "Se buscan artículos que aborden la ley del genio en relación con su impacto financiero futuro. Se consideran términos relacionados como innovación y emprendimiento, y se excluyen términos teóricos o modelos."
+          }
+        ]
+      },
+      "active_sources": [
+        "arxiv",
+        "semantic_scholar"
+      ],
+      "date_range": [
+        2021,
+        2026
+      ],
+      "languages": [
+        "en",
+        "es"
+      ]
+    },
+    "papers": [
+      {
+        "id": "76b674fc",
+        "title": "Planes de Bienestar en la Fundación Para la Investigación el Desarrollo e Innovación i+ d+ i",
+        "url": "https://repositorio.cuc.edu.co/server/api/core/bitstreams/f64f33cb-5221-4e6b-a71f-a09d738ad4d1/content",
+        "abstract": "… Este trabajo de grado se enfoca en Genius Works, una empresa en proceso de creación … en la Ley 1258 para las sociedades SAS, a fin de aprobar estados financieros, decidir sobre la …",
+        "authors": [
+          "LG Escalante",
+          "OAM Munzo"
+        ],
+        "year": null,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full extracted content of Planes de Bienestar en la Fundación Para la Investigación el Desarrollo e Innovación i+ d+ i. Source: verified PDF.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ],
+          "db_file_id": 6
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "39043774",
+        "title": "Del Genius Loci a la Pachamama. Una revalorización del espíritu del lugar frente a neo-extractivismos en América Latina",
+        "url": "https://www.scielo.org.mx/scielo.php?pid=S1870-00632024000300407&script=sci_arttext",
+        "abstract": "… radicales en sus constituciones o leyes, sentando jurisprudencia … En este sentido, la articulación entre el Genius Loci y la … escenario ambiental, actual y futuro, volviendo la atención …",
+        "authors": [
+          "C Galimberti"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … radicales en sus constituciones o leyes, sentando jurisprudencia … En este sentido, la articulación entre el Genius Loci y la … escenario ambiental, actual y futuro, volviendo la atención …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "90145bf1",
+        "title": "El disputado terreno de la creatividad",
+        "url": "https://biblioteca-repositorio.clacso.edu.ar/bitstream/CLACSO/250722/1/Creatividad-en-conflicto.pdf?fbclid=IwZXh0bgNhZW0CMTAAAR3YPdJ-w-PHlMWE61h8s4Bs7FJU0lLNjF1FmxRuX9PPHX0vG1MZnYe3JNo_aem_v-yVSdmuKNEnSpdebrzSRQ#page=36",
+        "abstract": "… , combatidos por los que exigen leyes de propiedad intelectual … los productos creativos con leyes de propiedad intelectual y … un camino hacia un futuro menos extractivo, destructivo y …",
+        "authors": [
+          "G Yúdice"
+        ],
+        "year": null,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … , combatidos por los que exigen leyes de propiedad intelectual … los productos creativos con leyes de propiedad intelectual y … un camino hacia un futuro menos extractivo, destructivo y …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "e2e55c57",
+        "title": "Imaginación digital y catástrofe (super) inteligente",
+        "url": "https://monografias.editorial.upv.es/index.php/interd/article/download/683/410",
+        "abstract": "… It started back during the Cold War, when the think tanks were full of geniuses plotting … esposas del futuro. Estupendo. Es lo que sueñan en el Pentágono, la Ley marcial mundial. (…",
+        "authors": [
+          "JCP García"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full extracted content of Imaginación digital y catástrofe (super) inteligente. Source: verified PDF.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ],
+          "db_file_id": 7
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "6af66865",
+        "title": "Bonos catástrofe: un análisis del mercado y del activo",
+        "url": "https://riunet.upv.es/bitstreams/4c004f70-21ad-45b5-a187-7ac9753141bf/download",
+        "abstract": "… Finalmente, se plantea una visión a futuro: el impacto que tendrá el cambio climático y las … Finalmente, en el apartado 7 se cubre brevemente el futuro del sector y el impacto del …",
+        "authors": [
+          "NA Bermell Ferrer"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full extracted content of Bonos catástrofe: un análisis del mercado y del activo. Source: verified PDF.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ],
+          "db_file_id": 8
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "bd083db5",
+        "title": "Las Finanzas Descentralizadas (DeFi). Descubriendo un Sistema Financiero sin intermediarios",
+        "url": "https://www.researchgate.net/profile/Francisco-Garcia-113/publication/395580141_Las_Finanzas_Descentralizadas_DeFi_Descubriendo_un_Sistema_Financiero_sin_intermediarios/links/68cb1a1d9534473a6d4b3763/Las-Finanzas-Descentralizadas-DeFi-Descubriendo-un-Sistema-Financiero-sin-intermediarios.pdf",
+        "abstract": "… Francisco del Olmo García es coordinador y autor del libro colectivo Retos y futuro del … partes del mundo, destacando por su actualidad la Genius Act, que se presenta como la primera …",
+        "authors": [
+          "FR Traverso",
+          "F del Olmo García"
+        ],
+        "year": null,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … Francisco del Olmo García es coordinador y autor del libro colectivo Retos y futuro del … partes del mundo, destacando por su actualidad la Genius Act, que se presenta como la primera …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "5a2081cf",
+        "title": "Inteligencia artificial, riesgo y seguro",
+        "url": "https://revistas.javeriana.edu.co/index.php/iberoseguros/article/view/33791/25656",
+        "abstract": "… será y se sustanciará ese impacto y en qué se concretará a futuro. Un impacto que ya está siendo … en nuestros días salvo existencia de leyes ad hoc para algunos contratos nominados?…",
+        "authors": [
+          "ABV Copo"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … será y se sustanciará ese impacto y en qué se concretará a futuro. Un impacto que ya está siendo … en nuestros días salvo existencia de leyes ad hoc para algunos contratos nominados?…",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "844a52c2",
+        "title": "Capítulo 12. TRANSFORMANDO LA EDUCACIÓN UNIVERSITARIA: EL IMPACTO Y LOS DESAFIOS DE LA INTELIGENCIA ARTIFICIAL GENERATIVA EN LA …",
+        "url": "https://www.torrossa.com/gs/resourceProxy?an=5858265&publisher=FZ1825#page=153",
+        "abstract": "… profesional de nuestros futuros letrados. Esta investigación se centra en la parte de la oratoria, aunque en los procesos del alegato es fundamental su escritura. Este enfoque se …",
+        "authors": [
+          "ÁLG Esteban",
+          "AR Sánchez"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … profesional de nuestros futuros letrados. Esta investigación se centra en la parte de la oratoria, aunque en los procesos del alegato es fundamental su escritura. Este enfoque se …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "3e9cea62",
+        "title": "Proyecto de emprendimiento para la creación de una empresa prestadora de servicios tecnológicos de Web Scraping, Analítica de datos e inteligencia de negocios",
+        "url": "https://repository.udistrital.edu.co/items/f6c4f5b5-f3b8-4d23-95cc-4c953e075a25",
+        "abstract": "This document presents an innovative business model based on the automation of data collection, analysis, and Business Intelligence of electronic product prices from the online …",
+        "authors": [
+          "AC Carreño Rivera"
+        ],
+        "year": null,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: This document presents an innovative business model based on the automation of data collection, analysis, and Business Intelligence of electronic product prices from the online …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "7647566d",
+        "title": "La gestión de los intereses colectivos por las sociedades de capital: un análisis desde la perspectiva de la sostenibilidad",
+        "url": "https://todosonfinanzas.com/wp-content/uploads/Intereses-colectivos_sociedades-de-capital_ESG-2.pdf",
+        "abstract": "… Ley 11/2018 viene a identificar, aparentemente, ambas expresiones: «La divulgación de información no financiera … necesaria alguna referencia a su futuro y previsible impacto. Así, la …",
+        "authors": [
+          "M José"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full extracted content of La gestión de los intereses colectivos por las sociedades de capital: un análisis desde la perspectiva de la sostenibilidad. Source: verified PDF.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ],
+          "db_file_id": 9
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "54088384",
+        "title": "Socialismo democrático en el nuevo siglo: Opciones para América Latina",
+        "url": "https://books.google.com/books?hl=en&lr=&id=DuGbEAAAQBAJ&oi=fnd&pg=PA1996&dq=ley+genius+en+el+impacto+financiero+futuro+&ots=DldYCj2e96&sig=0kYA3Kq32s_XHs0L4Wi_Ki0FWgU",
+        "abstract": "… El futuro del socialismo está en su capacidad de adaptarse a la nueva era, implementar políticas que disminuyan las desigualdades; que fortalezcan una democracia más participativa; …",
+        "authors": [
+          "C Brundenius",
+          "S Bitar"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … El futuro del socialismo está en su capacidad de adaptarse a la nueva era, implementar políticas que disminuyan las desigualdades; que fortalezcan una democracia más participativa; …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "9146e46a",
+        "title": "Imaginación digital y catástrofe (super) inteligente.",
+        "url": "",
+        "abstract": "",
+        "authors": [
+          "JC Pérez-García"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: ",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "1ed8a1e2",
+        "title": "Los ERP y la Inteligencia Artificial: situación actual y futuro en la gestión empresarial",
+        "url": "https://uvadoc.uva.es/handle/10324/71105",
+        "abstract": "… Muchos son los artículos que pueden encontrarse hoy en día sobre el posible impacto que la IA tendrá en los trabajadores del futuro. Y no son pocos los que alertan de los peligros de …",
+        "authors": [
+          "Á Domínguez González"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … Muchos son los artículos que pueden encontrarse hoy en día sobre el posible impacto que la IA tendrá en los trabajadores del futuro. Y no son pocos los que alertan de los peligros de …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "0a75507e",
+        "title": "IMAGINACIÓN DIGITAL Y CATÁSTROFE (SUPER)",
+        "url": "https://books.google.com/books?hl=en&lr=&id=Sf40EQAAQBAJ&oi=fnd&pg=PA107&dq=ley+genius+en+el+impacto+financiero+futuro+&ots=UhAAaftkc7&sig=T52Q2y0w2iC56yUKTtjFOLlFSNA",
+        "abstract": "… It started back during the Cold War, when the think tanks were full of geniuses plotting … esposas del futuro. Estupendo. Es lo que sueñan en el Pentágono, la Ley marcial mundial.(…",
+        "authors": [
+          "PPJCP García"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … It started back during the Cold War, when the think tanks were full of geniuses plotting … esposas del futuro. Estupendo. Es lo que sueñan en el Pentágono, la Ley marcial mundial.(…",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "b11101b4",
+        "title": "Urbanismo judicial: jurisprudencia para la ciudad del futuro",
+        "url": "https://books.google.com/books?hl=en&lr=&id=cm89EQAAQBAJ&oi=fnd&pg=PT3&dq=ley+genius+en+el+impacto+financiero+futuro+&ots=N5gTxH8q4H&sig=e1BIIK0V79KF3t07L2elL4W4-4c",
+        "abstract": "… La arquitectura debe tener una relación con el genius loci de … la Ley de 1998, el Tribunal Supremo tuvo que enfrentarse con otra diferenciación esencial y con gran proyección de futuro…",
+        "authors": [
+          "RF Valverde"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … La arquitectura debe tener una relación con el genius loci de … la Ley de 1998, el Tribunal Supremo tuvo que enfrentarse con otra diferenciación esencial y con gran proyección de futuro…",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "36f3c660",
+        "title": "¿ Caballeros o Cocheros? Disciplina y cálculo del rendimiento laboral en los ferrocarriles europeos continentales y norteamericanos en el siglo XIX",
+        "url": "https://ruidera.uclm.es/bitstreams/199dff7f-2bfa-4fd1-b282-5c840e142e62/download",
+        "abstract": "… de la contemporaneidad social y su previsión del futuro. He aquí un actualísimo compendio de … Hay que profundizar en el “genius saeculi” y en el “Zeitgeist” de Herder y Hegel, en la “…",
+        "authors": [
+          "F Cobos Arteaga"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … de la contemporaneidad social y su previsión del futuro. He aquí un actualísimo compendio de … Hay que profundizar en el “genius saeculi” y en el “Zeitgeist” de Herder y Hegel, en la “…",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "08ab7580",
+        "title": "Factores determinantes de los rendimientos de las principales criptomonedas",
+        "url": "https://repositorio.esan.edu.pe/items/91dd7cdb-a8a6-489f-9b2c-d0b48c4a18b1",
+        "abstract": "… disruptiva en el sistema financiero, su desarrollo futuro estará condicionado en gran parte por … La implementación de la Ley GENIUS introduce un marco regulatorio más claro y sólido …",
+        "authors": [
+          "JLJ Fernandez Falero",
+          "LF Vidal Alkon"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … disruptiva en el sistema financiero, su desarrollo futuro estará condicionado en gran parte por … La implementación de la Ley GENIUS introduce un marco regulatorio más claro y sólido …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "a01f3fc4",
+        "title": "Diseño de un plan de mejoramiento del sistema de gestión documental del Colegio Gimnasio Pequeño Genio SAS",
+        "url": "https://repository.ucc.edu.co/entities/publication/376f37af-aa40-4492-9c1c-49fda147e424",
+        "abstract": "… system of the small genius school gymnasium. Likewise, the … una base sólida para el manejo futuro de la documentación, … , tal como lo indica la Ley General de Archivos, con el fin de …",
+        "authors": [
+          "S Palacio Avila"
+        ],
+        "year": null,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … system of the small genius school gymnasium. Likewise, the … una base sólida para el manejo futuro de la documentación, … , tal como lo indica la Ley General de Archivos, con el fin de …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "9826b20e",
+        "title": "LA INDUSTRIA DEL LIDERAZGO",
+        "url": "https://www.debatesiesa.com/debatesweb/wp-content/uploads/2024/08/La-industria-del-liderazgo-Debates-IESA-XXVIII-3-jul-sep-2023.pdf",
+        "abstract": "… Al equipar a los futuros gerentes con las habilidades y el conocimiento … ya reducir la incertidum bre sobre su comportamiento futuro. Lo más importante de todo este proceso es que el …",
+        "authors": [
+          "DE DE QUE LOS PROGRAMAS",
+          "PB LÍDERES"
+        ],
+        "year": null,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full extracted content of LA INDUSTRIA DEL LIDERAZGO. Source: verified PDF.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ],
+          "db_file_id": 10
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "d478330a",
+        "title": "Análisis económico de las medidas cautelares en la ley de propiedad industrial",
+        "url": "https://repositorio.uchile.cl/handle/2250/183388",
+        "abstract": "… de Propiedad Industrial mediante la publicación de la Ley N 21.355, la cual establece … Nada en la Ley de Patentes indica que el Congreso pretendiera tal salida. Por el contrario, la Ley …",
+        "authors": [
+          "JI Jara Videla",
+          "GJ Muñoz Díaz"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … de Propiedad Industrial mediante la publicación de la Ley N 21.355, la cual establece … Nada en la Ley de Patentes indica que el Congreso pretendiera tal salida. Por el contrario, la Ley …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "9464581c",
+        "title": "Way of life: A future research agenda for how worldviews impact financial attitudes and behaviors",
+        "url": "https://www.semanticscholar.org/paper/Way-of-life%3A-A-future-research-agenda-for-how-and-Enete-McDowell/d196fe3eb0d22bfb501cc58df7a23675e8656b57",
+        "abstract": "",
+        "authors": [
+          "Shane Enete",
+          "Sean McDowell"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: ",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "e43547ed",
+        "title": "EXPLORING THE IMPACT OF ARTIFICIAL INTELLIGENCE ON FINANCIAL ACCOUNTING: OPPORTUNITIES, CHALLENGES, AND FUTURE DIRECTIONS",
+        "url": "https://www.semanticscholar.org/paper/EXPLORING-THE-IMPACT-OF-ARTIFICIAL-INTELLIGENCE-ON-Gatea/c140b96fa95f5da3b6f7b81697de6e6f88c13361",
+        "abstract": "The results revealed beneficiaries prefer to use Artificial Intelligence to get new ideas for tasks or to help them with \"plans\" for their projects, and most current educational curricula differ from technological developments.\nExpand",
+        "authors": [
+          "Alikhalaf Gatea"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: The results revealed beneficiaries prefer to use Artificial Intelligence to get new ideas for tasks or to help them with \"plans\" for their projects, and most current educational curricula differ from technological developments.\nExpand",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "f6433fbc",
+        "title": "Unveiling Cryptocurrency Impact on Financial Markets and Traditional Banking Systems: Lessons for Sustainable Blockchain and Interdisciplinary Collaborations",
+        "url": "https://www.semanticscholar.org/paper/Unveiling-Cryptocurrency-Impact-on-Financial-and-Kayani-Hasan/c3864f61aec6a5cb4d116dbf1c4262a3dee6138c",
+        "abstract": "This research digs into how cryptocurrencies have revolutionized the banking and finance sectors and sheds light on the forces that are altering the structures of the world’s financial markets, conventional banking structures, and regulatory frameworks.\nExpand",
+        "authors": [
+          "U. Kayani",
+          "Fakhrul Hasan"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: This research digs into how cryptocurrencies have revolutionized the banking and finance sectors and sheds light on the forces that are altering the structures of the world’s financial markets, conventional banking structures, and regulatory frameworks.\nExpand",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "5655000d",
+        "title": "Cryptocurrencies as a new form of money: prospects for use and impact on the financial system in the future",
+        "url": "https://www.semanticscholar.org/paper/Cryptocurrencies-as-a-new-form-of-money%3A-prospects/ee8835615bf42803cc94ced7f2314d7cf61fd1cf",
+        "abstract": "",
+        "authors": [],
+        "year": 2023,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: ",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "7544d38d",
+        "title": "LEVERAGING ARTIFICIAL INTELLIGENCE (AI) IN PUBLIC SECTOR FINANCIAL RISK MANAGEMENT: INNOVATIONS, CHALLENGES, AND FUTURE DIRECTIONS",
+        "url": "https://www.semanticscholar.org/paper/LEVERAGING-ARTIFICIAL-INTELLIGENCE-(AI)-IN-PUBLIC-Bouchetara-Zerouti/9d50377c11db95a5b1a3b23eaf9563860ec25e83",
+        "abstract": "The application of predictive models for identifying various financial risks, including credit, market, liquidity, and operational risks, are explored, and how AI algorithms can optimize decision-making processes through scenario analysis, resource allocation, and policy impact analysis are explored.\nExpand",
+        "authors": [
+          "Mehdi Bouchetara",
+          "Messaoud Zerouti",
+          "Anaïs Radja Zouambi"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: The application of predictive models for identifying various financial risks, including credit, market, liquidity, and operational risks, are explored, and how AI algorithms can optimize decision-making processes through scenario analysis, resource allocation, and policy impact analysis are explored.\nExpand",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "8716a58b",
+        "title": "Impact of financial inclusion on economic growth: review of existing literature and directions for future research",
+        "url": "https://www.semanticscholar.org/paper/Impact-of-financial-inclusion-on%C2%A0economic-growth%3A-Ozili-Ademiju/f2d6e71af96060f74ecda560b492c1737e29e8bf",
+        "abstract": "",
+        "authors": [
+          "Peterson K. Ozili",
+          "Adekemi Ademiju",
+          "Semia Rachid"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: ",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "988d3380",
+        "title": "Youth, money, and behavior: the impact of financial literacy programs",
+        "url": "https://www.semanticscholar.org/paper/Youth%2C-money%2C-and-behavior%3A-the-impact-of-financial-Mancone-Tosti/921924771c56803bdd5d93a2aefd8b299ff7e5da",
+        "abstract": "",
+        "authors": [
+          "Stefania Mancone",
+          "Beatrice Tosti",
+          "Stefano Corrado",
+          "Giuseppe Spica",
+          "Alessandra Zanon",
+          "Pierluigi Diotaiuti"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: ",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "00da38e3",
+        "title": "Financial Impact of COVID-19 Pandemic on Endodontic Clinics in Egypt: A Questionnaire-Based Report",
+        "url": "https://www.semanticscholar.org/paper/Financial-Impact-of-COVID-19-Pandemic-on-Endodontic-Hassan-Saber/9b170f9a3ab7d5a068e9855b0ee6553245a29678",
+        "abstract": "COVID-19 has negatively affected most endodontists financially and significantly affected their practices' strategies and led to a decrease in the number of referred cases forendodontic treatment.\nExpand",
+        "authors": [
+          "Reham Hassan",
+          "S. Saber",
+          "T. Elsewify"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: COVID-19 has negatively affected most endodontists financially and significantly affected their practices' strategies and led to a decrease in the number of referred cases forendodontic treatment.\nExpand",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "12be2f71",
+        "title": "Big data analytics in the financial services industry: Trends, challenges, and future prospects: A review",
+        "url": "https://www.semanticscholar.org/paper/Big-data-analytics-in-the-financial-services-and-A-Aderemi-Olutimehin/669dffad457b239f7a5d223fd93fd45f258beded",
+        "abstract": "It is concluded that while big data analytics offers substantial opportunities for the financial services industry, realizing its full potential requires addressing existing challenges through strategic investments in technology, human capital, and data governance.\nExpand",
+        "authors": [
+          "Samuel Aderemi",
+          "David Olanrewaju Olutimehin",
+          "Uchenna Innocent Nnaomah",
+          "Omamode Henry Orieno",
+          "Tolulope Esther Edunjobi",
+          "Sodiq O. Babatunde"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: It is concluded that while big data analytics offers substantial opportunities for the financial services industry, realizing its full potential requires addressing existing challenges through strategic investments in technology, human capital, and data governance.\nExpand",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "95ea8b19",
+        "title": "Islamic Finance in the Era of Financial Technology: A Bibliometric Review of Future Trends",
+        "url": "https://www.semanticscholar.org/paper/Islamic-Finance-in-the-Era-of-Financial-Technology%3A-Qudah-Malahim/d891c8b29826cd955e24aa5c662cdee6e50bce0f",
+        "abstract": "This research enables us to propose future research paths that may be useful in reflecting on the significant impact that technology will have on the growth of Islamic finance and financial technology.\nExpand",
+        "authors": [
+          "H. Qudah",
+          "S. Malahim",
+          "R. Airout",
+          "M. Alomari",
+          "Aiman Mahmoud Abu Hamour",
+          "M. Alqudah"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: This research enables us to propose future research paths that may be useful in reflecting on the significant impact that technology will have on the growth of Islamic finance and financial technology.\nExpand",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      }
+    ],
+    "prisma": {
+      "identification": {
+        "name": "Identification",
+        "count": 30,
+        "papers": [
+          "76b674fc",
+          "39043774",
+          "90145bf1",
+          "e2e55c57",
+          "6af66865",
+          "bd083db5",
+          "5a2081cf",
+          "844a52c2",
+          "3e9cea62",
+          "7647566d",
+          "54088384",
+          "9146e46a",
+          "1ed8a1e2",
+          "0a75507e",
+          "b11101b4",
+          "36f3c660",
+          "08ab7580",
+          "a01f3fc4",
+          "9826b20e",
+          "d478330a",
+          "9464581c",
+          "e43547ed",
+          "f6433fbc",
+          "5655000d",
+          "7544d38d",
+          "8716a58b",
+          "988d3380",
+          "00da38e3",
+          "12be2f71",
+          "95ea8b19"
+        ]
+      },
+      "duplicates_removed": {
+        "name": "Duplicates Removed",
+        "count": 0,
+        "papers": []
+      },
+      "screening": {
+        "name": "Screening",
+        "count": 0,
+        "papers": []
+      },
+      "excluded_screening": {
+        "name": "Excluded (Screening)",
+        "count": 0,
+        "papers": []
+      },
+      "eligibility": {
+        "name": "Eligibility",
+        "count": 0,
+        "papers": []
+      },
+      "excluded_eligibility": {
+        "name": "Excluded (Eligibility)",
+        "count": 0,
+        "papers": []
+      },
+      "included": {
+        "name": "Included",
+        "count": 0,
+        "papers": []
+      }
+    },
+    "step": "graph_completed",
+    "logs": [
+      "Sesión iniciada.",
+      "Protocolo de investigación creado.",
+      "Iniciando flujo de trabajo con LangGraph (v3)...",
+      "Ejecutando agentes: Screener -> Parser -> Graphiti -> Writer...",
+      "Procesamiento completado y reporte generado."
+    ],
+    "progress": 100,
+    "result_synthesis": "",
+    "documents": [
+      {
+        "id": "draft_md_graph_slr_76e58e9c",
+        "type": "markdown",
+        "title": "Draft Report - A Systematic Literature Review on Ley Genius: Unveiling its Prospective Financial Impact",
+        "path": "outputs\\graph_slr_76e58e9c\\draft_report.md",
+        "created_at": "2026-01-02T14:45:41.257253",
+        "metadata": {}
+      },
+      {
+        "id": "pdf_graph_slr_76e58e9c",
+        "type": "pdf",
+        "title": "Final Report - A Systematic Literature Review on Ley Genius: Unveiling its Prospective Financial Impact",
+        "path": "C:\\Users\\gamur\\OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE\\SciMind\\SciMind\\outputs\\graph_slr_76e58e9c\\final_report.pdf",
+        "created_at": "2026-01-02T14:45:41.257253",
+        "metadata": {}
+      }
+    ],
+    "artifacts": []
   }
 }

@@ -31,7 +31,7 @@ export default function Step6Success({
                 </p>
             </div>
 
-            <div className="bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-8 space-y-6">
+            <div className="glass rounded-2xl p-8 space-y-6">
                 <div className="space-y-2">
                     <h3 className="text-lg font-semibold text-white">Siguiente Paso:</h3>
                     <p className="text-slate-400 text-sm">
