@@ -1,7 +1,11 @@
 import re
 from typing import List, Optional
 from bs4 import BeautifulSoup
-from markdownify import markdownify as mdify
+try:
+    from markdownify import markdownify as mdify
+    MARKDOWNIFY_AVAILABLE = True
+except ImportError:
+    MARKDOWNIFY_AVAILABLE = False
 
 
 def chunk_markdown_by_headers(markdown: str) -> List[str]:
@@ -35,7 +39,8 @@ def html_to_markdown(html: str) -> str:
     - Parse with BeautifulSoup
     - Remove script/style/nav/header/footer/aside elements
     - Prefer the <article> element if present, else <main> or <body>
-    - Convert the resulting HTML fragment to Markdown using markdownify
+    - Convert the resulting HTML fragment to Markdown using markdownify (if available)
+      or simple text extraction (fallback).
     """
     if not html:
         return ""
@@ -60,9 +65,6 @@ def html_to_markdown(html: str) -> str:
         for tag in main.find_all(["script", "style", "nav", "header", "footer", "aside"]):
             tag.decompose()
 
-        # 3. Preserve all content/formatting tags, do not filter badges, images, links, lists, code, etc.
-        #    Do not use noisy_re filter.
-
         # 4. Clean attributes: preserve src, alt, title, href, class for img and a tags
         for el in main.find_all(True):
             if el.name == "img":
@@ -74,13 +76,18 @@ def html_to_markdown(html: str) -> str:
             for attr in list(el.attrs.keys()):
                 if attr not in allowed:
                     del el.attrs[attr]
-
-        fragment = main.decode_contents() if main else html
-        md = mdify(fragment, heading_style="ATX")
-        md = re.sub(r"\n{3,}", "\n\n", md)
-        # Remove any remaining HTML tags (embedded HTML) from the Markdown output
-        md = re.sub(r'<[^>]+>', '', md)
-        return md.strip()
+        
+        if MARKDOWNIFY_AVAILABLE:
+            fragment = main.decode_contents() if main else html
+            md = mdify(fragment, heading_style="ATX")
+            md = re.sub(r"\n{3,}", "\n\n", md)
+            # Remove any remaining HTML tags (embedded HTML) from the Markdown output
+            md = re.sub(r'<[^>]+>', '', md)
+            return md.strip()
+        else:
+            # Fallback for missing markdownify
+            return main.get_text(separator="\n\n", strip=True)
+            
     except Exception:
         text = re.sub(r"<[^>]+>", "", html)
         return text

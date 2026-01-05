@@ -75,6 +75,24 @@ export default function SettingsPage() {
                                     <div className="absolute right-1 top-1 w-4 h-4 bg-white rounded-full" />
                                 </div>
                             </div>
+                            <div className="flex items-center justify-between">
+                                <div>
+                                    <p className="text-white font-medium">Scopus</p>
+                                    <p className="text-xs text-slate-500">Base de datos bibliográfica de alto impacto</p>
+                                </div>
+                                <div className="w-12 h-6 bg-cyan-500 rounded-full relative cursor-pointer">
+                                    <div className="absolute right-1 top-1 w-4 h-4 bg-white rounded-full" />
+                                </div>
+                            </div>
+                            <div className="flex items-center justify-between">
+                                <div>
+                                    <p className="text-white font-medium">Búsqueda Personalizada</p>
+                                    <p className="text-xs text-slate-500">Crawling avanzado con Scraper Supremo</p>
+                                </div>
+                                <div className="w-12 h-6 bg-slate-700 rounded-full relative cursor-pointer">
+                                    <div className="absolute left-1 top-1 w-4 h-4 bg-white/50 rounded-full" />
+                                </div>
+                            </div>
                         </div>
                     </div>
 

@@ -77,33 +77,44 @@ async def graph_node(state: Dict[str, Any]) -> Dict[str, Any]:
         return {"current_step": "write", "timings": timings}
     
     session_id = session_id or f"research_{uuid.uuid4().hex[:8]}"
-    logger.info(f"Processing {len(approved_papers)} papers (Session: {session_id})")
+    logger.info(f"Processing {len(approved_papers)} papers in PARALLEL (Session: {session_id})")
     
     try:
         if logfire:
             with logfire.span("workflow.phase", phase=phase, session_id=session_id):
-                # 1. Initialize DB infrastructure
                 graph_repo.create_fulltext_index()
 
-                # 2. Process each paper (via Service)
-                success_count = 0
-                for i, paper in enumerate(approved_papers, 1):
-                    if await graph_service.process_paper(paper, session_id):
-                        success_count += 1
+                # Parallel Processing with Semaphore
+                # "10 threads" effectively - sliding window of 10 concurrent requests
+                semaphore = asyncio.Semaphore(10)
 
-                # 3. Finalize session analysis
+                async def process_single_paper(p):
+                    async with semaphore:
+                        return await graph_service.process_paper(p, session_id)
+
+                tasks = [process_single_paper(paper) for paper in approved_papers]
+                results = await asyncio.gather(*tasks, return_exceptions=True)
+                
+                # Count successes (True results)
+                success_count = sum(1 for r in results if r is True)
+
+                # Finalize
                 await graph_service.finalize_session(session_id)
         else:
-            # 1. Initialize DB infrastructure
             graph_repo.create_fulltext_index()
+            
+            # Parallel Processing with Semaphore
+            semaphore = asyncio.Semaphore(10) 
 
-            # 2. Process each paper (via Service)
-            success_count = 0
-            for i, paper in enumerate(approved_papers, 1):
-                if await graph_service.process_paper(paper, session_id):
-                    success_count += 1
+            async def process_single_paper(p):
+                async with semaphore:
+                    return await graph_service.process_paper(p, session_id)
 
-            # 3. Finalize session analysis
+            tasks = [process_single_paper(paper) for paper in approved_papers]
+            results = await asyncio.gather(*tasks, return_exceptions=True)
+            
+            success_count = sum(1 for r in results if r is True)
+
             await graph_service.finalize_session(session_id)
         
         logger.info(f"Knowledge Graph Complete: {success_count}/{len(approved_papers)} papers indexed")
@@ -130,7 +141,7 @@ async def graph_node(state: Dict[str, Any]) -> Dict[str, Any]:
             "graph_session_id": session_id,
             "current_step": "write",
             "reasoning_traces": reasoning_traces + [
-                f"Graph Agent: Added {success_count}/{len(approved_papers)} papers to knowledge graph"
+                f"Graph Agent: Added {success_count}/{len(approved_papers)} papers to knowledge graph (Parallel x10)"
             ],
             "timings": timings
         }

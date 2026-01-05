@@ -123,3 +123,23 @@ WARNING:tensorflow:From C:\Users\gamur\AppData\Local\Packages\PythonSoftwareFoun
     - [x] Integrar servicio de búsqueda vectorial (`/v1/retrieve`) en la interfaz de usuario.
     - [x] Crear componente `ResearchAssistant` para búsqueda semántica desde el editor en vivo.
     - [x] Permitir inserción directa de fragmentos recuperados en el editor Markdown.
+
+## Sprint 14: UI Header & Navigation Overhaul (Completed - 2026-01-05)
+- [x] **Header & Navigation**:
+    - [x] Rediseñar el header para ser minimalista y con efecto glassmorphism.
+    - [x] Implementar barra de progreso interactiva (6 segmentos clickeables) en el header.
+    - [x] Transformar el GlassDock (hamburger) en un **punto neón minimalista** cuando está colapsado.
+    - [x] Sincronizar alineación visual entre el punto neón, el logo y el header global.
+- [x] **Documentation & Usability**:
+    - [x] Crear un **Centro de Documentación** modal ultra-moderno con pestañas (Workflow, Tips, FAQ).
+    - [x] Implementar sistema de notificaciones **Premium Toasts** para feedback informativo y de errores.
+    - [x] Optimizar la legibilidad global incrementando los tamaños de fuente base y mejorando el contraste.
+- [x] **Functional Routing**:
+    - [x] Crear página de listado de sesiones active (`/slrs`) conectada a la API.
+    - [x] Implementar página de configuración (`/settings`) para gestión de API y fuentes de búsqueda.
+
+## Sprint 15: Performance Optimization (Current)
+- [x] **Parallel Graph Generation**:
+    - [x] Refactor `agents/graph_agent.py` to use `asyncio.gather` for parallel paper processing.
+    - [x] Implement `asyncio.Semaphore` to manage concurrency limits for external APIs (NIM).
+    - [x] Optimize `WriterService` context gathering to run in parallel with graph finalization if possible.

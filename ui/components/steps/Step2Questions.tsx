@@ -11,6 +11,7 @@ interface Step2QuestionsProps {
     handleImproveQuestions: () => void;
     loading: boolean;
     error: string | null;
+    removeQuestion: (i: number) => void;
 }
 
 export default function Step2Questions({
@@ -19,6 +20,7 @@ export default function Step2Questions({
     setStep,
     addQuestion,
     updateQuestion,
+    removeQuestion,
     handleImproveQuestions,
     loading,
     error,
@@ -52,25 +54,36 @@ export default function Step2Questions({
                         </button>
                     </div>
 
-                    {questions.map((q, i) => (
-                        <div key={i} className="flex gap-2">
-                            <div className="flex-1 relative">
-                                <span className="absolute left-3 top-1/2 -translate-y-1/2 text-slate-500 text-sm">RQ{i + 1}:</span>
-                                <input
-                                    type="text"
-                                    value={q}
-                                    onChange={(e) => updateQuestion(i, e.target.value)}
-                                    className="w-full pl-14 pr-4 py-3 bg-white/5 border border-white/10 rounded-xl text-white placeholder:text-slate-500 focus:outline-none focus:ring-2 focus:ring-cyan-500/50 focus:border-blue-500/50 transition-all"
-                                />
+                    <div className="space-y-3">
+                        {questions.map((q, i) => (
+                            <div key={i} className="flex gap-2 group">
+                                <div className="flex-1 relative">
+                                    <span className="absolute left-3 top-1/2 -translate-y-1/2 text-slate-500 text-sm">RQ{i + 1}:</span>
+                                    <input
+                                        type="text"
+                                        value={q}
+                                        onChange={(e) => updateQuestion(i, e.target.value)}
+                                        className="w-full pl-14 pr-4 py-3 bg-white/5 border border-white/10 rounded-xl text-white placeholder:text-slate-500 focus:outline-none focus:ring-2 focus:ring-cyan-500/50 focus:border-blue-500/50 transition-all"
+                                    />
+                                </div>
+                                <button
+                                    onClick={() => removeQuestion(i)}
+                                    disabled={questions.length <= 1}
+                                    className="px-4 text-slate-400 hover:text-red-400 hover:bg-red-500/10 rounded-xl transition-all disabled:opacity-30 disabled:hover:bg-transparent disabled:hover:text-slate-400"
+                                    title="Eliminar pregunta"
+                                >
+                                    ✕
+                                </button>
                             </div>
-                            <button
-                                onClick={addQuestion}
-                                className="px-3 py-3 text-cyan-400 hover:bg-cyan-500/10 rounded-xl transition-colors"
-                            >
-                                +
-                            </button>
-                        </div>
-                    ))}
+                        ))}
+                    </div>
+
+                    <button
+                        onClick={addQuestion}
+                        className="w-full py-3 border-2 border-dashed border-white/10 rounded-xl text-slate-400 hover:border-cyan-500/50 hover:text-cyan-400 hover:bg-cyan-500/5 transition-all text-sm font-medium flex items-center justify-center gap-2"
+                    >
+                        <span>+</span> Añadir otra pregunta
+                    </button>
                 </div>
 
                 {error && <div className="p-4 bg-red-500/10 border border-red-500/30 rounded-xl text-red-400 text-sm">{error}</div>}

@@ -9,70 +9,82 @@ TOOLS_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), "../../../to
 if TOOLS_DIR not in sys.path:
     sys.path.append(TOOLS_DIR)
 
-from scrapper_supremo.manager import ScraperManager
+# Correct imports based on tools/scrapper_supremo/fetcher.py and manager.py
+from scrapper_supremo.fetcher import Fetcher
+from scrapper_supremo.parser import html_to_markdown
+
+try:
+    from crawl4ai import CrawlerRunConfig, CacheMode
+    CRAWL4AI_AVAILABLE = True
+except ImportError:
+    CrawlerRunConfig = None
+    CacheMode = None
+    CRAWL4AI_AVAILABLE = False
 
 logger = logging.getLogger("scimind.services.scrapers.custom")
 
 class CustomScraperService:
     def __init__(self):
-        self.manager = ScraperManager(max_concurrent=1, http_only=False)
+        # We don't need a persistent manager if we just run single fetches here
+        pass
 
     async def scrape_url(self, url: str) -> Dict[str, Any]:
         """
-        Scrapes a single URL and returns structured data compliant with the Paper schema.
+        Scrapes a single URL using the 'Scrapper Supremo' Fetcher (crawl4ai)
+        and returns structured data compliant with the Paper schema.
         """
-        logger.info(f"Scraping custom URL: {url}")
+        logger.info(f"Scraping custom URL with Scrapper Supremo: {url}")
+        
         try:
-            # We use the manager's internal logic, but since run_single is a top-level runner, 
-            # we might want to access the fetcher/parser directly or use the manager's method.
-            # run_single saves to disk. We might want the data directly.
-            # Let's verify ScraperManager.run_single implementation.
-            # It calls self.process_url(url).
-            
-            # For simplicity, we'll assume we can use the manager to get valid content 
-            # or we simulate the flow. 
-            # Actually, ScraperManager writes to storage. We might want to intercept it 
-            # or just read the fetcher result.
-            
-            # Let's instantiate fetcher/parser directly for "in-memory" return if possible,
-            # or just use the manager and read the output if needed.
-            # However, looking at run_cli, it runs and saves.
-            
-            # Let's try to use the fetcher directly for immediate results.
-            from scrapper_supremo.fetcher import Fetcher
-            from scrapper_supremo.parser import ContentParser
-            
-            fetcher = Fetcher(headless=True)
-            raw_html, status = await fetcher.fetch(url)
-            await fetcher.close()
-            
-            if status != 200 or not raw_html:
-                raise Exception(f"Failed to fetch {url} (Status: {status})")
+            # Use Fetcher with context manager
+            # Use Fetcher with context manager
+            async with Fetcher(http_only=(not CRAWL4AI_AVAILABLE)) as fetcher:
+                if CRAWL4AI_AVAILABLE:
+                    run_config = CrawlerRunConfig(cache_mode=CacheMode.BYPASS)
+                else:
+                    run_config = None
+                    
+                res = await fetcher.arun(url=url, config=run_config)
+                
+                if not res.success:
+                    raise Exception(f"Failed to fetch {url}: {res.error_message}")
 
-            # Parse
-            parser = ContentParser()
-            data = parser.parse(raw_html, url)
-            
-            # Map to Paper Schema
-            paper_data = {
-                "id": str(abs(hash(url))),
-                "title": data.get("title") or "Untitled Web Resource",
-                "abstract": data.get("main_content")[:500] + "..." if data.get("main_content") else "No abstract available.",
-                "url": url,
-                "source": "Custom URL",
-                "year": 2024, # Default/Current
-                "authors": ["Web Scraper"],
-                "status": "pending",
-                "manually_added": True
-            }
-            return paper_data
+                # Get content (markdown preferred, fallback to HTML converted)
+                content_md = res.markdown or ""
+                if not content_md and res.html:
+                    content_md = html_to_markdown(res.html)
+
+                # Basic extraction (Title/Abstract simulation from content)
+                # Ideally, we would use an LLM or specific parser here.
+                # For now, we extract the first few lines as title/abstract
+                lines = [l for l in content_md.split('\n') if l.strip()]
+                title = lines[0].replace('#', '').strip() if lines else "Untitled Web Resource"
+                abstract = "\n".join(lines[1:10]) if len(lines) > 1 else "No content available."
+                
+                # Cleanup title/abstract
+                if len(title) > 200: title = title[:200] + "..."
+                if len(abstract) > 2000: abstract = abstract[:2000] + "..."
+
+                paper_data = {
+                    "id": str(abs(hash(url))),
+                    "title": title or "Untitled Web Resource",
+                    "abstract": abstract,
+                    "url": url,
+                    "source": "Custom Scraper",
+                    "year": 2024, # Default/Current
+                    "authors": ["Web Scraper"],
+                    "status": "pending",
+                    "manually_added": True,
+                    "full_text": content_md # Store full text for RAG/Analysis
+                }
+                
+                return paper_data
 
         except Exception as e:
             logger.error(f"Error scraping {url}: {e}")
             raise e
 
     def close(self):
-        # Clean up if needed
         pass
 
 custom_scraper = CustomScraperService()

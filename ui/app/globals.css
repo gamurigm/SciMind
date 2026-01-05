@@ -1,8 +1,6 @@
 @import "tailwindcss";
 
 :root {
-  font-size: 112.5%;
-  /* Increase base font size to ~18px for larger text universally */
   --background: #020617;
   --foreground: #f8fafc;
 }

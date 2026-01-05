@@ -38,41 +38,60 @@ class PDFService:
 
     def _download_from_scihub(self, identifier: str) -> Optional[bytes]:
         """Attempt to download from Sci-Hub using DOI or URL."""
-        headers = {"User-Agent": random.choice(USER_AGENTS)}
+        headers = {
+            "User-Agent": random.choice(USER_AGENTS),
+            "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8",
+            "Accept-Language": "en-US,en;q=0.5",
+            "Connection": "keep-alive",
+            "Upgrade-Insecure-Requests": "1",
+            "Sec-Fetch-Dest": "document",
+            "Sec-Fetch-Mode": "navigate",
+            "Sec-Fetch-Site": "none",
+            "Sec-Fetch-User": "?1",
+            "Cache-Control": "max-age=0",
+        }
         
         for domain in SCIHUB_DOMAINS:
             try:
                 target_url = f"{domain}/{identifier}"
-                logger.info(f"Trying Sci-Hub: {target_url}")
+                logger.info(f"Trying Sci-Hub Fallback: {target_url}")
                 
                 # Get the Sci-Hub page
-                resp = requests.get(target_url, headers=headers, timeout=15, verify=False)
-                if resp.status_code != 200: continue
+                resp = requests.get(target_url, headers=headers, timeout=20, verify=False)
+                if resp.status_code != 200: 
+                    logger.warning(f"Sci-Hub {domain} returned status {resp.status_code}")
+                    continue
                 
                 # Parse for the PDF link (usually in an iframe or embed)
                 soup = BeautifulSoup(resp.content, "html.parser")
+                pdf_url = None
                 
-                # Strategy 1: Look for #pdf iframe
-                iframe = soup.find("iframe", {"id": "pdf"})
-                pdf_url = iframe.get("src") if iframe else None
+                # Strategy 1: Look for #pdf iframe or embed
+                iframe = soup.find("iframe", {"id": "pdf"}) or soup.find("embed", {"id": "pdf"}) or soup.find("embed", {"base": True})
+                if iframe: pdf_url = iframe.get("src")
                 
-                # Strategy 2: Look for embed
+                # Strategy 2: Look for button/link with onclick
                 if not pdf_url:
-                    embed = soup.find("embed", {"type": "application/pdf"})
-                    pdf_url = embed.get("src") if embed else None
-                    
-                # Strategy 3: Look for button with onclick
-                if not pdf_url:
-                    # Sometimes it's a button "save"
-                    buttons = soup.find_all("button")
-                    for btn in buttons:
-                        if "location.href" in str(btn.get("onclick", "")):
-                            # Extract URL from onclick string
+                    # Check buttons and a tags
+                    elements = soup.find_all(["button", "a"])
+                    for el in elements:
+                        onclick = str(el.get("onclick", ""))
+                        if "location.href" in onclick:
                             import re
-                            match = re.search(r"location\.href='([^']+)'", btn["onclick"])
+                            match = re.search(r"location\.href='([^']+)'", onclick)
                             if match:
                                 pdf_url = match.group(1)
                                 break
+                                
+                # Strategy 3: Look for direct link in "save" button
+                if not pdf_url:
+                    save_btn = soup.find("div", {"id": "buttons"})
+                    if save_btn:
+                        link = save_btn.find("a", href=True)
+                        if link: 
+                            val = link["href"]
+                            if val.lower().endswith(".pdf") or "download=true" in val:
+                                pdf_url = val
 
                 if pdf_url:
                     # Handle relative URLs
@@ -80,16 +99,28 @@ class PDFService:
                         pdf_url = "https:" + pdf_url
                     elif pdf_url.startswith("/"):
                         pdf_url = domain + pdf_url
+                    elif not pdf_url.startswith("http"):
+                        # Sometimes it's just the path without leading slash
+                        pdf_url = f"{domain}/{pdf_url}"
                         
                     logger.info(f"Found PDF URL on Sci-Hub: {pdf_url}")
+                    # Recursively headers for the PDF request
                     pdf_resp = requests.get(pdf_url, headers=headers, timeout=30, verify=False)
-                    if pdf_resp.status_code == 200 and self._validate_pdf(pdf_resp.content):
-                        return pdf_resp.content
+                    if pdf_resp.status_code == 200:
+                         # Validate PDF magic numbers
+                        if self._validate_pdf(pdf_resp.content):
+                            logger.info(f"Successfully downloaded PDF from Sci-Hub: {len(pdf_resp.content)} bytes")
+                            return pdf_resp.content
+                        else:
+                            logger.warning("Downloaded content from Sci-Hub was not a valid PDF")
+                    else:
+                        logger.warning(f"Failed to fetch actual PDF from {pdf_url}: {pdf_resp.status_code}")
                         
             except Exception as e:
                 logger.warning(f"Sci-Hub attempt failed for {domain}: {e}")
                 continue
                 
+        logger.error(f"Failed to download from any Sci-Hub mirror: {identifier}")
         return None
 
     async def process_paper(self, session_id: str, paper_data: dict) -> Tuple[str, dict]:

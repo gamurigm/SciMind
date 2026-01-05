@@ -195,6 +195,13 @@ class WriterService:
         md_content = f"# {title}\n\n"
         md_content += f"**Abstract**\n\n{draft.get('Abstract')}\n\n"
         md_content += f"## Introduction\n\n{draft.get('Introduction')}\n\n"
+        
+        # Explicitly List Research Questions in Markdown
+        md_content += f"## Research Questions\n\nThe following research questions guided this systematic review:\n\n"
+        for i, rq in enumerate(research_questions):
+            md_content += f"{i+1}. {rq}\n"
+        md_content += "\n"
+
         md_content += f"## Methodology\n\n{draft.get('Methodology')}\n\n"
         
         # PRISMA (Mermaid) - Note: LaTeX compiler won't render mermaid, but we can try to use the TikZ one if we want consistency
@@ -212,6 +219,10 @@ class WriterService:
         md_content += f"{draft.get('Statistical Analysis')}\n\n"
         
         md_content += f"### Thematic Synthesis\n\n{draft.get('Results: Thematic Synthesis')}\n\n"
+        
+        # New Section in Markdown
+        md_content += f"### Analysis of Research Questions\n\n{draft.get('Analysis of Research Questions')}\n\n"
+
         md_content += f"## Discussion\n\n{draft.get('Discussion')}\n\n"
         md_content += f"## Conclusion\n\n{draft.get('Conclusion')}\n\n"
         
@@ -317,7 +328,7 @@ class WriterService:
 
     async def _generate_sections(self, query, papers, protocol, stats):
         client = get_async_client("writing")
-        sections = ["Abstract", "Introduction", "Methodology", "Statistical Analysis", "Results: Thematic Synthesis", "Discussion", "Conclusion"]
+        sections = ["Abstract", "Introduction", "Methodology", "Statistical Analysis", "Results: Thematic Synthesis", "Analysis of Research Questions", "Discussion", "Conclusion"]
         
         # Extract keywords for better context
         keywords = protocol.get("keywords", []) or protocol.get("search_terms", [])
@@ -337,6 +348,10 @@ class WriterService:
         rqs_str = "\n".join([f"- {q.get('question', q) if isinstance(q, dict) else q}" for q in rqs])
 
         async def _write(name):
+            special_instr = ""
+            if name == "Analysis of Research Questions":
+                special_instr = "CRITICAL: Structure this section Question by Question. For each Research Question, explicitly list the papers (e.g., [1], [5]) that address it and explain WHY/HOW they answer it. Be specific about the evidence."
+
             prompt = f"""Role: Senior Research Writer. 
 Task: Write the '{name}' section for a Systematic Literature Review (SLR) on '{query}'.
 
@@ -359,6 +374,7 @@ Instructions:
    - Do NOT include a 'References' or 'Bibliografía' section.
    - Do NOT include headers/titles for the section itself.
 7. **KEYWORDS**: Integrate 'Target Keywords' naturally to ensure domain relevance.
+{special_instr}
 """
             for model in ["meta/llama-3.1-70b-instruct", MODELS["writing"]]:
                 try:
@@ -373,24 +389,23 @@ Instructions:
     async def _get_contributions(self, papers):
         client = get_async_client("writing")
         contributions = {}
+        semaphore = asyncio.Semaphore(12)
         
-        async def _batch(batch):
-            ctx = "\n".join([f"ID: {p.get('id')} | Title: {p.get('title')}" for p in batch])
-            prompt = f"Write a 1-sentence 'Aporte' in Spanish for each paper. Return JSON: {{\"papers\": [{{\"id\": \"...\", \"aporte\": \"...\"}}]}}.\n{ctx}"
-            try:
-                resp = await client.chat.completions.create(model=MODELS["writing"], messages=[{"role": "user", "content": prompt}], response_format={"type": "json_object"}, timeout=40)
-                import json
-                data = json.loads(resp.choices[0].message.content)
-                return {item["id"]: item["aporte"] for item in data.get("papers", [])}
-            except:
-                return {p.get("id"): "Estudio analítico de relevancia." for p in batch}
+        async def _process_single(p):
+            async with semaphore:
+                prompt = f"Write a 1-sentence 'Aporte' in Spanish for the paper '{p.get('title')}'. Return JSON: {{\"id\": \"{p.get('id')}\", \"aporte\": \"...\"}}."
+                try:
+                    resp = await client.chat.completions.create(model=MODELS["writing"], messages=[{"role": "user", "content": prompt}], response_format={"type": "json_object"}, timeout=40)
+                    import json
+                    data = json.loads(resp.choices[0].message.content)
+                    return data.get("id"), data.get("aporte")
+                except:
+                    return p.get("id"), "Estudio analítico de relevancia."
 
-        tasks = []
-        for i in range(0, len(papers), 5):
-            tasks.append(_batch(papers[i:i+5]))
-        
+        tasks = [_process_single(p) for p in papers]
         results = await asyncio.gather(*tasks)
-        for r in results: contributions.update(r)
+        for pid, aporte in results:
+            if pid: contributions[pid] = aporte
         return contributions
 
     def _generate_bibtex(self, papers):
@@ -574,6 +589,9 @@ Instructions:
 
 \\subsection{{Síntesis Temática}}
 {self._sanitize_latex(draft.get("Results: Thematic Synthesis"))}
+
+\\subsection{{Análisis de Preguntas de Investigación}}
+{self._sanitize_latex(draft.get("Analysis of Research Questions"))}
 
 \\section{{Discusión}}
 {self._sanitize_latex(draft.get("Discussion"))}

@@ -1,4 +1,5 @@
 import logging
+import asyncio
 from typing import List, Dict, Any, Optional
 from langchain_core.documents import Document
 from langchain_text_splitters import RecursiveCharacterTextSplitter
@@ -87,24 +88,39 @@ EXTRACTION INSTRUCTIONS:
 RESEARCH CONTENT:
 {content[:8000]}
 """
-            documents = text_splitter.create_documents(
-                texts=[full_text],
-                metadatas=[{
-                    "source": title,
-                    "source_title": title,
-                    "session_id": session_id,
-                    "year": str(paper_data.get('year', '')),
-                }]
+            # Offload blocking text splitting to the thread pool
+            loop = asyncio.get_running_loop()
+            documents = await loop.run_in_executor(
+                None,
+                lambda: text_splitter.create_documents(
+                    texts=[full_text],
+                    metadatas=[{
+                        "source": title,
+                        "source_title": title,
+                        "session_id": session_id,
+                        "year": str(paper_data.get('year', '')),
+                    }]
+                )
             )
             
             # 2. LLM Extraction
             transformer = self._get_transformer()
-            graph_documents = transformer.convert_to_graph_documents(documents)
+            
+            # Offload blocking LLM graph transformation to the thread pool
+            graph_documents = await loop.run_in_executor(
+                None, 
+                transformer.convert_to_graph_documents, 
+                documents
+            )
             
             # 3. Persistence
-            self.repo.add_paper_metadata(session_id, paper_data)
-            self.repo.manual_add_graph_documents(graph_documents, session_id=session_id, include_source=True)
-            self.repo.connect_entities_to_paper(session_id, title)
+            # Offloading blocking DB calls to thread pool
+            def persist_graph_data():
+                self.repo.add_paper_metadata(session_id, paper_data)
+                self.repo.manual_add_graph_documents(graph_documents, session_id=session_id, include_source=True)
+                self.repo.connect_entities_to_paper(session_id, title)
+            
+            await loop.run_in_executor(None, persist_graph_data)
             
             logger.info(f"Successfully indexed graph for: {title}")
             return True

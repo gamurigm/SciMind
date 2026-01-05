@@ -5,7 +5,6 @@ import { useRouter } from "next/navigation";
 import WaveBackground from "@/components/WaveBackground";
 
 // Components
-// Components
 import GlassDock from "@/components/GlassDock";
 import LoadingOverlay from "@/components/common/LoadingOverlay";
 import PDFModal from "@/components/common/PDFModal";
@@ -60,6 +59,21 @@ export default function Home() {
   const [pdfUrl, setPdfUrl] = useState<string | null>(null);
   const [showPdf, setShowPdf] = useState(false);
   const [isScraping, setIsScraping] = useState(false);
+
+  // Source Selection State (Lifted from Step4Search)
+  const [selectedSources, setSelectedSources] = useState({
+    semanticscholar: true,
+    googlescholar: true,
+    scopus: true,
+    arxiv: true
+  });
+
+  const toggleSource = (source: string) => {
+    setSelectedSources((prev) => ({
+      ...prev,
+      [source]: !prev[source as keyof typeof prev],
+    }));
+  };
 
   // Loading phrases state
   const [loadingPhraseIndex, setLoadingPhraseIndex] = useState(0);
@@ -203,16 +217,26 @@ export default function Home() {
     if (!sessionId) return;
     setLoading(true);
     setStatusMessage("Generando términos y consultas optimizadas...");
+
+    const activeSources = [];
+    if (selectedSources.googlescholar) activeSources.push("google_scholar");
+    if (selectedSources.semanticscholar) activeSources.push("semantic_scholar");
+    if (selectedSources.arxiv) activeSources.push("arxiv");
+    if (selectedSources.scopus) activeSources.push("scopus");
+
     try {
       const response = await fetch(`${API_BASE}/api/generate-search-query`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ session_id: sessionId }),
+        body: JSON.stringify({
+          session_id: sessionId,
+          sources: activeSources
+        }),
       });
       if (!response.ok) throw new Error("Fallo en la generación de términos de búsqueda.");
       const data = await response.json();
       setSourceQueries(data.queries);
-      showToast("Términos optimizados generados para ArXiv y Scholar.", "info");
+      showToast("Términos optimizados generados para las fuentes seleccionadas.", "info");
     } catch (err) {
       const msg = (err as Error).message;
       setError(msg);
@@ -226,14 +250,21 @@ export default function Home() {
   const handleExecuteSearch = async () => {
     if (!sessionId) return;
     setIsSearching(true);
-    setStatusMessage("Buscando artículos en múltiples fuentes (ArXiv, Scholar, Semantic)...");
+    setStatusMessage("Buscando artículos en múltiples fuentes...");
+
+    const activeSources = [];
+    if (selectedSources.googlescholar) activeSources.push("google_scholar");
+    if (selectedSources.semanticscholar) activeSources.push("semantic_scholar");
+    if (selectedSources.arxiv) activeSources.push("arxiv");
+    // Noten: Scopus might not be fully implemented in backend search yet, but we allow passing it.
+
     try {
       const response = await fetch(`${API_BASE}/api/search`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           session_id: sessionId,
-          sources: ["google_scholar", "arxiv", "semantic_scholar"],
+          sources: activeSources,
           max_results_per_source: 20,
         }),
       });
@@ -476,6 +507,7 @@ export default function Home() {
               questions={questions}
               setStep={setStep}
               addQuestion={addQuestion}
+              removeQuestion={removeQuestion} // Added prop
               updateQuestion={updateQuestion}
               handleImproveQuestions={handleImproveQuestions}
               loading={loading}
@@ -511,6 +543,8 @@ export default function Home() {
               handleScrapeCustomUrl={handleScrapeCustomUrl}
               setStep={setStep}
               error={error}
+              selectedSources={selectedSources}
+              toggleSource={toggleSource}
             />
           )}
 

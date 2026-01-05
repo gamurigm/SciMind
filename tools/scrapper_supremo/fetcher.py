@@ -1,8 +1,15 @@
 import asyncio
 from typing import List, Optional
 import requests
-from crawl4ai import AsyncWebCrawler, BrowserConfig
-from crawl4ai import CrawlerRunConfig
+try:
+    from crawl4ai import AsyncWebCrawler, BrowserConfig
+    from crawl4ai import CrawlerRunConfig
+    CRAWL4AI_AVAILABLE = True
+except ImportError:
+    AsyncWebCrawler = None
+    BrowserConfig = None
+    CrawlerRunConfig = None
+    CRAWL4AI_AVAILABLE = False
 
 
 class _FakeResult:
@@ -22,9 +29,14 @@ class Fetcher:
     """
 
     def __init__(self, browser_config: Optional[BrowserConfig] = None, http_only: bool = False):
-        self.browser_config = browser_config or BrowserConfig(headless=True)
+        if not CRAWL4AI_AVAILABLE:
+            self.http_only = True
+            self.browser_config = None
+        else:
+            self.http_only = http_only
+            self.browser_config = browser_config or BrowserConfig(headless=True)
+            
         self._crawler = None
-        self.http_only = http_only
 
     async def __aenter__(self):
         if self.http_only:

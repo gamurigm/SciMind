@@ -1,19 +1,27 @@
 "use client";
 
-import React, { useRef, useState } from 'react';
+import React, { useRef, useState, useEffect } from 'react';
 import Link from 'next/link';
 import { useDraggable } from '@/hooks/useDraggable';
 import DocModal from './common/DocModal';
 
 export default function GlassDock() {
     const dockRef = useRef<HTMLDivElement>(null);
-    const { position, onMouseDown, isDragging } = useDraggable(dockRef, { x: 24, y: 24 });
+    // Initial position centered vertically on left edge
+    const [initialPos, setInitialPos] = useState({ x: 24, y: 300 });
+
+    useEffect(() => {
+        setInitialPos({ x: 24, y: window.innerHeight / 2 - 150 });
+    }, []);
+
+    const { position, onMouseDown, isDragging } = useDraggable(dockRef, initialPos);
     const [isCollapsed, setIsCollapsed] = useState(false);
     const [isDocOpen, setIsDocOpen] = useState(false);
 
     const menuItems = [
-        { icon: <HomeIcon />, label: "Nueva SLR", href: "/" },
         { icon: <DocumentIcon />, label: "Mis SLRs", href: "/slrs" },
+        { icon: <LibraryIcon />, label: "Biblioteca PDF", href: "/library/papers" },
+        { icon: <ReportIcon />, label: "Reportes Generados", href: "/library/reports" },
         { icon: <HelpIcon />, label: "Guía de Uso", onClick: () => setIsDocOpen(true) },
         { icon: <SettingsIcon />, label: "Configuración", href: "/settings" },
     ];
@@ -30,7 +38,7 @@ export default function GlassDock() {
                 }}
                 className={`fixed z-[100] group transition-all duration-500 ease-[cubic-bezier(0.23,1,0.32,1)] ${isCollapsed
                     ? 'top-[3.25rem] left-10 w-2.5 h-2.5 rounded-full bg-cyan-400 shadow-[0_0_20px_4px_rgba(34,211,238,0.8)] hover:scale-[2.5] hover:bg-white hover:shadow-[0_0_30px_6px_rgba(34,211,238,1)] cursor-pointer'
-                    : 'flex flex-col items-center gap-3 p-3 bg-slate-900/80 backdrop-blur-xl border border-white/10 rounded-2xl shadow-[0_8px_32px_rgba(0,0,0,0.5)] top-6 left-6 w-16'
+                    : 'flex flex-col items-center gap-3 p-3 bg-slate-900/80 backdrop-blur-xl border border-white/10 rounded-2xl shadow-[0_8px_32px_rgba(0,0,0,0.5)] w-16'
                     }`}
             >
                 {/* Collapse/Expand Toggle - Only visible when expanded */}
@@ -98,13 +106,14 @@ function DocTooltip({ label }: { label: string }) {
 const MinimizeIcon = () => (
     <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M18 12H6" /></svg>
 );
-const MenuIcon = () => (
-    <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16M4 18h16" /></svg>
-);
-const HomeIcon = () => (
-    <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 4v16m8-8H4" /></svg>
-);
+// Removed MenuIcon and HomeIcon as they are no longer used or replaced
 const DocumentIcon = () => (
+    <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" /></svg>
+);
+const LibraryIcon = () => (
+    <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 7v8a2 2 0 002 2h6M8 7V5a2 2 0 012-2h4.586a1 1 0 01.707.293l4.414 4.414a1 1 0 01.293.707V15a2 2 0 01-2 2h-2M8 7H6a2 2 0 00-2 2v10a2 2 0 002 2h8a2 2 0 002-2v-2" /></svg>
+);
+const ReportIcon = () => (
     <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" /></svg>
 );
 const HelpIcon = () => (

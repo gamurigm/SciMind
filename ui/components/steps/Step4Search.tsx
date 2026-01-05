@@ -9,12 +9,18 @@ interface Step4SearchProps {
     isSearching: boolean;
     isComparing: boolean;
     isScraping: boolean;
-    handleGenerateQueries: () => void;
+    handleGenerateQueries: (sources?: string[]) => void;
     handleExecuteSearch: () => void;
     handleCompareSearch: () => void;
     handleScrapeCustomUrl: (url: string) => void;
     setStep: (s: number) => void;
     error: string | null;
+    selectedSources: {
+        semanticscholar: boolean;
+        googlescholar: boolean;
+        scopus: boolean;
+    };
+    toggleSource: (source: string) => void;
 }
 
 export default function Step4Search({
@@ -30,8 +36,13 @@ export default function Step4Search({
     handleScrapeCustomUrl,
     setStep,
     error,
+    selectedSources, // New Prop
+    toggleSource     // New Prop
 }: Step4SearchProps) {
     const [customUrl, setCustomUrl] = useState("");
+
+    // Removed local state selectedSources and toggleSource function
+    // as they are now passed from props
 
     return (
         <div className="space-y-8 animate-fadeIn">
@@ -43,14 +54,36 @@ export default function Step4Search({
             <div className="glass rounded-2xl p-8 space-y-8">
                 {/* 1. Automated Queries Section */}
                 <div className="space-y-4">
+                    {/* Source Selection Toggles */}
+                    <div className="flex flex-wrap gap-4 mb-4 justify-center">
+                        <label className={`flex items-center gap-2 p-3 rounded-xl border cursor-pointer transition-all ${selectedSources["semanticscholar"] ? 'bg-cyan-500/20 border-cyan-500/50 text-white' : 'bg-white/5 border-white/10 text-slate-400'}`}>
+                            <input type="checkbox" checked={selectedSources["semanticscholar"]} onChange={() => toggleSource("semanticscholar")} className="hidden" />
+                            <span className="w-2 h-2 rounded-full bg-cyan-400" />
+                            <span className="text-xs font-bold uppercase">Semantic Scholar</span>
+                        </label>
+                        <label className={`flex items-center gap-2 p-3 rounded-xl border cursor-pointer transition-all ${selectedSources["googlescholar"] ? 'bg-blue-500/20 border-blue-500/50 text-white' : 'bg-white/5 border-white/10 text-slate-400'}`}>
+                            <input type="checkbox" checked={selectedSources["googlescholar"]} onChange={() => toggleSource("googlescholar")} className="hidden" />
+                            <span className="w-2 h-2 rounded-full bg-blue-400" />
+                            <span className="text-xs font-bold uppercase">Google Scholar</span>
+                        </label>
+                        <label className={`flex items-center gap-2 p-3 rounded-xl border cursor-pointer transition-all ${selectedSources["scopus"] ? 'bg-orange-500/20 border-orange-500/50 text-white' : 'bg-white/5 border-white/10 text-slate-400'}`}>
+                            <input type="checkbox" checked={selectedSources["scopus"]} onChange={() => toggleSource("scopus")} className="hidden" />
+                            <span className="w-2 h-2 rounded-full bg-orange-400" />
+                            <span className="text-xs font-bold uppercase">Scopus</span>
+                        </label>
+                    </div>
+
                     <div className="flex justify-between items-center bg-cyan-500/10 p-4 rounded-xl border border-cyan-500/30">
                         <div>
                             <h3 className="text-cyan-400 font-semibold">Cadenas de Búsqueda (IA)</h3>
-                            <p className="text-xs text-slate-400">Cadenas lógicas optimizadas para Scopus, Google Scholar y ArXiv.</p>
+                            <p className="text-xs text-slate-400">Genera cadenas lógicas optimizadas para las fuentes seleccionadas.</p>
                         </div>
                         <button
-                            onClick={handleGenerateQueries}
-                            disabled={loading}
+                            onClick={() => {
+                                const active = Object.keys(selectedSources).filter(k => selectedSources[k as keyof typeof selectedSources]);
+                                handleGenerateQueries(active);
+                            }}
+                            disabled={loading || !Object.values(selectedSources).some(v => v)}
                             className="px-4 py-2 bg-cyan-500 hover:bg-cyan-600 text-white rounded-lg text-sm font-medium transition-all flex items-center gap-2 active:scale-95 disabled:opacity-50"
                         >
                             {loading ? "Generando..." : "✨ Generar Consultas"}

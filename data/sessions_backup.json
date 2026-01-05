@@ -22711,5 +22711,1493 @@
       "Protocolo de investigación creado."
     ],
     "progress": 5
+  },
+  "slr_ddc5d89c": {
+    "protocol": {
+      "research_topic": "entrelazamiento cuantico ",
+      "research_title": "SLR: entrelazamiento cuantico ",
+      "authors": [],
+      "research_questions": [],
+      "objectives": [],
+      "criteria": {
+        "inclusion": [
+          {
+            "id": "IC1",
+            "description": "Artículos publicados en los últimos 5 años (2021-2026)"
+          },
+          {
+            "id": "IC2",
+            "description": "Trabajos académicos de fuentes primarias"
+          }
+        ],
+        "exclusion": [
+          {
+            "id": "EC1",
+            "description": "Artículos previos a 2021"
+          },
+          {
+            "id": "EC2",
+            "description": "Literatura gris o no académica"
+          }
+        ]
+      },
+      "quality_criteria": {
+        "criteria": [
+          {
+            "id": "Q1",
+            "question": "Is the research objective clearly stated?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q2",
+            "question": "Is the methodology adequately described?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q3",
+            "question": "Are the results clearly presented?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q4",
+            "question": "Are limitations discussed?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q5",
+            "question": "Are conclusions supported by data?",
+            "max_score": 1,
+            "weight": 1.0
+          }
+        ],
+        "min_score_threshold": 0.6
+      },
+      "search_strategy": {
+        "primary_terms": [
+          "quantum entanglement"
+        ],
+        "synonyms": {
+          "quantum entanglement": [
+            "entrelazamiento cuántico",
+            "entanglement",
+            "entrelazamiento"
+          ],
+          "quantum": [
+            "cuántico",
+            "cuantico"
+          ]
+        },
+        "boolean_query": "(Concept1 OR Synonym1 OR Synonym2) AND (Concept2 OR Synonym3)",
+        "source_queries": [
+          {
+            "source": "arxiv",
+            "query_string": "(ti:\"quantum entanglement\" OR abs:\"quantum entanglement\") AND (ti:\"entrelazamiento cuántico\" OR abs:\"entanglement\")",
+            "explanation": "Se busca en el título y resumen de los artículos en arXiv términos relacionados con el entrelazamiento cuántico, utilizando tanto el término en inglés como en español."
+          },
+          {
+            "source": "semantic_scholar",
+            "query_string": "\"quantum entanglement\" superposición",
+            "explanation": "Se busca en Semantic Scholar artículos relacionados con el entrelazamiento cuántico y la superposición, utilizando el título exacto del término en inglés."
+          }
+        ]
+      },
+      "active_sources": [
+        "arxiv",
+        "semantic_scholar"
+      ],
+      "date_range": [
+        2021,
+        2026
+      ],
+      "languages": [
+        "en",
+        "es"
+      ]
+    },
+    "papers": [
+      {
+        "id": "e8820de6",
+        "title": "Superposición y Entrelazamiento Cuántico",
+        "url": "https://www.researchgate.net/profile/Lenin-Vargas-2/publication/397098774_Superposicion_y_Entrelazamiento_Cuantico/links/6904bc88368b49329fa88126/Superposicion-y-Entrelazamiento-Cuantico.pdf",
+        "abstract": "… La superposición y el entrelazamiento cuánticos son dos de los … Esto significa que, antes de ser medido, un objeto cuántico no … El entrelazamiento cuántico es un fenómeno aún más …",
+        "authors": [
+          "JPL Vargas"
+        ],
+        "year": null,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "59779a30",
+        "title": "El entrelazamiento cuántico como una relación interna",
+        "url": "https://mail.analisisfilosofico.org/index.php/af/article/view/1122",
+        "abstract": "… del entrelazamiento cuántico es un tema que ha llamado la atención de los filósofos de la física durante las últimas décadas. El entrelazamiento se … Además, el entrelazamiento se ha …",
+        "authors": [
+          "MD Pasqualini"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "3e7f8089",
+        "title": "Integrabilidad, caos y entrelazamiento en sistemas cuánticos: entrelazamiento cuántico en cadenas de espines XX inhomogéneas",
+        "url": "https://docta.ucm.es/entities/publication/3fb0f864-d618-413c-9ec5-53bc32fbb133",
+        "abstract": "… La entropıa de entrelazamiento es una medida del grado de entrelazamiento cuántico entre dos subsistemas en un sistema bipartito. Por ejemplo, dado un estado separable …",
+        "authors": [
+          "RJ Fernández-Delgado Ruiz"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "a85bed9d",
+        "title": "De cómo se midió por primera vez entrelazamiento cuántico",
+        "url": "https://elementos.buap.mx/directus/storage/uploads/00000009782.pdf",
+        "abstract": "… El entrelazamiento sirve como una correlación no local, … El entrelazamiento cuántico es un fenómeno caracterizado por … apropiadamente qué es entrelazamiento cuántico, se hace uso …",
+        "authors": [
+          "AAU Guerra",
+          "GNM Rosales"
+        ],
+        "year": null,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "37e6bb13",
+        "title": "Cómo se midió por primera vez el entrelazamiento cuántico",
+        "url": "https://elementos.buap.mx/directus/storage/uploads/00000011688.pdf",
+        "abstract": "… El entrelazamiento sirve como una correlación no local, … El entrelazamiento cuántico es un fenómeno caracterizado por … apropiadamente qué es entrelazamiento cuántico, se hace uso …",
+        "authors": [
+          "A Akari",
+          "U Guerra"
+        ],
+        "year": null,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "5e07a3a9",
+        "title": "El entrelazamiento cuántico explicado a todo el mundo: El gato de Schrödinger, los colapsos, las superposiciones, la no localidad y todas las demás …",
+        "url": "https://books.google.com/books?hl=en&lr=&id=Ut0WEQAAQBAJ&oi=fnd&pg=PA10&dq=entrelazamiento+cuantico+&ots=bE5iNHCNd_&sig=igTYe2NhQAP4SNCOcRA1YbBBqw0",
+        "abstract": "… Pues bien, lo cierto es que el entrelazamiento cuántico afecta a todo lo que nos rodea, … del entrelazamiento cuántico y su impacto en el tejido de nuestras relaciones. El entrelazamiento …",
+        "authors": [
+          "B Del Medico"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "8f1c0aab",
+        "title": "Usando el entrelazamiento cuántico para medir la función de onda",
+        "url": "https://elementos.buap.mx/directus/storage/uploads/00000009276.pdf",
+        "abstract": "… , en realidad la luz tiene un aspecto cuántico que en otros fenómenos es absolutamente … Justamente es el entrelazamiento cuántico el que nos permite realizar esta tarea. En …",
+        "authors": [
+          "IR Prieto",
+          "FS Eguibar",
+          "HMM Cessa"
+        ],
+        "year": null,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "c048ebbd",
+        "title": "Uso del entrelazamiento cuántico para medir la función de onda",
+        "url": "https://elementos.buap.mx/directus/storage/uploads/00000009967.pdf",
+        "abstract": "… cuántico que en otros fenómenos es absolutamente imprescindible tener en cuenta; por … Justamente es el entrelazamiento cuántico el que nos permite realizar esta tarea. En general, …",
+        "authors": [
+          "I Ramos Prieto"
+        ],
+        "year": null,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "cb027ad0",
+        "title": "La estructura del fotón en los procesos de interferencia, entrelazamiento cuántico y la auto-organización del universo",
+        "url": "https://www.researchgate.net/profile/Alfred-Bennun/publication/354708559_La_estructura_del_foton_en_los_procesos_de_interferencia_entrelazamiento_cuantico_y_la_auto-organizacion_del_universo/links/614907d7519a1a381f718ba9/La-estructura-del-foton-en-los-procesos-de-interferencia-entrelazamiento-cuantico-y-la-auto-organizacion-del-universo.pdf",
+        "abstract": "… evaluar el entrelazamiento cuántico de los bosones Planck primordiales en un mismo estado cuántico. … El entrelazamiento cuántico actúa como un potencial oscilatorio de coherencia-…",
+        "authors": [
+          "A Bennun",
+          "N Ledesma"
+        ],
+        "year": null,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "2d8c436b",
+        "title": "Entrelazamiento cuántico y la paradoja de la información",
+        "url": "https://bibliotecadigital.exactas.uba.ar/download/seminario/seminario_nFIS000146_PereyraGrau.pdf",
+        "abstract": "… la entropía de entrelazamiento no es una buena medida del entrelazamiento cuántico entre … útil para calcular la entropía de entrelazamiento de un sistema cuántico. El truco de réplicas …",
+        "authors": [
+          "MAP Grau"
+        ],
+        "year": null,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "f582e485",
+        "title": "Más de un tipo de entrelazamiento en el mundo cuántico y ninguno en el mundo clásico",
+        "url": "https://www.researchgate.net/profile/Juan-Bulnes-4/publication/381432537_Mas_de_un_tipo_de_entrelazamiento_en_el_mundo_cuantico_y_ninguno_en_el_mundo_clasico/links/666d193ca54c5f0b94660031/Mas-de-un-tipo-de-entrelazamiento-en-el-mundo-cuantico-y-ninguno-en-el-mundo-clasico.pdf",
+        "abstract": "… entrelazamiento cuántico es un recurso computacional extraordinario. De acuerdo con abundantes publicaciones, el entrelazamiento cuántico … de un entrelazamiento cuántico a partir …",
+        "authors": [
+          "JD Bulnes",
+          "MAI Travassos"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "588f17e7",
+        "title": "El entrelazamiento de los genes",
+        "url": "https://ciencialatina.org/index.php/cienciala/article/view/18918",
+        "abstract": "… clásicas y es una manifestación directa del entrelazamiento cuántico. Esto es precisamente lo que implica el entrelazamiento cuántico en mecánica cuántica: cuando dos partículas …",
+        "authors": [
+          "JLAC Acócal",
+          "AJM Mendoza"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "ecccd748",
+        "title": "… Landau-Zener-Stuckelberg en qubits superconductores: modelado de sistemas fuera del equilibrio, entrelazamiento cuántico, y simuladores cuánticos",
+        "url": "",
+        "abstract": "",
+        "authors": [
+          "AL Gramajo"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "412d9abb",
+        "title": "MUJERES Y EDICIÓN",
+        "url": "https://www.academia.edu/download/105797591/Textos_que_nos_ven._Romper_Tipos.pdf#page=19",
+        "abstract": "… En 1935 Erwin Schrödinger introduce el término “entrelazamiento cuántico”, un fenómeno en el que un conjunto de partículas entrelazadas ( entagled ) no pueden definirse como …",
+        "authors": [
+          "E CUÁNTICOS"
+        ],
+        "year": null,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "727d83d0",
+        "title": "Integrabilidad, caos y entrelazamiento en sistemas cuánticos",
+        "url": "https://docta.ucm.es/entities/publication/ee448fbf-4293-48a6-8206-939b073f92ee",
+        "abstract": "… El entrelazamiento cuántico es una rasgo caracterísitico de la mecánica cúantica sin análogo clásico que permite la aparición de correlaciones de largo alcance entre distintas partes …",
+        "authors": [
+          "AL Gutiérrez Arroyo"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "bfbcfa58",
+        "title": "Entrelazamiento y teleportación cuántica en sistemas multiniveles",
+        "url": "https://repositorioinstitucional.buap.mx/bitstream/20.500.12371/11687/1/20210212145111-5484-TL.pdf",
+        "abstract": "… superposición y el entrelazamiento cuántico llevaron a creer … está relacionado al entrelazamiento cuántico, fenómeno que, … Un ejemplo de implementación del entrelazamiento …",
+        "authors": [
+          "MA Tenorio Suñer"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "bc26524a",
+        "title": "… ? Segunda edición muy ampliada: El inconsciente colectivo y la sincronicidad a la luz del entrelazamiento cuántico. Presencia, telepatía. Coincidencias en la …",
+        "url": "https://books.google.com/books?hl=en&lr=&id=2ydpEQAAQBAJ&oi=fnd&pg=PT2&dq=entrelazamiento+cuantico+&ots=Ly_cqUhfOj&sig=h8I52V-yTY_LifVta1LQbi4Wd5U",
+        "abstract": "… la física moderna: el entrelazamiento cuántico, ese fenómeno … El fenómeno del entrelazamiento cuántico demuestra que … que las partículas en el entrelazamiento. Como escribió el …",
+        "authors": [
+          "B Del Medico"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "8910517c",
+        "title": "Sensibilidad del entrelazamiento a perturbaciones de sistemas cuánticos de muchos cuerpos",
+        "url": "https://repositorioinstitucional.buap.mx/items/dd8f3e67-2ef5-449f-96ac-a956cbf66277",
+        "abstract": "… al entrelazamiento cuántico y la Teorıa de la Información Cuántica [5]. De manera que el entralazamiento cuántico … Además, en Teorıa de la Información Cuántica, el entrelazamiento se …",
+        "authors": [
+          "F Correa Alvarado"
+        ],
+        "year": null,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "dc693441",
+        "title": "ENTRELAZAMIENTO Y SEPARABILIDAD DE ESTADOS PUROS EN SUBESPACIOS BIDIMENSIONALES DE SISTEMAS BIPARTITOS DE DOS Y MÁS …",
+        "url": "https://ecfm.usac.edu.gt/drupal-10.1.2/sites/default/files/2025-08/Tesis%20Subadra%20-%20ENTRELAZAMIENTO%20Y%20SEPARABILIDAD%20DE%20ESTADOS%20PUROS%20EN%20SUBESPACIOS%20BIDIMIENSIONALES.pdf",
+        "abstract": "… vez motivó a estudiar el entrelazamiento y sus diversas aplicaciones. … entrelazamiento y separabilidad de estados puros bipartitos. A pesar de la existencia del entrelazamiento cuántico…",
+        "authors": [
+          "CSE Ayala",
+          "ÁGR García"
+        ],
+        "year": null,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "a6c80940",
+        "title": "Entrelazamiento Cuántico, Decoherencia y la Estructura del Espacio-tiempo Rindler",
+        "url": "https://riudg.udg.mx/bitstream/20.500.12104/90885/1/DCUCEI10101FT.pdf",
+        "abstract": "The science has the main purpose of becoming an apodeictic realization of Nature, ie, the science tries over and over to become the perfect shadow of Natural law. It has been a long …",
+        "authors": [
+          "MDEAR FERNÁNDEZ",
+          "DRA NESTEROV"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "c89a9203",
+        "title": "Quantum Entanglement in Nuclear Fission",
+        "url": "https://arxiv.org/pdf/2408.07375v1",
+        "abstract": "Nuclear fission presents a unique example of quantum entanglement in strongly interacting many-body systems. A heavy nucleus can split into hundreds of combinations of two complementary fragments in the fission process. The entanglement of fragment wave functions is persistent even after separation and impacts the partition of particles and energies between fragments. Based on microscopic dynamical calculations of the fission of $^{240}$Pu, this work finds that quantum entanglement is indispensable in the appearance of sawtooth distributions of average excitation energies of fragments and thus neutron multiplicities, but not in average neuron excess of fragments. Both sawtooth slopes from particle-number projections are found to be steep -- a feature which can be alleviated by random fluctuations. These findings may impact the understanding of quantum entanglement more broadly in mesoscopic systems.",
+        "authors": [
+          "Yu Qiang",
+          "Junchen Pei",
+          "Kyle Godbey"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "arxiv",
+        "content": null,
+        "structure_data": {
+          "categories": [
+            "nucl-th"
+          ],
+          "primary_category": "nucl-th",
+          "comment": "11 pages, 3 figures"
+        },
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "f3e579d5",
+        "title": "Two Quantum Entangled Cheshire Cats",
+        "url": "https://arxiv.org/pdf/2303.17081v1",
+        "abstract": "Quantum entanglement serves as an important resource for quantum processing. In the original thought experiment of the Quantum Cheshire Cat, the physical properties of the cat (state) can be decoupled from its quantum entities. How do quantum entanglement and weak values affect such thought experiment? Here, we conceive a new thought experiment that exploits quantum entanglement with weak (value) measurement. Specifically, we ask: can two entangled particles exchange physical and quantum properties? We answer the question in the affirmative.",
+        "authors": [
+          "Jie Zhou",
+          "Leong-Chuan Kwek",
+          "Jing-Ling Chen"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "arxiv",
+        "content": null,
+        "structure_data": {
+          "categories": [
+            "quant-ph"
+          ],
+          "primary_category": "quant-ph",
+          "comment": null
+        },
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "b0b0adba",
+        "title": "Non-Locality$\\neq$Quantum Entanglement",
+        "url": "https://arxiv.org/pdf/2109.03871v2",
+        "abstract": "The unique entanglement measure is concurrence in a 2-qubit pure state. The maximum violation of Bell's inequality is monotonically increasing for this quantity. Therefore, people expect that pure state entanglement is relevant to the non-locality. For justification, we extend the study to three qubits. We consider all possible 3-qubit operators with a symmetric permutation. When only considering one entanglement measure, the numerical result contradicts expectation. Therefore, we conclude ``Non-Locality$\\neq$Quantum Entanglement''. We propose the generalized $R$-matrix or correlation matrix for the new diagnosis of Quantum Entanglement. We then demonstrate the evidence by restoring the monotonically increasing result.",
+        "authors": [
+          "Xingyu Guo",
+          "Chen-Te Ma"
+        ],
+        "year": 2021,
+        "doi": "10.1088/1742-5468/ac9bf0",
+        "source": "arxiv",
+        "content": null,
+        "structure_data": {
+          "categories": [
+            "quant-ph",
+            "cond-mat.mes-hall",
+            "cond-mat.str-el",
+            "hep-th"
+          ],
+          "primary_category": "quant-ph",
+          "comment": "38 pages, 10 figures, minor changes, reference added"
+        },
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "44beeb37",
+        "title": "Observation of quantum entanglement in top quark pair production in proton–proton collisions at s=13 TeV",
+        "url": "https://www.semanticscholar.org/paper/Observation-of-quantum-entanglement-in-top-quark-in-Collaboration/bdde51237d5cb7fca0ea99022534b32b1e4de8e2",
+        "abstract": "",
+        "authors": [
+          "Cms Collaboration"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "42df3996",
+        "title": "Quantum entanglement and Bell inequality violation at colliders",
+        "url": "https://www.semanticscholar.org/paper/Quantum-entanglement-and-Bell-inequality-violation-Barr-Fabbrichesi/9e73cafa8ee57ae47ea478c8b4ee45b39fed3c63",
+        "abstract": "",
+        "authors": [
+          "A. Barr",
+          "M. Fabbrichesi",
+          "R. Floreanini",
+          "Emidio Gabrielli",
+          "L. Marzola"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "99566abb",
+        "title": "Positivity in Amplitudes from Quantum Entanglement",
+        "url": "https://www.semanticscholar.org/paper/Positivity-in-Amplitudes-from-Quantum-Entanglement-Aoude-Elor/9365e7785f28bdc00856cd96b84d19b447bac807",
+        "abstract": "",
+        "authors": [
+          "Rafael Aoude",
+          "Gilly Elor",
+          "Grant N. Remmen",
+          "O. Sumensari"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "78248ee2",
+        "title": "Witnessing Quantum Entanglement Using Resonant Inelastic X-ray Scattering",
+        "url": "https://www.semanticscholar.org/paper/Witnessing-Quantum-Entanglement-Using-Resonant-Ren-Shen/0b6ac4cd2759235d752173fbb85ded5ece81566f",
+        "abstract": "",
+        "authors": [
+          "Tianhao Ren",
+          "Yao Shen",
+          "R. Konik"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "a7c987a8",
+        "title": "Multipartite continuous-variable optical quantum entanglement: Generation and application",
+        "url": "https://www.semanticscholar.org/paper/Multipartite-continuous-variable-optical-quantum-Asavanant-Furusawa/1b49b1e292844e1f9d3ad6cecbbedeca53280462",
+        "abstract": "",
+        "authors": [
+          "W. Asavanant",
+          "Akira Furusawa"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "d5c4df90",
+        "title": "Quantum entanglement and interference at 3 μm",
+        "url": "https://www.semanticscholar.org/paper/Quantum-entanglement-and-interference-at-3-%CE%BCm-Ge-Han/b5d7a2ed61e5f375b32fa80ac6258e035d31a005",
+        "abstract": "",
+        "authors": [
+          "Zheng Ge",
+          "Zhao-Qi-Zhi Han",
+          "Bao-Sen Shi"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "889073b7",
+        "title": "Spooky action at a distance? A two-phase study into learners’ views of quantum entanglement",
+        "url": "https://www.semanticscholar.org/paper/Spooky-action-at-a-distance-A-two-phase-study-into-Brang-Franke/a500ef7068226afd604b5fdee25d1a70842e41dd",
+        "abstract": "",
+        "authors": [
+          "Michael Brang",
+          "Helena Franke",
+          "Franziska Greinert",
+          "M. Ubben",
+          "Fabian Hennig",
+          "Philipp Bitzenbauer"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "d8cba388",
+        "title": "Testing Bell inequalities and probing quantum entanglement at CEPC",
+        "url": "https://www.semanticscholar.org/paper/Testing-Bell-inequalities-and-probing-quantum-at-Wu-Jiang/a7b2b56861e92b8437c0945b2ff84c53a6a23589",
+        "abstract": "",
+        "authors": [
+          "Youpeng Wu",
+          "Ruobing Jiang",
+          "Alim Ruzi",
+          "Yong-Boo Ban",
+          "Xueqing Yan",
+          "Qiang Li"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "ea278313",
+        "title": "Flavor patterns of fundamental particles from quantum entanglement?",
+        "url": "https://www.semanticscholar.org/paper/Flavor-patterns-of-fundamental-particles-from-Thaler-Trifinopoulos/8bd08701082d0f2db560de4c3ee9fbb4c0fa8b06",
+        "abstract": "",
+        "authors": [
+          "Jesse Thaler",
+          "S. Trifinopoulos"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "43a501a9",
+        "title": "Testing Bell inequalities and probing quantum entanglement at a muon collider",
+        "url": "https://www.semanticscholar.org/paper/Testing-Bell-inequalities-and-probing-quantum-at-a-Ruzi-Wu/26c43fc9b37553fddc18205d166fee1e52da646c",
+        "abstract": "",
+        "authors": [
+          "Alim Ruzi",
+          "Youpeng Wu",
+          "Ran Ding",
+          "Sitian Qian",
+          "A. Levin",
+          "Qiang Li"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      }
+    ],
+    "prisma": {
+      "identification": {
+        "name": "Identification",
+        "count": 33,
+        "papers": [
+          "e8820de6",
+          "59779a30",
+          "3e7f8089",
+          "a85bed9d",
+          "37e6bb13",
+          "5e07a3a9",
+          "8f1c0aab",
+          "c048ebbd",
+          "cb027ad0",
+          "2d8c436b",
+          "f582e485",
+          "588f17e7",
+          "ecccd748",
+          "412d9abb",
+          "727d83d0",
+          "bfbcfa58",
+          "bc26524a",
+          "8910517c",
+          "dc693441",
+          "a6c80940",
+          "c89a9203",
+          "f3e579d5",
+          "b0b0adba",
+          "44beeb37",
+          "42df3996",
+          "99566abb",
+          "78248ee2",
+          "a7c987a8",
+          "d5c4df90",
+          "889073b7",
+          "d8cba388",
+          "ea278313",
+          "43a501a9"
+        ]
+      },
+      "duplicates_removed": {
+        "name": "Duplicates Removed",
+        "count": 0,
+        "papers": []
+      },
+      "screening": {
+        "name": "Screening",
+        "count": 0,
+        "papers": []
+      },
+      "excluded_screening": {
+        "name": "Excluded (Screening)",
+        "count": 0,
+        "papers": []
+      },
+      "eligibility": {
+        "name": "Eligibility",
+        "count": 0,
+        "papers": []
+      },
+      "excluded_eligibility": {
+        "name": "Excluded (Eligibility)",
+        "count": 0,
+        "papers": []
+      },
+      "included": {
+        "name": "Included",
+        "count": 0,
+        "papers": []
+      }
+    },
+    "step": "search_completed",
+    "logs": [
+      "Sesión iniciada.",
+      "Protocolo de investigación creado."
+    ],
+    "progress": 5
+  },
+  "slr_32514d17": {
+    "protocol": {
+      "research_topic": "entrelazamiento quantico",
+      "research_title": "SLR: entrelazamiento quantico",
+      "authors": [],
+      "research_questions": [],
+      "objectives": [],
+      "criteria": {
+        "inclusion": [
+          {
+            "id": "IC1",
+            "description": "Artículos publicados en los últimos 5 años (2021-2026)"
+          },
+          {
+            "id": "IC2",
+            "description": "Trabajos académicos de fuentes primarias"
+          }
+        ],
+        "exclusion": [
+          {
+            "id": "EC1",
+            "description": "Artículos previos a 2021"
+          },
+          {
+            "id": "EC2",
+            "description": "Literatura gris o no académica"
+          }
+        ]
+      },
+      "quality_criteria": {
+        "criteria": [
+          {
+            "id": "Q1",
+            "question": "Is the research objective clearly stated?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q2",
+            "question": "Is the methodology adequately described?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q3",
+            "question": "Are the results clearly presented?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q4",
+            "question": "Are limitations discussed?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q5",
+            "question": "Are conclusions supported by data?",
+            "max_score": 1,
+            "weight": 1.0
+          }
+        ],
+        "min_score_threshold": 0.6
+      },
+      "search_strategy": {
+        "primary_terms": [
+          "quantum entanglement",
+          "entrelazamiento cuántico"
+        ],
+        "synonyms": {
+          "quantum entanglement": [
+            "quantum entanglement phenomenon",
+            "entrelazamiento cuántico fenómeno"
+          ],
+          "entrelazamiento cuántico": [
+            "entanglement",
+            "entrelazamiento"
+          ]
+        },
+        "boolean_query": "(quantum entanglement OR entanglement) AND (superposition OR superposición)",
+        "source_queries": [
+          {
+            "source": "arxiv",
+            "query_string": "(ti:quantum entanglement OR abs:entanglement cuántico) AND (ti:superposición OR abs:superposición cuántica)",
+            "explanation": "Se buscan artículos en arXiv que traten sobre el entrelazamiento cuántico y su relación con la superposición cuántica."
+          },
+          {
+            "source": "semantic_scholar",
+            "query_string": "quantum entanglement superposition",
+            "explanation": "Se buscan artículos en Semantic Scholar que traten sobre el entrelazamiento cuántico y la superposición cuántica."
+          }
+        ]
+      },
+      "active_sources": [
+        "arxiv",
+        "semantic_scholar"
+      ],
+      "date_range": [
+        2021,
+        2026
+      ],
+      "languages": [
+        "en",
+        "es"
+      ]
+    },
+    "papers": [
+      {
+        "id": "fc11f4e1",
+        "title": "Quantum Trajectories in non-Markovian system via the reaction coordinate mapping",
+        "url": "https://repositorio.unal.edu.co/handle/unal/82258",
+        "abstract": "… la presencia de entrelazamiento entre los qubits y renacimiento del entrelazamiento. Final… solo electrón, obteniendo la ocupación del punto quantico en la dinámica de no equilibrio. …",
+        "authors": [
+          "LE Herrera Rodriguez"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … la presencia de entrelazamiento entre los qubits y renacimiento del entrelazamiento. Final… solo electrón, obteniendo la ocupación del punto quantico en la dinámica de no equilibrio. …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "7e637f0f",
+        "title": "Dall'universo fisico al cosmo metafisico. L'entanglement quantistico e la sincronicità di Carl Jung: In cammino verso l'era della collaborazione tra spirito e …",
+        "url": "https://books.google.com/books?hl=en&lr=&id=r9xxEAAAQBAJ&oi=fnd&pg=PA9&dq=entrelazamiento+quantico&ots=hobFAIcZS5&sig=GFgU1PxsdiQdMdeB_WttWxb3i9w",
+        "abstract": "… Le stranezze del salto quantico Le stranezze del salto quantico … Immaginiamo che l'elettrone 3 compia un \"salto quantico\" e passi sull'orbita 2, più interna. A quel punto nasce un …",
+        "authors": [
+          "B Del Medico"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … Le stranezze del salto quantico Le stranezze del salto quantico … Immaginiamo che l'elettrone 3 compia un \"salto quantico\" e passi sull'orbita 2, più interna. A quel punto nasce un …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "b973f983",
+        "title": "Introducción a la Criptografía Post-Cuántica",
+        "url": "https://docta.ucm.es/bitstreams/f549dee0-f6a1-41f7-8ac5-105df19cb0e5/download",
+        "abstract": "… Hoy en dıa existen algunos ordenadores cuánticos pero de muy pocos qubits, ya que a medida que su número aumenta se hace más complicado mantener el entrelazamiento entre …",
+        "authors": [
+          "D de Santiago Lafuente"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full extracted content of Introducción a la Criptografía Post-Cuántica. Source: verified PDF.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ],
+          "db_file_id": 15
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "3bd8acb2",
+        "title": "Computación cuántica y salud mental bajo el enfoque tomista: Quantum Computing and Mental Health under the Thomist Approach",
+        "url": "http://deanima.com.br/index.php/home/article/download/41/32",
+        "abstract": "… moviéndose en velocidades prójimas a la de la luz, o aún con fotones que, según tales teorías, puedan estar en dos sitios al mismo tiempo, lo que llaman de enredo o entrelazamiento …",
+        "authors": [
+          "LHC Neto"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full extracted content of Computación cuántica y salud mental bajo el enfoque tomista: Quantum Computing and Mental Health under the Thomist Approach. Source: verified PDF.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ],
+          "db_file_id": 14
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "873f7d15",
+        "title": "Estudio de caso de un abusador sexual serial de niñas Desde una perspectiva psicológica y criminológica.",
+        "url": "https://apfra.org/wp-content/uploads/2024/07/211-Estudio-caso-abusador-sexual.-Oses.pdf",
+        "abstract": "En esta investigación se realiza una reconstrucción descriptiva de la psico-socio-biografía de un individuo condenado por cometer delitos sexuales bajo una modalidad serial, en …",
+        "authors": [
+          "AE Osés"
+        ],
+        "year": null,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full extracted content of Estudio de caso de un abusador sexual serial de niñas Desde una perspectiva psicológica y criminológica.. Source: verified PDF.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ],
+          "db_file_id": 16
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "e30afe88",
+        "title": "All multiparty quantum systems have state with unconditionally superposition-robust entanglement",
+        "url": "https://www.semanticscholar.org/paper/All-multiparty-quantum-systems-have-state-with-Choudhary-Sen/262cc51415ebcf4e81e55e8d145d92d572049017",
+        "abstract": "",
+        "authors": [
+          "Swati Choudhary",
+          "Ujjwal Sen",
+          "Saronath Halder"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: ",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "cbe744fe",
+        "title": "Gravity-mediated entanglement between oscillators as quantum superposition of geometries",
+        "url": "https://www.semanticscholar.org/paper/Gravity-mediated-entanglement-between-oscillators-Bengyat-Biagio/e71596f4d9c7e543e838013e6e46091b6b3f3f74",
+        "abstract": "",
+        "authors": [
+          "Ofek Bengyat",
+          "Andrea Di Biagio",
+          "M. Aspelmeyer",
+          "Marios Christodoulou"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: ",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "e3057701",
+        "title": "The effect of superposition and entanglement on hybrid quantum machine learning for weather forecasting",
+        "url": "https://www.semanticscholar.org/paper/The-effect-of-superposition-and-entanglement-on-for-Ogur-Yilmaz/7f6b4c9b01e20ca8a373b3566b8a75571e900764",
+        "abstract": "The effects of superposition and entanglement on weather forecasting, were investigated using a variational quantum circuit model when the dataset size is small and the use of theEntanglement layer between the variational layers has made significant improvements on the circuit performance.\nExpand",
+        "authors": [
+          "Besir Ogur",
+          "I. Yilmaz"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: The effects of superposition and entanglement on weather forecasting, were investigated using a variational quantum circuit model when the dataset size is small and the use of theEntanglement layer between the variational layers has made significant improvements on the circuit performance.\nExpand",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "88975d51",
+        "title": "Entanglement Distribution and Quantum Teleportation in Higher Dimension over the Superposition of Causal Orders of Quantum Channels",
+        "url": "https://www.semanticscholar.org/paper/Entanglement-Distribution-and-Quantum-Teleportation-Dey-Marchetti/225d36756e4ae706ad814b22d16bae6a723f8bea",
+        "abstract": "",
+        "authors": [
+          "I. Dey",
+          "Nicola Marchetti"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: ",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "e6778299",
+        "title": "Quantum Superposition and Entanglement in Spin-Glass Systems",
+        "url": "https://www.semanticscholar.org/paper/Quantum-Superposition-and-Entanglement-in-Systems-Tuncer-Kadiouglu/3b2e7e07f33f9ea7f9ee04003770c97d4f8767c3",
+        "abstract": "",
+        "authors": [
+          "A. Tuncer",
+          "Serhat C. Kadiouglu"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: ",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "5036cd1a",
+        "title": "Quantum Superposition States: Spin Glasses and Entanglement",
+        "url": "https://www.semanticscholar.org/paper/Quantum-Superposition-States%3A-Spin-Glasses-and-Tuncer-Kadiouglu/244a60379a46e892a12a51c5a16ae9104b54c338",
+        "abstract": "",
+        "authors": [
+          "A. Tuncer",
+          "Serhat C. Kadiouglu"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: ",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "33c06493",
+        "title": "Quantum entanglement without superposition",
+        "url": "https://www.semanticscholar.org/paper/Quantum-entanglement-without-superposition-Ottinger/cb06f8da51aa2c78ec9aa6b9b836d86a360cdb5e",
+        "abstract": "",
+        "authors": [
+          "H. C. Ottinger"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: ",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "842e201e",
+        "title": "Characterizing entanglement robustness of an N-qubit W superposition state against particle loss from quantum Fisher information",
+        "url": "https://www.semanticscholar.org/paper/Characterizing-entanglement-robustness-of-an-W-loss-Ren-Li/9af8fbdc92fe95be20b19b20123c70695e15fcd7",
+        "abstract": "",
+        "authors": [
+          "Zhihong Ren",
+          "Yan Li"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: ",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "2a21b28b",
+        "title": "Generation of quantum entanglement in superposed diamond spacetime",
+        "url": "https://www.semanticscholar.org/paper/Generation-of-quantum-entanglement-in-superposed-Liu-Zeng/cd22a4aee175ddaa988f592653db59a34990142f",
+        "abstract": "",
+        "authors": [
+          "Xiaofang Liu",
+          "Changjing Zeng",
+          "Jieci Wang"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: ",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "282d0fdd",
+        "title": "Quantum Federated Learning with Entanglement Controlled Circuits and Superposition Coding",
+        "url": "https://www.semanticscholar.org/paper/Quantum-Federated-Learning-with-Entanglement-and-Yun-Kim/4cf6f067336ef023cd5022542703aa966dba1845",
+        "abstract": "A depth-controllable architecture of entangled slimmable quantum neural networks (eSQNNs) is developed, and an entangledSlimmable QFL ( eSQFL) is proposed that communicates the superposition-coded parameters of eS- QNNs.\nExpand",
+        "authors": [
+          "Won Joon Yun",
+          "Jae Pyoung Kim",
+          "Joongheon Kim"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: A depth-controllable architecture of entangled slimmable quantum neural networks (eSQNNs) is developed, and an entangledSlimmable QFL ( eSQFL) is proposed that communicates the superposition-coded parameters of eS- QNNs.\nExpand",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "ed0b7054",
+        "title": "Impacto del desorden en los estados cuánticos de dos fotones generados en arreglos de guías de onda no lineales",
+        "url": "https://arxiv.org/pdf/2506.00213v1",
+        "abstract": "In an array of nonlinear waveguides, quantum states can be generated from classical states through spontaneous parametric down-conversion of photons. This work simulates and analyzes the effect of disorder on light propagation and its quantum correlations, implementing disorder in three system parameters: coupling, injection amplitude, and injection phase. It is determined that when light is injected into only one waveguide, disorder in the coupling increases localization and reduces dispersion. Moreover, in this case, propagation tends to remain ballistic, a characteristic feature of waveguide arrays. Conversely, disorder in the injection amplitude and phase tends to delocalize the wave function, with the latter having a more pronounced effect. Finally, it is observed that quantum correlations, obtained from the correlation matrix, are robust in the presence of disorder, particularly the null elements.   -- En un arreglo de guías de onda no lineales se pueden generar estados cuánticos a partir de estados clásicos mediante la conversión paramétrica descendente espontánea de fotones. En este trabajo se simula y analiza el efecto del desorden en la propagación de la luz y sus correlaciones cuánticas, implementando desorden en tres perfiles del sistema: acoplamiento, amplitud de inyección y fase de inyección. Se determina que, cuando se inyecta solamente una guía de onda, el desorden en el acoplamiento aumenta la localización y disminuye la dispersión. Además, en este caso se preserva la propagación con tendencia a ser balística, lo cual es característico de arreglos de guías de onda. Contrariamente, el desorden en la amplitud y fase de inyección tienden a deslocalizar la función de onda, siendo el efecto mayor en el último caso. Finalmente, se observa que las correlaciones cuánticas, obtenidas a partir de la matriz de correlación, son robustas ante la presencia de desorden, en particular los elementos nulos.",
+        "authors": [
+          "Jefferson Delgado-Quesada",
+          "Edgar A. Rojas-González"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "arxiv",
+        "content": "Full extracted content of Impacto del desorden en los estados cuánticos de dos fotones generados en arreglos de guías de onda no lineales. Source: verified PDF.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ],
+          "db_file_id": 17
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      }
+    ],
+    "prisma": {
+      "identification": {
+        "name": "Identification",
+        "count": 16,
+        "papers": [
+          "fc11f4e1",
+          "7e637f0f",
+          "b973f983",
+          "3bd8acb2",
+          "873f7d15",
+          "e30afe88",
+          "cbe744fe",
+          "e3057701",
+          "88975d51",
+          "e6778299",
+          "5036cd1a",
+          "33c06493",
+          "842e201e",
+          "2a21b28b",
+          "282d0fdd",
+          "ed0b7054"
+        ]
+      },
+      "duplicates_removed": {
+        "name": "Duplicates Removed",
+        "count": 0,
+        "papers": []
+      },
+      "screening": {
+        "name": "Screening",
+        "count": 0,
+        "papers": []
+      },
+      "excluded_screening": {
+        "name": "Excluded (Screening)",
+        "count": 0,
+        "papers": []
+      },
+      "eligibility": {
+        "name": "Eligibility",
+        "count": 0,
+        "papers": []
+      },
+      "excluded_eligibility": {
+        "name": "Excluded (Eligibility)",
+        "count": 0,
+        "papers": []
+      },
+      "included": {
+        "name": "Included",
+        "count": 0,
+        "papers": []
+      }
+    },
+    "step": "graph_completed",
+    "logs": [
+      "Sesión iniciada.",
+      "Protocolo de investigación creado.",
+      "Iniciando flujo de trabajo con LangGraph (v3)...",
+      "Ejecutando agentes: Screener -> Parser -> Graphiti -> Writer...",
+      "Procesamiento completado y reporte generado."
+    ],
+    "progress": 100,
+    "result_synthesis": "",
+    "documents": [
+      {
+        "id": "draft_md_graph_slr_32514d17",
+        "type": "markdown",
+        "title": "Draft Report - Entanglement in the Quantum Realm: A Systematic Literature Review",
+        "path": "outputs\\graph_slr_32514d17\\draft_report.md",
+        "created_at": "2026-01-05T01:25:42.263129",
+        "metadata": {}
+      },
+      {
+        "id": "pdf_graph_slr_32514d17",
+        "type": "pdf",
+        "title": "Final Report - Entanglement in the Quantum Realm: A Systematic Literature Review",
+        "path": "C:\\Users\\gamur\\OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE\\SciMind\\SciMind\\outputs\\graph_slr_32514d17\\final_report.pdf",
+        "created_at": "2026-01-05T01:25:42.264134",
+        "metadata": {}
+      }
+    ],
+    "artifacts": []
   }
 }
