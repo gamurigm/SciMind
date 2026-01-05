@@ -24,6 +24,7 @@ from app.api.endpoints.sessions import router as sessions_router
 from app.api.endpoints.rag import router as rag_router
 from app.api.endpoints.artifacts import router as artifacts_router
 from app.api.endpoints.editor import router as editor_router
+from app.api.endpoints.scraper import router as scraper_router
 
 # Configure logging
 logging.basicConfig(
@@ -100,6 +101,7 @@ app.include_router(sessions_router)
 app.include_router(rag_router)
 app.include_router(artifacts_router)
 app.include_router(editor_router)
+app.include_router(scraper_router)
 
 @app.get("/editor")
 async def get_editor():

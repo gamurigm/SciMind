@@ -56,7 +56,10 @@ class ModelFactory:
                 "AUTHORED_BY", "CO_AUTHORED_WITH", "USES_METHOD", "USES_ALGORITHM",
                 "PROPOSES", "ACHIEVES_RESULT", "EVALUATED_ON", "ADDRESSES_PROBLEM",
                 "HAS_LIMITATION", "BASED_ON_THEORY", "OUTPERFORMS", "COMPARED_TO",
-                "PUBLISHED_IN", "IN_CATEGORY", "CITES", "RELATED_TO"
+                "PUBLISHED_IN", "IN_CATEGORY", "CITES", "RELATED_TO",
+                "EXTENDS", "VALIDATES", "CONTRADICTS", "IMPLEMENTS", "MEASURED_BY",
+                "APPLIES_TO", "MITIGATES", "IDENTIFIES_GAP", "CATEGORIZES", 
+                "REVIEWS", "DISCOVERS", "HYPOTHESIZES"
             ],
             node_properties=["description"],
             relationship_properties=True,

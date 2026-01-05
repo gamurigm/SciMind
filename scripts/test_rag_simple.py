@@ -69,13 +69,14 @@ async def test_simple():
     # Step 4: Test embedding generation
     print("\n[STEP 4] Testing embedding generation...")
     try:
-        from app.services.rag_service import rag_service
+        from app.core.embedding_provider import NVIDIAEmbeddingProvider
         
-        test_text = "machine learning"
-        print(f"  -> Generating embedding for: '{test_text}'")
+        provider = NVIDIAEmbeddingProvider()
+        test_text = "mechanism to weigh input importance"
+        print(f"  -> Generating embedding for conceptual query: '{test_text}'")
         
         embeddings = await asyncio.wait_for(
-            rag_service.get_embeddings([test_text], input_type="query"),
+            provider.get_embeddings([test_text], input_type="query"),
             timeout=30.0
         )
         
@@ -98,14 +99,14 @@ async def test_simple():
         return
     
     # Step 5: Vector search
-    print("\n[STEP 5] Testing vector search...")
+    print("\n[STEP 5] Testing semantic search...")
     try:
         query_vector_str = "[" + ",".join(map(str, embeddings[0])) + "]"
         
         results = await asyncio.wait_for(
             conn.fetch(
                 """
-                SELECT title, (embedding <-> $1::vector) as distance
+                SELECT title, content, (embedding <-> $1::vector) as distance
                 FROM doc_sections
                 ORDER BY distance ASC
                 LIMIT 3
@@ -115,10 +116,13 @@ async def test_simple():
             timeout=10.0
         )
         
-        print(f"  -> Found {len(results)} results:")
+        print(f"  -> Found {len(results)} results for idea '{test_text}':")
         for i, r in enumerate(results, 1):
             sim = 1 - r['distance'] if r['distance'] else 0
+            # Clean content for preview
+            preview = r['content'].replace('\n', ' ')[:150]
             print(f"     {i}. [{sim:.3f}] {r['title']}")
+            print(f"        Content: \"{preview}...\"")
             
     except Exception as e:
         print(f"  -> ERROR: {e}")

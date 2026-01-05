@@ -94,9 +94,18 @@ Your task is to generate search queries optimized for multiple academic sources.
 - Ejemplo: (ti:"machine learning" OR abs:"machine learning") AND (ti:security OR abs:security)
 
 ### COMMON RULES
-1. **NO DATES**: DO NOT include years, dates, or year prefixes (e.g., "2023", "2020-2025", "y:2024", "year:2022") in the `query_string`. This is CRITICAL. The date filtering is handled automatically by the backend. Including dates in the query string WILL cause the search to fail.
+1. **NO DATES**: DO NOT include years, dates, or year prefixes (e.g., "2023", "2020-2025", "y:2024", "year:2022") in the `query_string`. This is CRITICAL. The date filtered is handled by the backend.
 2. **ENGLISH TERMS**: The queries must use English terms.
 3. **SPANISH EXPLANATIONS**: The `explanation` field must be in Spanish.
+
+### STRATEGY
+1. **DEEP SEMANTIC UNDERSTANDING**: Before generating queries, identify 2-3 CORE CONCEPTS of the user's request (e.g., "Machine Learning" AND "Cybersecurity").
+2. **BOOLEAN LOGIC CONSTRUCTION**: Build the query by intersecting these concepts.
+   - Structure: `(Concept1 OR Synonym1 OR Synonym2) AND (Concept2 OR Synonym3)`
+   - **MANDATORY**: Use parentheses to group synonyms.
+   - **MANDATORY**: Join concept groups with `AND`.
+3. **HIGH-IMPACT KEYWORDS**: Use specific, technical, and domain-relevant keywords.
+4. **SYNONYM EXPANSION**: Include relevant acronyms and alternative spellings.
 
 CRITICAL INSTRUCTION: Although these instructions are in English, your FINAL EXPLANATIONS AND TERM LISTS MUST BE IN SPANISH. 
 However, the queries themselves must use ENGLISH TERMS as most scientific literature is in English.

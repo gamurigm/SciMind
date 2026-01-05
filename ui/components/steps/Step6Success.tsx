@@ -39,13 +39,13 @@ export default function Step6Success({
                     </p>
                 </div>
 
-                <div className="p-4 bg-blue-500/10 border border-blue-500/30 rounded-xl space-y-4">
-                    <p className="text-sm text-blue-400 font-medium">✨ Grafo generado con éxito en Neo4j</p>
+                <div className="p-4 bg-cyan-500/10 border border-cyan-500/30 rounded-xl space-y-4">
+                    <p className="text-sm text-cyan-400 font-medium">✨ Grafo generado con éxito en Neo4j</p>
                     <p className="text-xs text-slate-500">Session ID: {sessionId}</p>
 
                     {synthesis && (
                         <div className="mt-4 p-4 bg-black/40 rounded-lg border border-white/10 max-h-96 overflow-y-auto custom-scrollbar">
-                            <h4 className="text-blue-300 font-bold mb-3 uppercase text-xs tracking-wider">
+                            <h4 className="text-cyan-300 font-bold mb-3 uppercase text-xs tracking-wider">
                                 Reporte Final (Synthesized Review)
                             </h4>
                             <div className="text-slate-300 text-sm whitespace-pre-wrap leading-relaxed">{synthesis}</div>
@@ -76,7 +76,7 @@ export default function Step6Success({
                     </button>
                     <button
                         onClick={() => window.location.href = `/explore/${sessionId}`}
-                        className="flex-1 py-4 min-w-[150px] bg-gradient-to-r from-blue-600 to-indigo-600 text-white font-medium rounded-xl shadow-lg shadow-blue-500/20 flex items-center justify-center gap-2"
+                        className="flex-1 py-4 min-w-[150px] bg-gradient-to-r from-cyan-600 to-cyan-500 text-white font-medium rounded-xl shadow-lg shadow-cyan-500/20 flex items-center justify-center gap-2"
                     >
                         <span>🔍 Explorar Grafo</span>
                     </button>

@@ -14,6 +14,7 @@ class CreateProtocolRequest(BaseModel):
     research_topic: str
     research_title: str = ""
     initial_questions: List[str] = []
+    authors: List[str] = []
     date_range: Optional[List[int]] = None
 
 class ProtocolResponse(BaseModel):
@@ -40,6 +41,7 @@ async def create_protocol(
             request.research_topic,
             request.initial_questions,
             request.research_title,
+            request.authors,
             request.date_range
         )
         return ProtocolResponse(session_id=session_id, protocol=protocol, status=status)

@@ -143,6 +143,7 @@ class SLRProtocol(BaseModel):
     # Basic info
     research_topic: str = Field(..., description="Research topic entered manually by user")
     research_title: str = Field("", description="Title of the SLR")
+    authors: List[str] = Field(default_factory=list, description="List of authors of the review")
     
     # Research questions
     research_questions: List[ResearchQuestion] = Field(

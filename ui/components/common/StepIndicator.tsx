@@ -15,7 +15,7 @@ export default function StepIndicator({ currentStep }: StepIndicatorProps) {
                 <React.Fragment key={i}>
                     <div className="flex items-center gap-2">
                         <div
-                            className={`w-8 h-8 rounded-full flex items-center justify-center text-sm font-medium transition-all ${i + 1 <= currentStep ? "bg-blue-500 text-white" : "bg-white/10 text-white/50"
+                            className={`w-8 h-8 rounded-full flex items-center justify-center text-sm font-medium transition-all ${i + 1 <= currentStep ? "bg-gradient-to-r from-blue-500 to-cyan-500 text-white shadow-lg shadow-cyan-500/20" : "bg-white/10 text-white/50"
                                 }`}
                         >
                             {i + 1}

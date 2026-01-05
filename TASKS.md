@@ -117,3 +117,9 @@
 
 fix warnings:
 WARNING:tensorflow:From C:\Users\gamur\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+## Sprint 13: Integrated RAG Service (Completed)
+- [x] **RAG Integration**:
+    - [x] Integrar servicio de búsqueda vectorial (`/v1/retrieve`) en la interfaz de usuario.
+    - [x] Crear componente `ResearchAssistant` para búsqueda semántica desde el editor en vivo.
+    - [x] Permitir inserción directa de fragmentos recuperados en el editor Markdown.

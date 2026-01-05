@@ -20995,5 +20995,1721 @@
       }
     ],
     "artifacts": []
+  },
+  "slr_23aeebb4": {
+    "protocol": {
+      "research_topic": "etherum ley genius",
+      "research_title": "SLR: etherum ley genius",
+      "research_questions": [],
+      "objectives": [],
+      "criteria": {
+        "inclusion": [
+          {
+            "id": "IC1",
+            "description": "Artículos publicados en los últimos 5 años (2021-2026)"
+          },
+          {
+            "id": "IC2",
+            "description": "Trabajos académicos de fuentes primarias"
+          }
+        ],
+        "exclusion": [
+          {
+            "id": "EC1",
+            "description": "Artículos previos a 2021"
+          },
+          {
+            "id": "EC2",
+            "description": "Literatura gris o no académica"
+          }
+        ]
+      },
+      "quality_criteria": {
+        "criteria": [
+          {
+            "id": "Q1",
+            "question": "Is the research objective clearly stated?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q2",
+            "question": "Is the methodology adequately described?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q3",
+            "question": "Are the results clearly presented?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q4",
+            "question": "Are limitations discussed?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q5",
+            "question": "Are conclusions supported by data?",
+            "max_score": 1,
+            "weight": 1.0
+          }
+        ],
+        "min_score_threshold": 0.6
+      },
+      "search_strategy": {
+        "primary_terms": [
+          "ethereum",
+          "ley",
+          "genius"
+        ],
+        "synonyms": {
+          "ethereum": [
+            "eth",
+            "ether"
+          ],
+          "genius": [
+            "intelligence",
+            "artificial_intelligence"
+          ]
+        },
+        "boolean_query": "ethereum AND (genius OR intelligence OR artificial_intelligence)",
+        "source_queries": [
+          {
+            "source": "arxiv",
+            "query_string": "(ti:ethereum OR abs:ethereum) AND (ti:genius OR abs:genius)",
+            "explanation": "Se buscan artículos en arXiv relacionados con Ethereum y genialidad, es decir, inteligencia artificial."
+          },
+          {
+            "source": "semantic_scholar",
+            "query_string": "\"ethereum\" \"genius\"",
+            "explanation": "Se buscan artículos en Semantic Scholar relacionados con Ethereum y genialidad, es decir, inteligencia artificial."
+          }
+        ]
+      },
+      "active_sources": [
+        "arxiv",
+        "semantic_scholar"
+      ],
+      "date_range": [
+        2021,
+        2026
+      ],
+      "languages": [
+        "en",
+        "es"
+      ]
+    },
+    "papers": [
+      {
+        "id": "58a2e1e5",
+        "title": "Crossing the digital era by analyzing cryptocurrency and blockchain law in modern jurisprudence through local genius 6.0 ideas Internet of things (Iot)",
+        "url": "http://j-innovative.org/index.php/Innovative/article/view/7879",
+        "abstract": "Mengingat revolusi digital, kebangkitan cryptocurrency dan teknologi blockchain telah mengubah lanskap keuangan dan hukum secara signifikan. Namun, tantangan hukum yang …",
+        "authors": [
+          "MT Syaeh",
+          "F Fahriany"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: Mengingat revolusi digital, kebangkitan cryptocurrency dan teknologi blockchain telah mengubah lanskap keuangan dan hukum secara signifikan. Namun, tantangan hukum yang …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "4e2f532c",
+        "title": "El disputado terreno de la creatividad",
+        "url": "https://biblioteca-repositorio.clacso.edu.ar/bitstream/CLACSO/250722/1/Creatividad-en-conflicto.pdf?fbclid=IwZXh0bgNhZW0CMTAAAR3YPdJ-w-PHlMWE61h8s4Bs7FJU0lLNjF1FmxRuX9PPHX0vG1MZnYe3JNo_aem_v-yVSdmuKNEnSpdebrzSRQ#page=36",
+        "abstract": "… , algunas reglas básicas sobre leyes y contratos, y algunas … , combatidos por los que exigen leyes de propiedad intelectual … los productos creativos con leyes de propiedad intelectual y …",
+        "authors": [
+          "G Yúdice"
+        ],
+        "year": null,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … , algunas reglas básicas sobre leyes y contratos, y algunas … , combatidos por los que exigen leyes de propiedad intelectual … los productos creativos con leyes de propiedad intelectual y …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "c16a0114",
+        "title": "El gesto criptográfico: reflexiones en torno a la emergencia del criptoarte",
+        "url": "https://books.google.com/books?hl=en&lr=&id=In59EAAAQBAJ&oi=fnd&pg=PP14&dq=ethereum+ley+genius&ots=kbN4XfWDrL&sig=_poYwgTg41Zw80fme8PMU4f08RI",
+        "abstract": "… La diferencia con Bitcoin es que Ethereum no solo permite … La ley, o mejor dicho, la función normativa de la ley es … aquello que antiguamente se llamaba el genius loci, esa “atmósfera” …",
+        "authors": [
+          "M Belgrano"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … La diferencia con Bitcoin es que Ethereum no solo permite … La ley, o mejor dicho, la función normativa de la ley es … aquello que antiguamente se llamaba el genius loci, esa “atmósfera” …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "a69688b3",
+        "title": "Rapport de droit comparé des législations relatives à la technologie Blockchain",
+        "url": "https://hal.science/hal-05156733/",
+        "abstract": "… sillage de Bitcoin et d’Ethereum. Certains se sont distingués … GENIUS Act sont identiques, à quelques exceptions près33. De ces deux propositions de texte, c’est finalement le GENIUS …",
+        "authors": [
+          "P Barban",
+          "F Leplat",
+          "M Redon-Magloire",
+          "T Leriche"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … sillage de Bitcoin et d’Ethereum. Certains se sont distingués … GENIUS Act sont identiques, à quelques exceptions près33. De ces deux propositions de texte, c’est finalement le GENIUS …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "b8d8035c",
+        "title": "Geniuses at War: Bletchley Park, Colossus, and the Dawn of the Digital Age",
+        "url": "https://books.google.com/books?hl=en&lr=&id=ro__DwAAQBAJ&oi=fnd&pg=PA3&dq=ethereum+ley+genius&ots=jdVUJgGiEM&sig=lp21BDvIb3IYDnoDBzpof6i_k50",
+        "abstract": "… He added, \"Denniston is not only the best man we have had, but he is the only one we have left with special genius for this work. We shall not be able to retain him in a subordinate …",
+        "authors": [
+          "DA Price"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … He added, \"Denniston is not only the best man we have had, but he is the only one we have left with special genius for this work. We shall not be able to retain him in a subordinate …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "52ea43ad",
+        "title": "Factores determinantes de los rendimientos de las principales criptomonedas",
+        "url": "https://repositorio.esan.edu.pe/items/91dd7cdb-a8a6-489f-9b2c-d0b48c4a18b1",
+        "abstract": "… Como parte de nuestro enfoque, también hemos incorporado el análisis de Ether (ETH), … La implementación de la Ley GENIUS introduce un marco regulatorio más claro y sólido …",
+        "authors": [
+          "JLJ Fernandez Falero",
+          "LF Vidal Alkon"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … Como parte de nuestro enfoque, también hemos incorporado el análisis de Ether (ETH), … La implementación de la Ley GENIUS introduce un marco regulatorio más claro y sólido …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "06323c89",
+        "title": "The genius of women: From overlooked to changing the world",
+        "url": "https://books.google.com/books?hl=en&lr=&id=q-UlEAAAQBAJ&oi=fnd&pg=PA1&dq=ethereum+ley+genius&ots=0Np9WpymYb&sig=4CH7a62xpVOPERd8PiwQtiN9Uhk",
+        "abstract": "… Even though I had been studying and pondering the subject, I hadn't fully shaken free of that concept, and I caught myself thinking that Dunkley didn't look like a genius scientist at all. …",
+        "authors": [
+          "J Kaplan"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … Even though I had been studying and pondering the subject, I hadn't fully shaken free of that concept, and I caught myself thinking that Dunkley didn't look like a genius scientist at all. …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "19719a65",
+        "title": "Urban Morphology: The Significance of Urban Space History",
+        "url": "https://www.mdpi.com/2073-445X/14/4/683",
+        "abstract": "… nature; such an “animated place” (genius loci) is then primarily based on the perceptions, … self-confirming images lead to a “phenomenology of the genius loci” [16,17]. This independent …",
+        "authors": [
+          "K Ley"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … nature; such an “animated place” (genius loci) is then primarily based on the perceptions, … self-confirming images lead to a “phenomenology of the genius loci” [16,17]. This independent …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "16c51ebf",
+        "title": "Revising Our Concepts About Reality",
+        "url": "https://books.google.com/books?hl=en&lr=&id=cIrAEAAAQBAJ&oi=fnd&pg=PA206&dq=ethereum+ley+genius&ots=BMlgHLLqdA&sig=u6L9exuv1BY8nlZoRjhD7zzoM5U",
+        "abstract": "… waves in the luminiferous ether. By 1887 Michelson and Morley had shown that the ether did not exist… But true genius is a persistent fount of paradigm-shattering creativity that defies our …",
+        "authors": [
+          "D RADIN"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … waves in the luminiferous ether. By 1887 Michelson and Morley had shown that the ether did not exist… But true genius is a persistent fount of paradigm-shattering creativity that defies our …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "be1ceddc",
+        "title": "My Years with Townes Van Zandt: Music, Genius and Rage",
+        "url": "https://books.google.com/books?hl=en&lr=&id=TQh4EQAAQBAJ&oi=fnd&pg=PR5&dq=ethereum+ley+genius&ots=t4sq64e15x&sig=U-JpCgKYI22a4QaBDVhPpAklHQk",
+        "abstract": "… takes us beyond the cliché of the tortured genius. We learn that Townes's battle with his … join his journey to understanding the complex genius of one of America's great songwriters.\" …",
+        "authors": [
+          "HF Eggers"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … takes us beyond the cliché of the tortured genius. We learn that Townes's battle with his … join his journey to understanding the complex genius of one of America's great songwriters.\" …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "c8a46f45",
+        "title": "Arquímedes: la fama etérea Archimedes: the ethereal fame",
+        "url": "https://revistas.unam.mx/index.php/inter/article/download/92508/81067/290925",
+        "abstract": "… His name summoned genius, although most of the time what sustained it was unknown to … él, pero sin vincularlos con los aspectos disciplinarios (leyes de las palancas, del equilibrio, …",
+        "authors": [
+          "JR Martínez"
+        ],
+        "year": null,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full extracted content of Arquímedes: la fama etérea Archimedes: the ethereal fame. Source: verified PDF.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ],
+          "db_file_id": 12
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "19ae5310",
+        "title": "Análisis de las Stablecoin Centralizadas y Distribuidas: Caso Comparativo de USDT y DAI",
+        "url": "https://docta.ucm.es/entities/publication/94a52a5c-6c1d-4d42-beec-6be30305d583",
+        "abstract": "… La volatilidad inherente de las principales criptomonedas, en particular Bitcoin (BTC) y Ether (ETH), … UU., regulaciones como la GENIUS Act apuntalan el dominio del dólar en pagos …",
+        "authors": [
+          "R Torrez Huanca"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … La volatilidad inherente de las principales criptomonedas, en particular Bitcoin (BTC) y Ether (ETH), … UU., regulaciones como la GENIUS Act apuntalan el dominio del dólar en pagos …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "f4a721e6",
+        "title": "Blockchain humanitarianism and crypto-colonialism",
+        "url": "https://www.cell.com/patterns/fulltext/S2666-3899(21)00305-6",
+        "abstract": "… , has described Buterin as “a genius alien that [has] … ’s Ethereum blockchain. Buterin’s innovation was to allow any developer to launch other coins or digital applications on Ethereum. …",
+        "authors": [
+          "O Jutel"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … , has described Buterin as “a genius alien that [has] … ’s Ethereum blockchain. Buterin’s innovation was to allow any developer to launch other coins or digital applications on Ethereum. …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "9a3ffcde",
+        "title": "Ars Congressus Cum Daemone: Aleister Crowley and the Knowledge and Conversation of the Holy Guardian Angel",
+        "url": "https://er.ceres.rub.de/index.php/ER/article/view/10265",
+        "abstract": "… knowledge in Crow- [2] ley’s writings, both published and … myself to my higher and Divine Genius, and that in this event I … of the Firmament, and of the Ether: upon the Earth and under …",
+        "authors": [
+          "H Bogdan"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … knowledge in Crow- [2] ley’s writings, both published and … myself to my higher and Divine Genius, and that in this event I … of the Firmament, and of the Ether: upon the Earth and under …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "fd0e9625",
+        "title": "Secrets of the Stones",
+        "url": "https://books.google.com/books?hl=en&lr=&id=Lu8WEQAAQBAJ&oi=fnd&pg=PA1&dq=ethereum+ley+genius&ots=MJ07vdhQuS&sig=vFJTXvAhxAoBu-UTu5ZKjmbkOHk",
+        "abstract": "… That symbol represents ley lines,\" replied Jonathan. \"As you know, ley lines are invisible … Taken in contest with other symbols on this stone, I believe the ley lines point to Stonehenge…",
+        "authors": [
+          "PW Taylor"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … That symbol represents ley lines,\" replied Jonathan. \"As you know, ley lines are invisible … Taken in contest with other symbols on this stone, I believe the ley lines point to Stonehenge…",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "ec5a9f23",
+        "title": "Archimedes: the ethereal fame",
+        "url": "https://www.scielo.org.mx/scielo.php?pid=S2448-57052025000300167&script=sci_abstract&tlng=en",
+        "abstract": "… His name summoned genius, although most of the time what sustained it was unknown to … él, pero sin vincularlos con los aspectos disciplinarios (leyes de las palancas, del equilibrio, …",
+        "authors": [
+          "E Martínez",
+          "J Rafael"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … His name summoned genius, although most of the time what sustained it was unknown to … él, pero sin vincularlos con los aspectos disciplinarios (leyes de las palancas, del equilibrio, …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "39fe1132",
+        "title": "'Elegies': Blackwood's Edinburgh Magazine, 154 (September 1875), 345–360",
+        "url": "https://www.taylorfrancis.com/chapters/edit/10.4324/9781003199922-31/elegies-joanne-shattock-joanne-wilkes-katherine-newey-valerie-sanders",
+        "abstract": "… mourn the heirs of the kingdom of genius; and, among these, Shelley’s lamentation over the … bay-leaf with the cypress for the tomb of genius; but none has been able to hang his garland …",
+        "authors": [
+          "J Shattock",
+          "J Wilkes",
+          "K Newey"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … mourn the heirs of the kingdom of genius; and, among these, Shelley’s lamentation over the … bay-leaf with the cypress for the tomb of genius; but none has been able to hang his garland …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "e4a3eb7f",
+        "title": "The power law: Venture capital and the making of the new future",
+        "url": "https://books.google.com/books?hl=en&lr=&id=FqVPEAAAQBAJ&oi=fnd&pg=PA1&dq=ethereum+ley+genius&ots=2QFBKmgPFU&sig=cL7bEk0v0WD23PmBecPBwV9A2Gg",
+        "abstract": "… The truth is that the distinguishing genius of the Valley lies not in its capacity for invention, … A team of Shockley engineers stood ready to quit the company, Kleiner would explain in his …",
+        "authors": [
+          "S Mallaby"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … The truth is that the distinguishing genius of the Valley lies not in its capacity for invention, … A team of Shockley engineers stood ready to quit the company, Kleiner would explain in his …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "4f7f3673",
+        "title": "The Network State, Exit, and the Political Economy of Venture Capital",
+        "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/anti.70069",
+        "abstract": "… The density of founders and funders in Silicon Valley … ics, or the study of “genius”. Its legacy of technological innovation … digital identity management, Ethereum-based social networking …",
+        "authors": [
+          "O Jutel"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … The density of founders and funders in Silicon Valley … ics, or the study of “genius”. Its legacy of technological innovation … digital identity management, Ethereum-based social networking …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "d5d37f17",
+        "title": "Before Superman: Superhumans of the Radium Age",
+        "url": "https://books.google.com/books?hl=en&lr=&id=Z6YyEQAAQBAJ&oi=fnd&pg=PR9&dq=ethereum+ley+genius&ots=o4U3xByrZK&sig=AbgYdBwRsWGwas8DuapL81FomYk",
+        "abstract": "… Hugo Gernsback gives us Ralph 124C 41+, a benevolent super-genius inventor who dwells … Thea von Harbou’s genius scientist, Rotwang, is even less conscientious in his scheming; …",
+        "authors": [
+          "J Glenn"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … Hugo Gernsback gives us Ralph 124C 41+, a benevolent super-genius inventor who dwells … Thea von Harbou’s genius scientist, Rotwang, is even less conscientious in his scheming; …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "01633077",
+        "title": "Toward Understanding Asset Flows in Crypto Money Laundering Through the Lenses of Ethereum Heists",
+        "url": "https://www.semanticscholar.org/paper/Toward-Understanding-Asset-Flows-in-Crypto-Money-of-Wu-Lin/59f2daf1a6a26b7085b2f21e5c5571a50491b66c",
+        "abstract": "A framework named XBlockFlow is proposed which identifies ML addresses starting from Ethereum heist incidents and obtains the first detailed Ethereum ML dataset, and conducts a comprehensive feature and evolution analysis on the $\\textit {EthereumHeist}$ dataset according to the three main phases of ML.\nExpand",
+        "authors": [
+          "Jiajing Wu",
+          "Dan-yan Lin",
+          "Bowen Song"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: A framework named XBlockFlow is proposed which identifies ML addresses starting from Ethereum heist incidents and obtains the first detailed Ethereum ML dataset, and conducts a comprehensive feature and evolution analysis on the $\\textit {EthereumHeist}$ dataset according to the three main phases of ML.\nExpand",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "b071f722",
+        "title": "Fishing for Fraudsters: Uncovering Ethereum Phishing Gangs With Blockchain Data",
+        "url": "https://www.semanticscholar.org/paper/Fishing-for-Fraudsters%3A-Uncovering-Ethereum-Gangs-Liu-Chen/4cf6091cddc42739e06661be0495be1d33c8a6bb",
+        "abstract": "This paper characterizes and detects Ethereum phishing gangs, and introduces a novel detection model named PGDetector, which can find out the potential risky accounts sharing close relationships within the seed’s community based on genetic algorithm optimization.\nExpand",
+        "authors": [
+          "Jieli Liu",
+          "Jinze Chen",
+          "Jiajing Wu",
+          "Zhiying Wu",
+          "Junyuan Fang",
+          "Zibin Zheng"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: This paper characterizes and detects Ethereum phishing gangs, and introduces a novel detection model named PGDetector, which can find out the potential risky accounts sharing close relationships within the seed’s community based on genetic algorithm optimization.\nExpand",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "0cafcbc8",
+        "title": "Adaptive Attention-Based Graph Representation Learning to Detect Phishing Accounts on the Ethereum Blockchain",
+        "url": "https://www.semanticscholar.org/paper/Adaptive-Attention-Based-Graph-Representation-to-on-Sun-Liu/6c28c2087c1a496b0783975003624c7de6509213",
+        "abstract": "Attention-based graphical representation learning approach (ABGRL) is presented, which extracts different feature information by means of multiple channels, and fuses the different feature information using adaptive attention convolution to select the feature information that has the greatest impact on the downstream task.\nExpand",
+        "authors": [
+          "Haojie Sun",
+          "Zhaowei Liu",
+          "Shenqiang Wang",
+          "Haiyang Wang"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: Attention-based graphical representation learning approach (ABGRL) is presented, which extracts different feature information by means of multiple channels, and fuses the different feature information using adaptive attention convolution to select the feature information that has the greatest impact on the downstream task.\nExpand",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "c11b16d6",
+        "title": "Ponziguard: Detecting Ponzi Schemes on Ethereum with Contract Runtime Behavior Graph (CRBG)",
+        "url": "https://www.semanticscholar.org/paper/Ponziguard%3A-Detecting-Ponzi-Schemes-on-Ethereum-Liang-Chen/2a273f102fde7c8e697f830e0cf3de47245a7d45",
+        "abstract": "Inspired by the observation that a contract's runtime behavior is more effective in disguising Ponzi contracts from the innocent contracts, Ponzi-Guard establishes a comprehensive graph representation called contract runtime behavior graph (CRBG), to accurately depict the behavior of Ponzi contracts.\nExpand",
+        "authors": [
+          "Ruichao Liang",
+          "Jing Chen",
+          "Cong Wu"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: Inspired by the observation that a contract's runtime behavior is more effective in disguising Ponzi contracts from the innocent contracts, Ponzi-Guard establishes a comprehensive graph representation called contract runtime behavior graph (CRBG), to accurately depict the behavior of Ponzi contracts.\nExpand",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "d761e1b3",
+        "title": "Paper 1: Detecting Ponzi Schemes on Ethereum: Towards Healthier Blockchain Technology",
+        "url": "https://www.semanticscholar.org/paper/Paper-1%3A-Detecting-Ponzi-Schemes-on-Ethereum%3A-Joshi/c17531ffbbedf214a6ff0b57c361b47b3d777878",
+        "abstract": "Smart contracts can disguise Ponzi schemes in which only few out of hundreds of participants make profit from a contract and regulators may be unable to deter the creators of Ponzi schemes.\nExpand",
+        "authors": [
+          "Aditya Joshi"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: Smart contracts can disguise Ponzi schemes in which only few out of hundreds of participants make profit from a contract and regulators may be unable to deter the creators of Ponzi schemes.\nExpand",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "1e14bd3b",
+        "title": "GrabPhisher: Phishing Scams Detection in Ethereum via Temporally Evolving GNNs",
+        "url": "https://www.semanticscholar.org/paper/GrabPhisher%3A-Phishing-Scams-Detection-in-Ethereum-Zhang-Sui/418444436bc32344e762ffd9c36a39bbaed5a55f",
+        "abstract": "This article proposes a novel evolve-based phishing scams detection method (named GrabPhisher) that extracts temporal features of accounts and captures information about the dynamic topology of the graph as it evolves and can build the evolutionary pattern of accounts trading on Ethereum as a diffusion network graph in continuous time.\nExpand",
+        "authors": [
+          "Jiale Zhang",
+          "Hao Sui",
+          "Xiaobing Sun",
+          "Chunpeng Ge",
+          "Lu Zhou",
+          "Willy Susilo"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: This article proposes a novel evolve-based phishing scams detection method (named GrabPhisher) that extracts temporal features of accounts and captures information about the dynamic topology of the graph as it evolves and can build the evolutionary pattern of accounts trading on Ethereum as a diffusion network graph in continuous time.\nExpand",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "0e8ee301",
+        "title": "Decentralization of Ethereum's Builder Market",
+        "url": "https://www.semanticscholar.org/paper/Decentralization-of-Ethereum's-Builder-Market-Yang-Nayak/6f0657d4d2dde3908c9c0f270938f11f9b142dd9",
+        "abstract": "This empirical study quantifies the significant proposer losses within the centralized builder market and challenges the belief that this is acceptable, and reveals the incentive issue within the current MEV supply chain and its implications for builder centralization and proposer losses.\nExpand",
+        "authors": [
+          "Sen Yang",
+          "Kartik Nayak",
+          "Fan Zhang"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: This empirical study quantifies the significant proposer losses within the centralized builder market and challenges the belief that this is acceptable, and reveals the incentive issue within the current MEV supply chain and its implications for builder centralization and proposer losses.\nExpand",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "2cbe23d9",
+        "title": "Who Wins Ethereum Block Building Auctions and Why?",
+        "url": "https://www.semanticscholar.org/paper/Who-Wins-Ethereum-Block-Building-Auctions-and-Why-%C3%96z-Sui/42ca211e6939b5ec95c1d4c6f88b88fe502e9c47",
+        "abstract": "",
+        "authors": [
+          "Burak Öz",
+          "Danning Sui",
+          "Thomas Thiery",
+          "Florian Matthes"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: ",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "beda754d",
+        "title": "Not your Type! Detecting Storage Collision Vulnerabilities in Ethereum Smart Contracts",
+        "url": "https://www.semanticscholar.org/paper/Not-your-Type!-Detecting-Storage-Collision-in-Smart-Ruaro-Gritti/dabe9b8e1a1484bdbaf1beacef452c3e8bd32eab",
+        "abstract": "A novel analysis system that discovers and investigates the impact of storage collision vulnerabilities at scale, and uncovers more than $6 million of novel, previously unreported potential financial damage caused by storage collision vulnerabilities.\nExpand",
+        "authors": [
+          "Nicola Ruaro",
+          "Fabio Gritti",
+          "Robert McLaughlin",
+          "Ilya Grishchenko",
+          "Christopher Kruegel",
+          "Giovanni Vigna"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: A novel analysis system that discovers and investigates the impact of storage collision vulnerabilities at scale, and uncovers more than $6 million of novel, previously unreported potential financial damage caused by storage collision vulnerabilities.\nExpand",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "715cc888",
+        "title": "On the efficiency and its drivers in the cryptocurrency market: the case of Bitcoin and Ethereum",
+        "url": "https://www.semanticscholar.org/paper/On-the-efficiency-and-its-drivers-in-the-market%3A-of-Mokni-Montasser/a553e566c3a87ea8089caca39c478f96d43fb91b",
+        "abstract": "",
+        "authors": [
+          "Khaled Mokni",
+          "Ghassen El Montasser",
+          "A. Ajmi",
+          "Elie Bouri"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: ",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      }
+    ],
+    "prisma": {
+      "identification": {
+        "name": "Identification",
+        "count": 30,
+        "papers": [
+          "58a2e1e5",
+          "4e2f532c",
+          "c16a0114",
+          "a69688b3",
+          "b8d8035c",
+          "52ea43ad",
+          "06323c89",
+          "19719a65",
+          "16c51ebf",
+          "be1ceddc",
+          "c8a46f45",
+          "19ae5310",
+          "f4a721e6",
+          "9a3ffcde",
+          "fd0e9625",
+          "ec5a9f23",
+          "39fe1132",
+          "e4a3eb7f",
+          "4f7f3673",
+          "d5d37f17",
+          "01633077",
+          "b071f722",
+          "0cafcbc8",
+          "c11b16d6",
+          "d761e1b3",
+          "1e14bd3b",
+          "0e8ee301",
+          "2cbe23d9",
+          "beda754d",
+          "715cc888"
+        ]
+      },
+      "duplicates_removed": {
+        "name": "Duplicates Removed",
+        "count": 0,
+        "papers": []
+      },
+      "screening": {
+        "name": "Screening",
+        "count": 0,
+        "papers": []
+      },
+      "excluded_screening": {
+        "name": "Excluded (Screening)",
+        "count": 0,
+        "papers": []
+      },
+      "eligibility": {
+        "name": "Eligibility",
+        "count": 0,
+        "papers": []
+      },
+      "excluded_eligibility": {
+        "name": "Excluded (Eligibility)",
+        "count": 0,
+        "papers": []
+      },
+      "included": {
+        "name": "Included",
+        "count": 0,
+        "papers": []
+      }
+    },
+    "step": "graph_completed",
+    "logs": [
+      "Sesión iniciada.",
+      "Protocolo de investigación creado.",
+      "Iniciando flujo de trabajo con LangGraph (v3)...",
+      "Ejecutando agentes: Screener -> Parser -> Graphiti -> Writer...",
+      "Procesamiento completado y reporte generado."
+    ],
+    "progress": 100,
+    "result_synthesis": "",
+    "documents": [
+      {
+        "id": "draft_md_graph_slr_23aeebb4",
+        "type": "markdown",
+        "title": "Draft Report - Unlocking Ethereum's Potential: A Systematic Literature Review on Ley Genius Applications",
+        "path": "outputs\\graph_slr_23aeebb4\\draft_report.md",
+        "created_at": "2026-01-04T23:21:55.738811",
+        "metadata": {}
+      },
+      {
+        "id": "pdf_graph_slr_23aeebb4",
+        "type": "pdf",
+        "title": "Final Report - Unlocking Ethereum's Potential: A Systematic Literature Review on Ley Genius Applications",
+        "path": "C:\\Users\\gamur\\OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE\\SciMind\\SciMind\\outputs\\graph_slr_23aeebb4\\final_report.pdf",
+        "created_at": "2026-01-04T23:21:55.738811",
+        "metadata": {}
+      }
+    ],
+    "artifacts": []
+  },
+  "slr_eb18849b": {
+    "protocol": {
+      "research_topic": "le ley GENIUS y Ethereum relaciones, analisis invesciones y legales",
+      "research_title": "SLR: le ley GENIUS y Ethereum relaciones, analisis invesciones y legales",
+      "authors": [],
+      "research_questions": [],
+      "objectives": [],
+      "criteria": {
+        "inclusion": [
+          {
+            "id": "IC1",
+            "description": "Artículos publicados en los últimos 5 años (2021-2026)"
+          },
+          {
+            "id": "IC2",
+            "description": "Trabajos académicos de fuentes primarias"
+          }
+        ],
+        "exclusion": [
+          {
+            "id": "EC1",
+            "description": "Artículos previos a 2021"
+          },
+          {
+            "id": "EC2",
+            "description": "Literatura gris o no académica"
+          }
+        ]
+      },
+      "quality_criteria": {
+        "criteria": [
+          {
+            "id": "Q1",
+            "question": "Is the research objective clearly stated?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q2",
+            "question": "Is the methodology adequately described?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q3",
+            "question": "Are the results clearly presented?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q4",
+            "question": "Are limitations discussed?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q5",
+            "question": "Are conclusions supported by data?",
+            "max_score": 1,
+            "weight": 1.0
+          }
+        ],
+        "min_score_threshold": 0.6
+      },
+      "search_strategy": {
+        "primary_terms": [
+          "GENIUS",
+          "Ethereum",
+          "relaciones",
+          "inversiones",
+          "legales"
+        ],
+        "synonyms": {
+          "GENIUS": [
+            "GENIUS protocol",
+            "GENIUS network"
+          ],
+          "Ethereum": [
+            "Ethereum blockchain",
+            "Ethereum network"
+          ]
+        },
+        "boolean_query": "(GENIUS OR \"GENIUS protocol\") AND (Ethereum OR \"Ethereum blockchain\") AND (relaciones OR \"blockchain analysis\") AND (inversiones OR \"legal investments\")",
+        "source_queries": [
+          {
+            "source": "arxiv",
+            "query_string": "(ti:\"GENIUS protocol\" OR abs:\"GENIUS network\") AND (ti:\"Ethereum blockchain\" OR abs:\"Ethereum network\") AND (ti:relaciones OR abs:relaciones) AND (ti:inversiones OR abs:inversiones) AND (ti:legales OR abs:legales)",
+            "explanation": "Se busca analizar las relaciones entre el protocolo GENIUS y la red Ethereum, así como los análisis y las inversiones legales relacionadas con ambos."
+          },
+          {
+            "source": "semantic_scholar",
+            "query_string": "\"GENIUS protocol\" Ethereum \"blockchain analysis\" \"legal investments\"",
+            "explanation": "Se busca investigar las relaciones entre el protocolo GENIUS y la red Ethereum, así como los análisis y las inversiones legales relacionadas con ambos."
+          }
+        ]
+      },
+      "active_sources": [
+        "arxiv",
+        "semantic_scholar"
+      ],
+      "date_range": [
+        2021,
+        2026
+      ],
+      "languages": [
+        "en",
+        "es"
+      ]
+    },
+    "papers": [
+      {
+        "id": "89f93028",
+        "title": "Smart Contracts y Blockchain: Análisis y Cuestiones Jurídicas",
+        "url": "http://repositorio.ucjc.edu/handle/20.500.12020/1632",
+        "abstract": "… ser de aplicación a las relaciones jurídicas que mantienen los … be applicable to the legal relationships that subjects maintain … A semantic framework for the security analysis of ethereum …",
+        "authors": [
+          "J Martínez Boada"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "0661bf3f",
+        "title": "Análisis de la implementación de la tecnología blockchain en la industria de bienes raíces: perspectivas y desafíos para el sector fintech",
+        "url": "https://repository.eafit.edu.co/items/26968c43-60cf-48e0-a5a7-f6ea1cd7afa4",
+        "abstract": "… bitcoin o ethereum. … legal. Como indica la BBC, en septiembre del 2021, la Asamblea Legislativa de El Salvador aprobó una ley que establece el bitcoin como moneda de curso legal …",
+        "authors": [
+          "JC Useche Rojas"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "2b94db26",
+        "title": "Análisis del ecosistema cripto como alternativa de inversión en personas naturales",
+        "url": "http://repositorio.umariana.edu.co/handle/20.500.14112/28120",
+        "abstract": "… de la operación con criptomonedas, considerando a Ethereum, como la criptomonedas más … las investigaciones siguientes el enfoque está dirigido al Bitcoin, por medio del análisis de …",
+        "authors": [
+          "NA Enríquez Jurado",
+          "LD Ascuntar Narvaez"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "f7f33581",
+        "title": "CRIPTOMONEDAS. ANÁLISIS DE RENTABILIDAD Y RIESGO",
+        "url": "https://burjcdigital.urjc.es/bitstreams/3c5ad7df-df21-406a-b913-a4065bdf1147/download",
+        "abstract": "… Ethereum, una plataforma de contrato inteligente, tiene una DAO llamado \"The DAO\", que permite a los poseedores de tokens de Ethereum … inteligentes en la red Ethereum. Esta forma …",
+        "authors": [
+          "J Sanchez Felipe"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "329d678c",
+        "title": "Factores determinantes de los rendimientos de las principales criptomonedas",
+        "url": "https://repositorio.esan.edu.pe/items/91dd7cdb-a8a6-489f-9b2c-d0b48c4a18b1",
+        "abstract": "… hemos incorporado el análisis de Ether (ETH), considerada … especializada que incluye investigaciones sobre la tecnología … La implementación de la Ley GENIUS introduce un marco …",
+        "authors": [
+          "JLJ Fernandez Falero",
+          "LF Vidal Alkon"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "d011bcd4",
+        "title": "Análisis de las Stablecoin Centralizadas y Distribuidas: Caso Comparativo de USDT y DAI",
+        "url": "https://docta.ucm.es/entities/publication/94a52a5c-6c1d-4d42-beec-6be30305d583",
+        "abstract": "… La volatilidad inherente de las principales criptomonedas, en particular Bitcoin (BTC) y Ether (ETH), … UU., regulaciones como la GENIUS Act apuntalan el dominio del dólar en pagos …",
+        "authors": [
+          "R Torrez Huanca"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "1d226e22",
+        "title": "El disputado terreno de la creatividad",
+        "url": "https://biblioteca-repositorio.clacso.edu.ar/bitstream/CLACSO/250722/1/Creatividad-en-conflicto.pdf?fbclid=IwZXh0bgNhZW0CMTAAAR3YPdJ-w-PHlMWE61h8s4Bs7FJU0lLNjF1FmxRuX9PPHX0vG1MZnYe3JNo_aem_v-yVSdmuKNEnSpdebrzSRQ#page=36",
+        "abstract": "… proporcionan a todo el mundo, desde el creador individual a grandes compañías así como a las instituciones, una forma simple y estandarizada de otorgar permisos legales a sus …",
+        "authors": [
+          "G Yúdice"
+        ],
+        "year": null,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "fe738e65",
+        "title": "El doble",
+        "url": "https://books.google.com/books?hl=en&lr=&id=Lk_REAAAQBAJ&oi=fnd&pg=PA9&dq=le+ley+GENIUS+y+Ethereum+relaciones,+analisis+invesciones+y+legales&ots=ZmHerg723u&sig=h3BCm73zdZBLsaPa0IBVuoV7TBg",
+        "abstract": "… más allá en mi análisis del complejo de … investigaciones posteriores por nuestra parte.17 De estos casos marginales volvemos otra vez a los temas más fructíferos para nuestro análisis. …",
+        "authors": [
+          "O Rank"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "eb015584",
+        "title": "Antropología de la esperanza",
+        "url": "https://books.google.com/books?hl=en&lr=&id=KSBiEQAAQBAJ&oi=fnd&pg=PT4&dq=le+ley+GENIUS+y+Ethereum+relaciones,+analisis+invesciones+y+legales&ots=QkXEhDkvGP&sig=R1EWgxtl_8--OZDexsKXO1GKjjc",
+        "abstract": "… la plaza de alumno interno de Medicina legal, lo que le facilitó … Por tanto, enfocando el análisis existencial al modo como … Marcel: cierto común genius temporis opera sutilmente sobre …",
+        "authors": [
+          "PL Entralgo"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "8663a0a2",
+        "title": "Ciudades del futuro: Inteligentes, sostenibles y humanas",
+        "url": "https://books.google.com/books?hl=en&lr=&id=TijNEAAAQBAJ&oi=fnd&pg=PT6&dq=le+ley+GENIUS+y+Ethereum+relaciones,+analisis+invesciones+y+legales&ots=gAZnb1fN1j&sig=tOt4hDqH5_tva4gir6e4szsg3AY",
+        "abstract": "… , y su infraestructura informática es la blockchain Ethereum (volveremos sobre esto en el … análisis e investigaciones antropológicas, ya que rompía con el concepto habitual de juego …",
+        "authors": [
+          "L Bellocchio"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "77834302",
+        "title": "Carlos Andrés Dávila Romo",
+        "url": "",
+        "abstract": "",
+        "authors": [
+          "DFM Bolívar",
+          "FMÁ Hernández"
+        ],
+        "year": null,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "16ca223e",
+        "title": "Criptomonedas al día. La guía sobre Bitcoin y la nueva economía digital",
+        "url": "",
+        "abstract": "",
+        "authors": [
+          "B Armstrong"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "3a8569b4",
+        "title": "Los orígenes del cristianismo hispano a través de los cánones del Concilio de Elvira.",
+        "url": "https://digitum.um.es/server/api/core/bitstreams/1bc6c885-352d-4d5c-81f7-e6c7c114aced/content",
+        "abstract": "… el foco de atención en las relaciones sociales entre cristianos, … En resumen, el análisis circunstancial y contextual en el que … el que el culto al genius del emperador debía ser adorado …",
+        "authors": [
+          "ML Muñoz",
+          "RG Fernández"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "f383a120",
+        "title": "Diseño de recubrimiento con base en lirio acuático como elemento termorregulador para la vivienda de la región lacustre del estado de Michoacán. Zona de …",
+        "url": "https://tesiunamdocumentos.dgb.unam.mx/ptd2022/diciembre/0833688/0833688.pdf",
+        "abstract": "Resumen En los sistemas constructivos tradicionales que existen en la arquitectura vernácula con tierra sus recubrimientos son una parte esencial e importante en la protección física …",
+        "authors": [
+          "AMC Constantino"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "e7c81b2d",
+        "title": "Los orígenes del cristianismo hispano a través de los cánones del concilio de Elvira",
+        "url": "",
+        "abstract": "",
+        "authors": [
+          "M Lorente Muñoz"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "1fd16c5b",
+        "title": "Propuesta de Mejoramiento y Ampliación del Espacio Arquitectónico en la Institución Educativa San Isidro del Distrito de José Sabogal, Cajamarca 2024",
+        "url": "https://repositorio.epnewman.edu.pe/handle/20.500.12892/2049",
+        "abstract": "… el análisis estadístico de los datos para describir las características de la población y las relaciones … En resumen, el análisis exhaustivo de la situación actual de la Institución Educativa …",
+        "authors": [
+          "H Cabrera"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "a4b4bd6b",
+        "title": "Capítulo VI Espectadores en camino: dispositivos participativos-itinerantes en la escena actual",
+        "url": "https://www.torrossa.com/gs/resourceProxy?an=6114312&publisher=FZ1825#page=93",
+        "abstract": "… mediador visible de las relaciones entre creadores y espectadores… idioma de un lugar, expresión del genius loci y se integra con las … Sus investigaciones se centran en la escritura y la …",
+        "authors": [
+          "DS Antignano"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "9f450a4c",
+        "title": "OF ARCHAEOLOGY",
+        "url": "https://books.google.com/books?hl=en&lr=&id=EaItEQAAQBAJ&oi=fnd&pg=PA346&dq=le+ley+GENIUS+y+Ethereum+relaciones,+analisis+invesciones+y+legales&ots=O2TjZ3zywc&sig=eBmB8tgvjZ6NBQdD7Pn-t3n0Cf0",
+        "abstract": "… To transmute mute testimonial into facts, legal practices, and … of counterfeits were used in ethnological literature. Thus, … that it was possible and desirable to focus on the material analysis …",
+        "authors": [
+          "I Podgorny"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "8f102130",
+        "title": "Risky Spaces: A History of Leisure and Vice Enterprise in Montevideo, Buenos Aires, Rio de Janeiro, and Havana, 1910s-1950s",
+        "url": "https://search.proquest.com/openview/2303ad97331468218dd3375bd50aaf3e/1?pq-origsite=gscholar&cbl=18750&diss=y",
+        "abstract": "In the historiography of modern Latin America, the rise of early twentieth-century leisure spaces in the capitals of Montevideo, Buenos Aires, and Rio de Janeiro have received limited …",
+        "authors": [
+          "AM Rabuñal"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "3ff60204",
+        "title": "ACção! v CiAg v Congresso internacional Arquitectura e género. Acção! feminismos ea espacialização das resistências. Livro de resumos. v Congreso …",
+        "url": "https://www.academia.edu/download/94060127/v-ciag-2021-book-abstracts.pdf",
+        "abstract": "… at ETH zurich. Previously, she has held positions at the Bartlett (UCL), University of … Using Visual Graph Analysis, we compared the typological structure of visibility and privacy – on the …",
+        "authors": [
+          "P De inveSTigAção"
+        ],
+        "year": null,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "2ff5ba45",
+        "title": "Risk Analysis of Stablecoins: Exploring Blockchain Integration, Stability Mechanisms, Regulatory Challenges, and Market Impact",
+        "url": "https://www.semanticscholar.org/paper/Risk-Analysis-of-Stablecoins%3A-Exploring-Blockchain-Singh-Yadav/42cfa3349ae423dcb8d0b6eb41b216fe9d6c25f1",
+        "abstract": "This study examines five major cryptocurrencies-Bitcoin, USD Tether, Ethereum, Ethereum, BNB, and XRP-chosen based on market capitalization, using data from January 2018 to September 2023, using the GARCH model to analyze the risks associated with these cryptocurrencies, providing insights into their volatility and potential for returns.\nExpand",
+        "authors": [
+          "Shalini Singh",
+          "Shubhanker Yadav",
+          "Anshupriya Tirkey",
+          "Beronica Kullu",
+          "Kartikeva Singh"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "8d9ed7f7",
+        "title": "Incentivizing Blockchain Participation Through Task Assignment Mechanisms: Evidence From a Natural Experiment of Consensus Protocols on Ethereum",
+        "url": "https://www.semanticscholar.org/paper/Incentivizing-Blockchain-Participation-Through-Task-Yang/9453238b156e880cfc4df63f46de50bd5dc42671",
+        "abstract": "It is argued that compared with PoW, PoS increases worker participation and task decentralization because the investment requirement of task participation in the form of blockchain native assets reduces workers' transaction costs in task contracting and their tendencies for hyper‐competition.\nExpand",
+        "authors": [
+          "Wei Yang"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "37a330bb",
+        "title": "DECENTRALIZED LEGAL LEDGER: ETHEREUM-POWERED TAMPER-PROOF CREDENTIAL MANAGEMENT",
+        "url": "https://www.semanticscholar.org/paper/DECENTRALIZED-LEGAL-LEDGER%3A-ETHEREUM-POWERED-Krishna-Udara/57948c57c53aacee14e5432e396d3422e1841595",
+        "abstract": "This research not only strengthens the trustworthiness of document verification but also paves the way for future innovations such as cross-chain interoperability, AI-powered fraud detection, and mobile-based verification, enhancing both accessibility and operational excellence in academic credential validation.\nExpand",
+        "authors": [
+          "K. V. Krishna",
+          "Ganesh Udara",
+          "Geethika Maison",
+          "Joshmika Katepaka"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "6176459c",
+        "title": "Legal analysis of the merits of electronic transferable records: toward cross-border trade digitalization",
+        "url": "https://www.semanticscholar.org/paper/Legal-analysis-of-the-merits-of-electronic-records%3A-Alsheyab/a05e60692a40831fdb01ddad01733ddaac2c72f5",
+        "abstract": "",
+        "authors": [
+          "M. S. Alsheyab"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "f83b06b4",
+        "title": "Determining the impact of blockchain technologies on the grain supply chain tracking system in the EU",
+        "url": "https://www.semanticscholar.org/paper/Determining-the-impact-of-blockchain-technologies-Kupalova-Didukh/d8d6c9cb238a848a39edb35555a4a45b909677f0",
+        "abstract": "Prospects for development have been determined, in particular, the unification of agricultural holdings for the joint implementation of blockchain technologies in the tracking system of grain supply chains, which would be a strategically beneficial solution for all participants in the supply chain.\nExpand",
+        "authors": [
+          "H. Kupalova",
+          "Nazar Didukh"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "259fcf40",
+        "title": "Blockchain for Tokenized Real-World Assets: A Scalable Framework for Cross-Functional Collaboration in Web3 Product Development",
+        "url": "https://www.semanticscholar.org/paper/Blockchain-for-Tokenized-Real-World-Assets%3A-A-for-Bihani-Ubamadu/93b37285e711906d9b32b8a1ff7449d0d9b619a5",
+        "abstract": "A scalable framework for cross-functional collaboration in Web3 product development focused on blockchain-based tokenized RWAs, and presents a modular architecture built on interoperable blockchain protocols such as Ethereum and Polkadot, integrating smart contracts, decentralized identifiers (DIDs), and oracles for real-time asset verification.\nExpand",
+        "authors": [
+          "Damodar Bihani",
+          "Bright Chibunna Ubamadu",
+          "Andrew Ifesinachi Daraojimba"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "48204b56",
+        "title": "Blockchain Scenes: A Research Agenda",
+        "url": "https://www.semanticscholar.org/paper/Blockchain-Scenes%3A-A-Research-Agenda-Casemajor-Straw/5d2af253fe05012be234532dfaa1dcd8e813c97e",
+        "abstract": "It is argued that the notion of scene may be mobilized as a useful analytical framework not only for the study of blockchain practices, but for that of technology practices more generally.\nExpand",
+        "authors": [
+          "Nathalie Casemajor",
+          "W. Straw"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "a90aab60",
+        "title": "Navigating the Blockchain Landscape: Role, Challenges, Risks, and Issues in the Banking and Finance Sector",
+        "url": "https://www.semanticscholar.org/paper/Navigating-the-Blockchain-Landscape%3A-Role%2C-Risks%2C-Kumar-Saini/ea5c946c8e84e047eebdbee2f28740fc2cb334d9",
+        "abstract": "A methodical analysis of the blockchain technology, its use in the financial and economic sector, the current situation, and the difficulties is conducted.\nExpand",
+        "authors": [
+          "Rajiv Kumar",
+          "Manisha Saini",
+          "Ajeet Kumar Vishwakarm",
+          "Ruby Faizan",
+          "Divya Rawat",
+          "Deepak Negi"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "48199005",
+        "title": "Application Of Smart Contracts Under the Framework of Contract Law Introduction",
+        "url": "https://www.semanticscholar.org/paper/Application-Of-Smart-Contracts-Under-the-Framework-Lei/8d4561f62bf89e2478da9c1edacf45a40e981feb",
+        "abstract": "",
+        "authors": [
+          "Zhuguang Lei"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "43f2350d",
+        "title": "DIGITIZING UKRAINIAN REAL ESTATE: ECONOMIC POTENTIAL OF TOKENIZATION",
+        "url": "https://www.semanticscholar.org/paper/DIGITIZING-UKRAINIAN-REAL-ESTATE%3A-ECONOMIC-OF-Serogina-Prokopiev/11fd82c54d894ee4b3e113488ab845f7a2454d8b",
+        "abstract": "",
+        "authors": [
+          "D. Serogina",
+          "Illia Prokopiev"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      }
+    ],
+    "prisma": {
+      "identification": {
+        "name": "Identification",
+        "count": 30,
+        "papers": [
+          "89f93028",
+          "0661bf3f",
+          "2b94db26",
+          "f7f33581",
+          "329d678c",
+          "d011bcd4",
+          "1d226e22",
+          "fe738e65",
+          "eb015584",
+          "8663a0a2",
+          "77834302",
+          "16ca223e",
+          "3a8569b4",
+          "f383a120",
+          "e7c81b2d",
+          "1fd16c5b",
+          "a4b4bd6b",
+          "9f450a4c",
+          "8f102130",
+          "3ff60204",
+          "2ff5ba45",
+          "8d9ed7f7",
+          "37a330bb",
+          "6176459c",
+          "f83b06b4",
+          "259fcf40",
+          "48204b56",
+          "a90aab60",
+          "48199005",
+          "43f2350d"
+        ]
+      },
+      "duplicates_removed": {
+        "name": "Duplicates Removed",
+        "count": 0,
+        "papers": []
+      },
+      "screening": {
+        "name": "Screening",
+        "count": 0,
+        "papers": []
+      },
+      "excluded_screening": {
+        "name": "Excluded (Screening)",
+        "count": 0,
+        "papers": []
+      },
+      "eligibility": {
+        "name": "Eligibility",
+        "count": 0,
+        "papers": []
+      },
+      "excluded_eligibility": {
+        "name": "Excluded (Eligibility)",
+        "count": 0,
+        "papers": []
+      },
+      "included": {
+        "name": "Included",
+        "count": 0,
+        "papers": []
+      }
+    },
+    "step": "search_completed",
+    "logs": [
+      "Sesión iniciada.",
+      "Protocolo de investigación creado."
+    ],
+    "progress": 5
   }
 }

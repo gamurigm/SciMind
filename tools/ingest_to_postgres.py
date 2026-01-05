@@ -5,10 +5,13 @@ import json
 from typing import List, Dict, Any
 from langchain_community.document_loaders import PyPDFLoader
 from langchain_text_splitters import RecursiveCharacterTextSplitter
-from app.services.rag_service import rag_service
+from app.core.embedding_provider import NVIDIAEmbeddingProvider
 from dotenv import load_dotenv
 
 load_dotenv()
+
+# Initialize embedding provider
+embedding_provider = NVIDIAEmbeddingProvider()
 
 async def ingest_pdfs_to_postgres(data_dir: str):
     """
@@ -54,13 +57,13 @@ async def ingest_pdfs_to_postgres(data_dir: str):
             print(f"  Created {len(chunks)} chunks.")
             
             # Batch process embeddings and ingestion
-            for chunk in chunks:
+            for i, chunk in enumerate(chunks):
                 content = chunk.page_content
                 metadata = getattr(chunk, 'metadata', {})
                 title = metadata.get('title') or pdf_file
                 
-                # Generate embedding
-                embeddings = await rag_service.get_embeddings([content], input_type="document")
+                # Generate embedding using the provider
+                embeddings = await embedding_provider.get_embeddings([content], input_type="passage")
                 if embeddings:
                     # pgvector via asyncpg requires the vector as a string '[val1,val2,...]' or registered type
                     embedding_str = "[" + ",".join(map(str, embeddings[0])) + "]"

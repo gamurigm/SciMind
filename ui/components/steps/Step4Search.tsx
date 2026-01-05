@@ -1,6 +1,6 @@
 "use client";
 
-import React from "react";
+import React, { useState } from "react";
 
 interface Step4SearchProps {
     sourceQueries: any[];
@@ -8,9 +8,11 @@ interface Step4SearchProps {
     loading: boolean;
     isSearching: boolean;
     isComparing: boolean;
+    isScraping: boolean;
     handleGenerateQueries: () => void;
     handleExecuteSearch: () => void;
     handleCompareSearch: () => void;
+    handleScrapeCustomUrl: (url: string) => void;
     setStep: (s: number) => void;
     error: string | null;
 }
@@ -21,109 +23,144 @@ export default function Step4Search({
     loading,
     isSearching,
     isComparing,
+    isScraping,
     handleGenerateQueries,
     handleExecuteSearch,
     handleCompareSearch,
+    handleScrapeCustomUrl,
     setStep,
     error,
 }: Step4SearchProps) {
+    const [customUrl, setCustomUrl] = useState("");
+
     return (
         <div className="space-y-8 animate-fadeIn">
             <div className="text-center space-y-4">
                 <h2 className="text-3xl font-bold text-white">Estrategia de Búsqueda</h2>
-                <p className="text-slate-400">Genera consultas optimizadas y busca en bases de datos académicas.</p>
+                <p className="text-slate-400">Genera consultas optimizadas o agrega recursos específicos manualmente.</p>
             </div>
 
-            <div className="glass rounded-2xl p-8 space-y-6">
-                <div className="flex justify-between items-center bg-blue-500/10 p-4 rounded-xl border border-blue-500/30">
-                    <div>
-                        <h3 className="text-blue-400 font-semibold">Cadenas de Búsqueda (AI)</h3>
-                        <p className="text-xs text-slate-400">Genera sintaxis específica para Scopus, Google Scholar y ArXiv.</p>
+            <div className="glass rounded-2xl p-8 space-y-8">
+                {/* 1. Automated Queries Section */}
+                <div className="space-y-4">
+                    <div className="flex justify-between items-center bg-cyan-500/10 p-4 rounded-xl border border-cyan-500/30">
+                        <div>
+                            <h3 className="text-cyan-400 font-semibold">Cadenas de Búsqueda (IA)</h3>
+                            <p className="text-xs text-slate-400">Cadenas lógicas optimizadas para Scopus, Google Scholar y ArXiv.</p>
+                        </div>
+                        <button
+                            onClick={handleGenerateQueries}
+                            disabled={loading}
+                            className="px-4 py-2 bg-cyan-500 hover:bg-cyan-600 text-white rounded-lg text-sm font-medium transition-all flex items-center gap-2 active:scale-95 disabled:opacity-50"
+                        >
+                            {loading ? "Generando..." : "✨ Generar Consultas"}
+                        </button>
                     </div>
-                    <button
-                        onClick={handleGenerateQueries}
-                        disabled={loading}
-                        className="px-4 py-2 bg-blue-500 text-white rounded-lg text-sm font-medium hover:bg-blue-600 transition-all flex items-center gap-2"
-                    >
-                        {loading ? "Generando..." : "✨ Generar Consultas"}
-                    </button>
-                </div>
 
-                {error && <div className="p-4 bg-red-500/10 border border-red-500/30 rounded-xl text-red-400 text-sm">{error}</div>}
-
-                {sourceQueries.length > 0 && (
-                    <div className="space-y-6">
-                        {/* Benchmarking Section */}
-                        <div className="bg-white/5 border border-white/10 rounded-xl p-6">
-                            <div className="flex justify-between items-center mb-6">
+                    {sourceQueries.length > 0 && (
+                        <div className="bg-white/5 border border-white/10 rounded-xl p-6 space-y-6">
+                            <div className="flex justify-between items-center">
                                 <h4 className="text-white font-medium flex items-center gap-2">
-                                    <span className="w-2 h-2 bg-blue-500 rounded-full animate-pulse" />
-                                    Validación de Estrategia
+                                    <span className="w-2 h-2 bg-cyan-500 rounded-full animate-pulse" />
+                                    Consultas Generadas
                                 </h4>
                                 <button
                                     onClick={handleCompareSearch}
                                     disabled={isComparing}
                                     className="text-xs px-3 py-1.5 bg-white/10 hover:bg-white/20 text-white rounded-lg transition-all flex items-center gap-2"
                                 >
-                                    {isComparing ? "Evaluando..." : "📊 Comparar Simple vs Optimizado"}
+                                    {isComparing ? "Evaluando..." : "📊 Evaluar Estrategia"}
                                 </button>
                             </div>
 
                             {comparison && (
-                                <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
-                                    <div className="p-4 bg-slate-800/50 rounded-lg border border-white/5">
-                                        <p className="text-xs text-slate-400 mb-1">Búsqueda Simple</p>
-                                        <p className="text-xl font-bold text-white">{comparison.simple.avg_relevance}</p>
-                                        <p className="text-[10px] text-slate-500">Relevancia Media</p>
+                                <div className="grid grid-cols-3 gap-4">
+                                    <div className="p-3 bg-slate-800/50 rounded-lg border border-white/5">
+                                        <p className="text-[10px] text-slate-500 uppercase font-bold mb-1">Simple</p>
+                                        <p className="text-lg font-bold text-white">{comparison.simple.avg_relevance}</p>
                                     </div>
-                                    <div className="p-4 bg-blue-900/30 rounded-lg border border-blue-500/20">
-                                        <p className="text-xs text-blue-300 mb-1">Búsqueda Optimizada</p>
-                                        <p className="text-xl font-bold text-white">{comparison.optimized.avg_relevance}</p>
-                                        <p className="text-[10px] text-blue-400">Relevancia Media (IA)</p>
+                                    <div className="p-3 bg-cyan-900/30 rounded-lg border border-cyan-500/20">
+                                        <p className="text-[10px] text-cyan-400 uppercase font-bold mb-1">Optimizado</p>
+                                        <p className="text-lg font-bold text-white">{comparison.optimized.avg_relevance}</p>
                                     </div>
-                                    <div className="p-4 bg-emerald-900/30 rounded-lg border border-emerald-500/20">
-                                        <p className="text-xs text-emerald-300 mb-1">Incremento Calidad</p>
-                                        <p className="text-xl font-bold text-emerald-400">+{comparison.improvement_pct}%</p>
-                                        <p className="text-[10px] text-emerald-500">Mejora en precisión</p>
+                                    <div className="p-3 bg-emerald-900/30 rounded-lg border border-emerald-500/20 text-center">
+                                        <p className="text-[10px] text-emerald-400 uppercase font-bold mb-1">Mejora</p>
+                                        <p className="text-lg font-bold text-emerald-400">+{comparison.improvement_pct}%</p>
                                     </div>
                                 </div>
                             )}
 
-                            <div className="grid grid-cols-1 gap-4">
+                            <div className="grid grid-cols-1 gap-4 max-h-60 overflow-y-auto custom-scrollbar pr-2">
                                 {sourceQueries.map((sq, i) => (
-                                    <div key={i} className="glass p-4 rounded-xl">
-                                        <div className="flex justify-between mb-2">
-                                            <span className="text-xs font-bold uppercase text-blue-400">{sq.source}</span>
-                                        </div>
-                                        <code className="block p-3 bg-black/30 rounded-lg text-xs text-blue-200 break-all">{sq.query_string}</code>
-                                        <p className="mt-2 text-xs text-slate-500 italic">{sq.explanation}</p>
+                                    <div key={i} className="bg-black/30 p-4 rounded-xl border border-white/5">
+                                        <span className="text-[9px] font-black uppercase text-cyan-500/70 tracking-widest">{sq.source}</span>
+                                        <code className="block mt-1 text-xs text-cyan-100/90 break-all leading-relaxed">{sq.query_string}</code>
                                     </div>
                                 ))}
                             </div>
                         </div>
-                    </div>
-                )}
+                    )}
+                </div>
 
-                <div className="flex gap-4 mt-8">
-                    <button onClick={() => setStep(3)} className="flex-1 py-4 bg-white/10 hover:bg-white/20 text-white font-medium rounded-xl">
+                {/* 2. Custom URL Scraper Section (Scrapper Supremo) */}
+                <div className="space-y-4">
+                    <div className="flex items-center gap-2 mb-2">
+                        <div className="p-2 bg-purple-500/20 rounded-lg">
+                            <svg className="w-4 h-4 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.826a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1" /></svg>
+                        </div>
+                        <h3 className="text-white font-semibold">Agregar Recurso Específico</h3>
+                        <span className="text-[9px] bg-purple-500/20 text-purple-400 px-2 py-0.5 rounded-full font-bold uppercase tracking-tighter">Tools/Scrapper_Supremo</span>
+                    </div>
+
+                    <div className="flex gap-2">
+                        <input
+                            type="url"
+                            value={customUrl}
+                            onChange={(e) => setCustomUrl(e.target.value)}
+                            placeholder="Pega la URL del paper o recurso (PDF, HTML, DOI...)"
+                            className="flex-1 px-4 py-3 bg-white/5 border border-white/10 rounded-xl text-white placeholder:text-white/30 focus:outline-none focus:ring-2 focus:ring-purple-500/50 transition-all text-sm"
+                        />
+                        <button
+                            onClick={() => {
+                                handleScrapeCustomUrl(customUrl);
+                                setCustomUrl("");
+                            }}
+                            disabled={isScraping || !customUrl.trim()}
+                            className="px-6 py-3 bg-purple-600 hover:bg-purple-500 text-white rounded-xl text-sm font-bold transition-all disabled:opacity-50 disabled:grayscale active:scale-95 shadow-lg shadow-purple-500/20"
+                        >
+                            {isScraping ? "Scrapeando..." : "Add URL"}
+                        </button>
+                    </div>
+                </div>
+
+                {/* Error Display */}
+                {error && <div className="p-4 bg-red-500/10 border border-red-500/30 rounded-xl text-red-400 text-sm">{error}</div>}
+
+                {/* Execution Buttons */}
+                <div className="flex gap-4 pt-4">
+                    <button onClick={() => setStep(3)} className="flex-1 py-4 bg-white/5 hover:bg-white/10 text-slate-400 hover:text-white font-medium rounded-xl transition-all">
                         ← Volver
                     </button>
                     <button
                         onClick={handleExecuteSearch}
-                        disabled={isSearching || sourceQueries.length === 0}
-                        className="flex-1 py-4 bg-gradient-to-r from-purple-500 to-pink-500 text-white font-medium rounded-xl disabled:opacity-50 flex items-center justify-center gap-2"
+                        disabled={isSearching || (sourceQueries.length === 0 && !isScraping)}
+                        className="flex-1 py-4 bg-gradient-to-r from-blue-600 via-indigo-600 to-purple-600 text-white font-bold rounded-xl disabled:opacity-50 flex items-center justify-center gap-2 shadow-2xl shadow-indigo-500/30 transition-all hover:brightness-110 active:scale-[0.98]"
                     >
                         {isSearching ? (
                             <>
                                 <div className="w-5 h-5 border-2 border-white/30 border-t-white rounded-full animate-spin" />
-                                Buscando en bases de datos...
+                                Ejecutando búsqueda masiva...
                             </>
                         ) : (
-                            "🚀 Ejecutar Búsqueda Masiva (Optimizado)"
+                            "🚀 Iniciar Búsqueda Masiva"
                         )}
                     </button>
                 </div>
             </div>
+
+            <p className="text-center text-[10px] text-slate-600 uppercase tracking-[0.2em] font-medium">
+                Tip: Las URLs personalizadas se agregan instantáneamente al pool de papers de la sesión.
+            </p>
         </div>
     );
 }

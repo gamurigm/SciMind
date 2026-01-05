@@ -62,7 +62,7 @@ model = OpenAIModel(
 screening_agent = Agent(
     model,
     output_type=ScreeningResult,
-    system_prompt="You are an expert researcher. Be PERMISSIVE: if a paper has any connection to the topic, mark it relevant."
+    system_prompt="You are a strict PRISMA screener. Analyze the abstract critically. REJECT the paper if it does not directly address the specific research topic or if it is a duplicate/survey when original research is required. Prioritize precision over recall."
 )
 
 quality_agent = Agent(
@@ -98,7 +98,17 @@ async def screener_node(state: dict) -> dict:
         async with sem:
             # 1. Relevancy Check
             try:
-                scr_prompt = f"Topic: {query}\nPaper: {paper['title']}\nAbstract: {paper['abstract']}"
+                scr_prompt = (
+                    f"Research Topic: {query}\n"
+                    f"Paper Title: {paper['title']}\n"
+                    f"Abstract: {paper['abstract']}\n\n"
+                    "Task: Evaluate strict relevance for a Systematic Literature Review.\n"
+                    "Criteria:\n"
+                    "1. Does this paper DIRECTLY refer to the Research Topic?\n"
+                    "2. Is it a scientific/academic contribution?\n"
+                    "3. REJECT if: Off-topic, too broad, merely mentions keywords without substance, or is a tutorial/poster.\n"
+                    "Decision (Relevant/Not Relevant):"
+                )
                 scr_result = await screening_agent.run(scr_prompt)
                 data = scr_result.output
                 

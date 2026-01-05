@@ -30,18 +30,18 @@ export default function Step5Results({
                 {papers.map((p, i) => (
                     <div
                         key={i}
-                        className="glass p-5 rounded-2xl hover:border-blue-500/50 transition-all group flex flex-col justify-between"
+                        className="glass p-5 rounded-2xl hover:border-cyan-500/50 transition-all group flex flex-col justify-between"
                     >
                         <div>
                             <div className="flex justify-between items-start mb-2 gap-2">
-                                <h3 className="text-white font-semibold text-sm group-hover:text-blue-400 transition-colors line-clamp-2">
+                                <h3 className="text-white font-semibold text-sm group-hover:text-cyan-400 transition-colors line-clamp-2">
                                     {sanitizeText(p.title)}
                                 </h3>
-                                <span className="text-[10px] px-2 py-1 bg-blue-500/20 text-blue-400 rounded-md border border-blue-500/30 whitespace-nowrap">
+                                <span className="text-[10px] px-2 py-1 bg-cyan-500/20 text-cyan-400 rounded-md border border-cyan-500/30 whitespace-nowrap">
                                     {p.source}
                                 </span>
                             </div>
-                            <p className="text-[10px] text-blue-300/80 mb-2">
+                            <p className="text-[10px] text-cyan-300/80 mb-2">
                                 {p.authors?.slice(0, 2).join(", ")} {p.authors?.length > 2 && "et al."} ({p.year})
                             </p>
                             <p className="text-xs text-slate-300 line-clamp-3 leading-relaxed">{p.abstract}</p>
@@ -50,7 +50,7 @@ export default function Step5Results({
                             <div className="mt-4 flex items-center justify-between border-t border-white/5 pt-3">
                                 <div className="flex items-center gap-2">
                                     <div className="w-full h-1 w-20 bg-white/10 rounded-full overflow-hidden">
-                                        <div className="h-full bg-blue-500" style={{ width: `${p.relevance_score * 100}%` }} />
+                                        <div className="h-full bg-cyan-500" style={{ width: `${p.relevance_score * 100}%` }} />
                                     </div>
                                     <span className="text-[10px] text-slate-500">{Math.round(p.relevance_score * 100)}% relevancia</span>
                                 </div>

@@ -4,6 +4,8 @@ import { useState, useEffect, useRef } from "react";
 import { useParams, useRouter } from "next/navigation";
 import Link from "next/link";
 import WorkingAnimation from "@/components/WorkingAnimation";
+import ResearchAssistant from "@/components/ResearchAssistant";
+import GlassDock from "@/components/GlassDock";
 
 export default function LiveEditor() {
     const params = useParams();
@@ -67,12 +69,12 @@ export default function LiveEditor() {
             // 1. If we have a draft in localStorage, use it (user's unsaved work)
             // 2. Otherwise, use the server's version
             const savedDraft = localStorage.getItem(`scimind_draft_${sessionId}`);
-            
+
             // Heuristic: If saved draft is empty/whitespace or significantly smaller than server version (and server version is substantial),
             // prefer server version. This fixes issues where a previous empty state was saved.
             const serverHasContent = data.markdown && data.markdown.length > 50;
             const localIsTiny = savedDraft && savedDraft.length < 20;
-            
+
             if (savedDraft && savedDraft.trim().length > 0 && !(serverHasContent && localIsTiny)) {
                 setMarkdown(savedDraft);
                 if (serverHasContent && savedDraft !== data.markdown) {
@@ -177,45 +179,50 @@ export default function LiveEditor() {
         if (editorRef.current) editorRef.current.focus();
     };
 
-    if (loading) {
-        return (
-            <div className="min-h-screen bg-[#0b0f19] flex items-center justify-center text-white">
-                <div className="animate-mesh opacity-30"></div>
-                <div className="relative z-10 flex flex-col items-center gap-4">
-                    <div className="loader-ring"></div>
-                    <div className="text-lg tracking-wider font-medium text-slate-300">Cargando editor...</div>
-                </div>
-            </div>
-        );
-    }
+    const insertText = (text: string) => {
+        if (!editorRef.current) return;
+        const start = editorRef.current.selectionStart;
+        const end = editorRef.current.selectionEnd;
+        const currentText = editorRef.current.value;
+        const before = currentText.substring(0, start);
+        const after = currentText.substring(end);
 
-    // Show busy animation if system is processing another SLR
-    if (systemBusy) {
-        return <WorkingAnimation />;
-    }
+        // Ensure proper spacing
+        const prefix = before.endsWith('\n') ? '' : '\n';
+        const suffix = after.startsWith('\n') ? '' : '\n';
+
+        const newMarkdown = `${before}${prefix}${text}${suffix}${after}`;
+
+        setMarkdown(newMarkdown);
+
+        setTimeout(() => {
+            if (editorRef.current) {
+                editorRef.current.focus();
+                // Move cursor to end of insertion
+                const newPos = start + prefix.length + text.length;
+                editorRef.current.setSelectionRange(newPos, newPos);
+            }
+        }, 50);
+
+        showToast("Texto insertado", "info");
+    };
+
+    // ... existing functions ...
 
     return (
         <div className="min-h-screen bg-[#0b0f19] text-white flex flex-col relative overflow-hidden font-sans">
-            <div className="animate-mesh opacity-20"></div>
+            {/* ... header ... */}
 
-            {/* Header */}
-            <header className="h-16 flex items-center justify-between px-8 bg-slate-900/40 backdrop-blur-xl border-b border-white/10 relative z-50">
+            {/* Unified Navigation Dock handled by Layout */}
+
+            <header className="h-16 flex items-center justify-between px-8 bg-slate-900/40 backdrop-blur-xl border-b border-white/10 relative z-50 ml-16">
+                {/* Left side empty or minimal title now that Dock handles nav */}
                 <div className="flex items-center gap-6">
-                    <Link href="/" className="group flex items-center gap-2 text-slate-400 hover:text-white transition-all">
-                        <svg className="w-5 h-5 group-hover:-translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 19l-7-7m0 0l7-7m-7 7h18" />
-                        </svg>
-                        <span className="text-sm font-medium">Dashboard</span>
-                    </Link>
-                    <div className="h-6 w-px bg-white/10"></div>
-                    <Link href="/" className="flex items-center gap-3 hover:opacity-80 transition-opacity cursor-pointer">
-                        <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-blue-500 to-cyan-500 flex items-center justify-center shadow-[0_0_10px_rgba(59,130,246,0.3)]">
-                            <span className="text-xs font-bold text-white">S</span>
+                    <div className="flex items-center gap-3">
+                        <div className="logo font-semibold text-lg tracking-tight opacity-50 hover:opacity-100 transition-opacity">
+                            Sci<span className="text-blue-400">Mind</span> <span className="font-light text-slate-400">Editor</span>
                         </div>
-                        <div className="logo font-semibold text-lg tracking-tight">
-                            Sci<span className="text-blue-400 drop-shadow-[0_0_8px_rgba(59,130,246,0.4)]">Mind</span> <span className="font-light text-slate-400">Live Editor</span>
-                        </div>
-                    </Link>
+                    </div>
                 </div>
 
                 <div className="flex items-center gap-3">
@@ -381,8 +388,12 @@ export default function LiveEditor() {
                 </section>
             </main>
 
+            {/* Research Assistant Component */}
+            <ResearchAssistant sessionId={sessionId} onInsert={insertText} />
+
             {/* Notification Toasts */}
             <div className="fixed top-8 right-8 z-[1000] flex flex-col gap-3">
+                {/* existing toasts code */}
                 {statusMessage && (
                     <div className={`px-5 py-3 rounded-2xl border backdrop-blur-xl shadow-2xl flex items-center gap-3 animate-in slide-in-from-right duration-500 min-w-[240px]
                        ${statusMessage.type === 'success' ? 'bg-emerald-500/10 border-emerald-500/20 text-emerald-400' :

@@ -102,8 +102,8 @@ RESEARCH CONTENT:
             graph_documents = transformer.convert_to_graph_documents(documents)
             
             # 3. Persistence
-            self.repo.manual_add_graph_documents(graph_documents, session_id=session_id, include_source=True)
             self.repo.add_paper_metadata(session_id, paper_data)
+            self.repo.manual_add_graph_documents(graph_documents, session_id=session_id, include_source=True)
             self.repo.connect_entities_to_paper(session_id, title)
             
             logger.info(f"Successfully indexed graph for: {title}")

@@ -47,7 +47,7 @@ export default function Step1Protocol({
                         value={topic}
                         onChange={(e) => setTopic(e.target.value)}
                         placeholder="Ej: Aplicación de Machine Learning en Ciberseguridad"
-                        className="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-xl text-white placeholder:text-slate-500 focus:outline-none focus:ring-2 focus:ring-blue-500/50 transition-all"
+                        className="w-full px-4 py-3 bg-white/10 border border-white/20 rounded-xl text-white placeholder:text-white/70 focus:outline-none focus:ring-2 focus:ring-cyan-500/50 focus:border-blue-500/50 transition-all font-medium"
                     />
                 </div>
 
@@ -59,7 +59,7 @@ export default function Step1Protocol({
                         value={title}
                         onChange={(e) => setTitle(e.target.value)}
                         placeholder="Se generará automáticamente si se deja vacío"
-                        className="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-xl text-white placeholder:text-slate-500 focus:outline-none focus:ring-2 focus:ring-blue-500/50 transition-all"
+                        className="w-full px-4 py-3 bg-white/10 border border-white/20 rounded-xl text-white placeholder:text-white/70 focus:outline-none focus:ring-2 focus:ring-cyan-500/50 focus:border-blue-500/50 transition-all font-medium"
                     />
                 </div>
 
@@ -67,7 +67,7 @@ export default function Step1Protocol({
                 <div className="space-y-4">
                     <div className="flex items-center justify-between">
                         <label className="block text-sm font-medium text-slate-300">Preguntas de Investigación</label>
-                        <button onClick={addQuestion} className="text-sm text-blue-400 hover:text-blue-300 transition-colors">
+                        <button onClick={addQuestion} className="text-sm text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-cyan-400 hover:opacity-80 transition-opacity font-medium">
                             + Agregar pregunta
                         </button>
                     </div>
@@ -81,7 +81,7 @@ export default function Step1Protocol({
                                     value={q}
                                     onChange={(e) => updateQuestion(i, e.target.value)}
                                     placeholder="Escribe tu pregunta de investigación..."
-                                    className="w-full pl-14 pr-4 py-3 bg-white/5 border border-white/10 rounded-xl text-white placeholder:text-slate-500 focus:outline-none focus:ring-2 focus:ring-blue-500/50 transition-all"
+                                    className="w-full pl-14 pr-4 py-3 bg-white/10 border border-white/20 rounded-xl text-white placeholder:text-white/70 focus:outline-none focus:ring-2 focus:ring-cyan-500/50 focus:border-blue-500/50 transition-all font-medium"
                                 />
                             </div>
                             {questions.length > 1 && (
@@ -95,7 +95,7 @@ export default function Step1Protocol({
                         </div>
                     ))}
 
-                    <p className="text-xs text-slate-500">💡 Tip: Puedes mejorar tus preguntas con IA en el siguiente paso</p>
+                    <p className="text-xs text-cyan-200/90 font-medium tracking-wide">💡 Tip: Puedes mejorar tus preguntas con IA en el siguiente paso</p>
                 </div>
 
                 {/* Error */}
@@ -105,7 +105,7 @@ export default function Step1Protocol({
                 <button
                     onClick={handleCreateProtocol}
                     disabled={loading || !topic.trim()}
-                    className="w-full py-4 bg-gradient-to-r from-blue-500 to-cyan-500 hover:from-blue-600 hover:to-cyan-600 text-white font-medium rounded-xl transition-all disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center gap-2"
+                    className="w-full py-4 bg-gradient-to-r from-blue-500 to-cyan-500 hover:from-blue-600 hover:to-cyan-600 text-white font-medium rounded-xl transition-all disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center gap-2 shadow-lg shadow-cyan-500/20"
                 >
                     {loading ? (
                         <>

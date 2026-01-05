@@ -95,14 +95,32 @@ class GraphRepository:
             "year": str(year) if year else None, "summary": summary
         })
 
-        # 2. Year Node
+        # 2. Year Node & Session Link
         if year:
+            # Ensure Year exists
             self.graph.query("""
-                MATCH (p:Paper {session_id: $session_id, id: $paper_id})
                 MERGE (y:Year {session_id: $session_id, id: $year})
                 SET y.value = $year
+            """, {"year": str(year), "session_id": session_id})
+            
+            # Connect Paper -> Year
+            self.graph.query("""
+                MATCH (p:Paper {session_id: $session_id, id: $paper_id})
+                MATCH (y:Year {session_id: $session_id, id: $year})
                 MERGE (p)-[:PUBLISHED_IN]->(y)
             """, {"paper_id": paper_id, "year": str(year), "session_id": session_id})
+
+            # Connect Session (Document) -> Year (Hierarchy: Session -> Year -> Paper)
+            doc_id = f"doc_{session_id}"
+            self.graph.query("""
+                MERGE (d:Document {session_id: $session_id, id: $doc_id})
+                SET d.title = "SLR Session " + $session_id,
+                    d.session_id = $session_id,
+                    d:__Entity__
+                WITH d
+                MATCH (y:Year {session_id: $session_id, id: $year})
+                MERGE (d)-[:COVERS_YEAR]->(y)
+            """, {"doc_id": doc_id, "session_id": session_id, "year": str(year)})
 
         # 3. Authors & Co-authors
         for author in clean_authors:
@@ -193,29 +211,9 @@ class GraphRepository:
                     SET r.session_id = $session_id
                 """, {"session_id": effective_session_id, "s_id": s_id, "t_id": t_id, "properties": rel.properties})
             
-            # Source Linking - CREATE ONLY ONE Document node per session
-            # Document ONLY mentions Papers, not individual entities
-            if include_source and hasattr(doc, 'source'):
-                src = doc.source
-                # Use session_id as Document ID to ensure uniqueness per session
-                doc_id = f"doc_{effective_session_id}"
-                
-                self.graph.query("""
-                    MERGE (d:Document {session_id: $session_id, id: $doc_id})
-                    SET d.title = $title, 
-                        d.session_id = $session_id,
-                        d:__Entity__
-                """, {"doc_id": doc_id, "title": f"SLR Research Session", "session_id": effective_session_id})
-                
-                # Connect Document to the actual Paper node ONLY (created by add_paper_metadata)
-                title = src.metadata.get("source_title", "")
-                if title:
-                    paper_id = title.lower()
-                    self.graph.query("""
-                        MATCH (d:Document {session_id: $session_id, id: $doc_id})
-                        MATCH (p:Paper {session_id: $session_id, id: $paper_id})
-                        MERGE (d)-[:MENTIONS]->(p)
-                    """, {"session_id": effective_session_id, "doc_id": doc_id, "paper_id": paper_id})
+                # Source Linking - Document node is now managed in add_paper_metadata via Year hierarchy
+                # We NO LONGER connect Document directly to Paper to reduce edge count
+                pass
 
     def connect_entities_to_paper(self, session_id: str, title: str):
         """Connect all entities extracted from a document back to its Paper node via DISCUSSES."""

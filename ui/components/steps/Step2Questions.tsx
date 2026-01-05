@@ -28,7 +28,7 @@ export default function Step2Questions({
             <div className="text-center space-y-4">
                 <h2 className="text-3xl font-bold text-white">Mejora tus Preguntas</h2>
                 <p className="text-slate-400 max-w-2xl mx-auto">
-                    Session: <code className="text-blue-400">{sessionId}</code>
+                    Session: <code className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-cyan-400">{sessionId}</code>
                 </p>
             </div>
 
@@ -60,12 +60,12 @@ export default function Step2Questions({
                                     type="text"
                                     value={q}
                                     onChange={(e) => updateQuestion(i, e.target.value)}
-                                    className="w-full pl-14 pr-4 py-3 bg-white/5 border border-white/10 rounded-xl text-white placeholder:text-slate-500 focus:outline-none focus:ring-2 focus:ring-blue-500/50 transition-all"
+                                    className="w-full pl-14 pr-4 py-3 bg-white/5 border border-white/10 rounded-xl text-white placeholder:text-slate-500 focus:outline-none focus:ring-2 focus:ring-cyan-500/50 focus:border-blue-500/50 transition-all"
                                 />
                             </div>
                             <button
                                 onClick={addQuestion}
-                                className="px-3 py-3 text-blue-400 hover:bg-blue-500/10 rounded-xl transition-colors"
+                                className="px-3 py-3 text-cyan-400 hover:bg-cyan-500/10 rounded-xl transition-colors"
                             >
                                 +
                             </button>
@@ -84,7 +84,7 @@ export default function Step2Questions({
                     </button>
                     <button
                         onClick={() => setStep(3)}
-                        className="flex-1 py-4 bg-gradient-to-r from-blue-500 to-cyan-500 hover:from-blue-600 hover:to-cyan-600 text-white font-medium rounded-xl transition-all"
+                        className="flex-1 py-4 bg-gradient-to-r from-blue-500 to-cyan-500 hover:from-blue-600 hover:to-cyan-600 text-white font-medium rounded-xl transition-all shadow-lg shadow-cyan-500/20"
                     >
                         Continuar a Criterios →
                     </button>

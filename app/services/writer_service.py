@@ -64,7 +64,7 @@ class WriterService:
         return pattern.sub(lambda m: special_chars[m.group()], text)
 
     def _sanitize_url_for_bibtex(self, url: str) -> str:
-        """
+        r"""
         Sanitizes a URL for inclusion in a BibTeX field.
         Escapes % to \% to prevent it from being treated as a comment.
         """
@@ -319,26 +319,46 @@ class WriterService:
         client = get_async_client("writing")
         sections = ["Abstract", "Introduction", "Methodology", "Statistical Analysis", "Results: Thematic Synthesis", "Discussion", "Conclusion"]
         
+        # Extract keywords for better context
+        keywords = protocol.get("keywords", []) or protocol.get("search_terms", [])
+        if not keywords:
+             keywords = [query]
+        keywords_str = ", ".join(keywords) if isinstance(keywords, list) else str(keywords)
+
         # Prepare context
         papers_context = ""
         for i, p in enumerate(papers):
             # Use standard citation format [1], [2] etc.
             papers_context += f"REF_ID: [{i+1}] (ID: {p.get('id')})\nTitle: {p.get('title')}\nAbstract: {p.get('abstract')}\n\n"
 
+        # Extract Research Questions for context
+        rqs = protocol.get("research_questions", []) or protocol.get("initial_questions", [])
+        if not rqs: rqs = ["General analysis of the topic."]
+        rqs_str = "\n".join([f"- {q.get('question', q) if isinstance(q, dict) else q}" for q in rqs])
+
         async def _write(name):
             prompt = f"""Role: Senior Research Writer. 
 Task: Write the '{name}' section for a Systematic Literature Review (SLR) on '{query}'.
-Source data:
+
+Target Keywords: {keywords_str}
+
+Research Questions (RQs):
+{rqs_str}
+
+Source data (Abstracts):
 {papers_context}
 
 Instructions:
-1. Write in academic SPANISH.
-2. Use a professional, objective tone.
-3. Cite the papers using ONLY the format [1], [2], etc. Do NOT use 'CITACION', 'REF', or author names.
-4. Do NOT list all citations (e.g. [1], [2], [3]...) when summarizing counts; just state the number (e.g. "Se seleccionaron 15 artículos").
-5. Do NOT include a 'References' or 'Bibliografía' section at the end of your response. This is handled globally.
-6. Do NOT include the research questions list unless specifically relevant to the Methodology.
-7. Focus ONLY on the content for the '{name}' section.
+1. **LANGUAGE**: Write in academic SPANISH.
+2. **GOAL**: The narrative MUST be driven by the 'Research Questions'. Analyze how the findings answer these RQs.
+3. **CONCEPT SYNTHESIS**: Do NOT just list summaries (e.g., "Paper [1] says... Paper [2] says..."). Instead, synthesize concepts (e.g., "Several studies [1], [3], [5] identify X as a key factor, whereas [2] contradicts this by...").
+4. **CITATION PRECISION**: Cite papers using ONLY the format [1], [2], etc. Ensure every citation ACCURATELY supports the specific statement attached to it. Do not halllucinate content not present in the abstracts.
+5. **TONE**: Maintain a high-quality, objective, critical scientific tone.
+6. **FORMATTING**: 
+   - Do NOT use 'CITACION', 'REF', or author names.
+   - Do NOT include a 'References' or 'Bibliografía' section.
+   - Do NOT include headers/titles for the section itself.
+7. **KEYWORDS**: Integrate 'Target Keywords' naturally to ensure domain relevance.
 """
             for model in ["meta/llama-3.1-70b-instruct", MODELS["writing"]]:
                 try:
@@ -401,14 +421,15 @@ Instructions:
             url_bib = self._sanitize_url_for_bibtex(url)
             
             # Use @misc instead of @electronic for better compatibility
-            bib.append(f"@misc{{{key},\n  author = {{{' and '.join([self._sanitize_latex(a) for a in authors])}}},\n  title = {{{{{title}}}}},\n  year = {{{year}}},\n  howpublished = {{\\url{{{url_bib}}}}},\n  note = {{Accessed: {datetime.datetime.now().strftime('%Y-%m-%d')}}}\n}}")
+            # Simplified title braces to avoid forced capitalization/bolding issues
+            bib.append(f"@misc{{{key},\n  author = {{{' and '.join([self._sanitize_latex(a) for a in authors])}}},\n  title = {{{title}}},\n  year = {{{year}}},\n  howpublished = {{\\url{{{url_bib}}}}},\n  note = {{Accessed: {datetime.datetime.now().strftime('%Y-%m-%d')}}}\n}}")
         return "\n\n".join(bib), cite_map
 
     def _assemble_latex(self, draft, stats, viz, papers, contributions, prisma_counts):
         logger.info(f"Assembling LaTeX document with {len(papers)} papers")
         
         # Helper to truncate long strings
-        def truncate(text, max_len=100):
+        def truncate(text, max_len=180):
             if not text: return ""
             text = str(text)
             return text if len(text) <= max_len else text[:max_len-3] + "..."

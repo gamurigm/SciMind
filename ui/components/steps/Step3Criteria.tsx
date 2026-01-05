@@ -82,7 +82,7 @@ export default function Step3Criteria({
                     <button
                         onClick={handleSaveCriteria}
                         disabled={loading}
-                        className="flex-1 py-4 bg-gradient-to-r from-blue-500 to-cyan-500 text-white font-medium rounded-xl disabled:opacity-50 flex items-center justify-center gap-2"
+                        className="flex-1 py-4 bg-gradient-to-r from-cyan-600 to-cyan-400 text-white font-medium rounded-xl disabled:opacity-50 flex items-center justify-center gap-2"
                     >
                         {loading ? (
                             <>

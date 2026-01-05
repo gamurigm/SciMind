@@ -15,6 +15,7 @@ class ProtocolService:
         research_topic: str, 
         initial_questions: List[str], 
         research_title: str = "",
+        authors: List[str] = [],
         date_range: Optional[List[int]] = None
     ) -> Tuple[str, SLRProtocol, str]:
         
