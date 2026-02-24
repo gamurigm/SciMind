@@ -1,0 +1,102 @@
+@startuml SciMind_Architecture
+
+!define RECTANGLE class
+
+skinparam backgroundColor #FEFEFE
+skinparam componentStyle rectangle
+skinparam defaultFontName Arial
+skinparam defaultFontSize 11
+
+title SciMind - Arquitectura del Sistema
+
+package "Capa de Presentación" #E3F2FD {
+    [Next.js 15\n(React + TypeScript)] as UI
+    [Dashboard] as Dashboard
+    [Editor Markdown] as Editor
+    [Explorador de Grafos] as Explorer
+}
+
+package "Capa de Servicios (FastAPI)" #FFF3E0 {
+    package "API Routers" #FFE0B2 {
+        [Protocol Router] as ProtocolAPI
+        [Search Router] as SearchAPI
+        [Graph Router] as GraphAPI
+        [RAG Router] as RAGAPI
+        [Editor Router] as EditorAPI
+    }
+    
+    package "Servicios de Negocio" #FFCC80 {
+        [ResearchService] as Research
+        [ProtocolService] as Protocol
+        [SearchOrchestrator] as Search
+        [RAGService] as RAG
+        [GraphService] as Graph
+        [WriterService] as Writer
+        [LaTeXService] as LaTeX
+        [VisualizationService] as Viz
+    }
+}
+
+package "Agentes de IA (PydanticAI)" #E8F5E9 {
+    [Query Generator Agent] as QGA
+    [Search Agent] as SA
+    [Parser Agent] as PA
+    [Screener Agent] as ScA
+    [Question Improver] as QI
+    [Graph Agent] as GA
+    [Writer Agent] as WA
+    [Supervisor Agent] as SupA
+}
+
+package "Capa de Datos" #F3E5F5 {
+    database "PostgreSQL\n+ pgvector" as PG
+    database "Neo4j\n(Grafos)" as Neo
+}
+
+cloud "APIs Externas" #ECEFF1 {
+    [NVIDIA NIM\n(LLMs)] as NIM
+    [Semantic Scholar] as SS
+    [arXiv] as Arxiv
+    [PubMed] as PM
+}
+
+' Conexiones UI -> API
+UI --> ProtocolAPI
+UI --> SearchAPI
+UI --> GraphAPI
+UI --> RAGAPI
+UI --> EditorAPI
+
+' Conexiones API -> Servicios
+ProtocolAPI --> Protocol
+SearchAPI --> Search
+GraphAPI --> Graph
+RAGAPI --> RAG
+EditorAPI --> Writer
+
+' Servicios -> Agentes
+Search --> QGA
+Search --> SA
+Search --> PA
+Research --> ScA
+Research --> QI
+Graph --> GA
+Writer --> WA
+Research --> SupA
+
+' Servicios -> Datos
+RAG --> PG
+Graph --> Neo
+Writer --> LaTeX
+Research --> Viz
+
+' Agentes -> APIs Externas
+SA --> SS
+SA --> Arxiv
+SA --> PM
+QGA --> NIM
+ScA --> NIM
+GA --> NIM
+WA --> NIM
+
+@enduml

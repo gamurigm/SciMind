@@ -1,0 +1,61 @@
+% =============================================================================
+% DISCUSIÓN Y CONCLUSIONES
+% =============================================================================
+
+\section{Discusión}
+
+\subsection{Análisis de Resultados}
+
+El desarrollo de SciMind demuestra la viabilidad de aplicar sistemas multi-agente basados en IA para automatizar procesos de investigación científica tradicionalmente manuales. La arquitectura implementada (Fig.~\ref{fig:arquitectura}) logra integrar exitosamente múltiples agentes especializados que colaboran para ejecutar las distintas fases de una Revisión Sistemática de Literatura.
+
+La adopción de patrones de diseño empresarial (Repository, Service, Factory) junto con principios SOLID permite que el sistema sea modular, mantenible y extensible. Esta decisión arquitectónica facilita la incorporación de nuevas fuentes de datos, modelos de IA y funcionalidades sin modificar el núcleo del sistema. El resultado es una plataforma robusta que integra interfaces intuitivas (Fig.~\ref{fig:dashboard}, Fig.~\ref{fig:editor}) con lógica de procesamiento compleja.
+
+\subsection{Comparación con Soluciones Existentes}
+
+A diferencia de herramientas como Covidence o Rayyan, SciMind ofrece:
+
+\begin{itemize}
+    \item Automatización end-to-end del proceso de RSL, desde la formulación de preguntas hasta la generación del reporte final.
+    \item Integración nativa de LLMs para comprensión y síntesis de texto científico.
+    \item Generación automática de documentos en formato IEEE LaTeX.
+    \item Grafos de conocimiento para exploración visual de relaciones.
+\end{itemize}
+
+\subsection{Limitaciones}
+
+El sistema presenta las siguientes limitaciones:
+
+\begin{enumerate}
+    \item \textbf{Dependencia de APIs externas}: El sistema requiere acceso a NVIDIA NIM y bases de datos académicas, lo que implica costos y dependencia de servicios de terceros.
+    
+    \item \textbf{Calidad del screening}: Aunque los modelos LLM mejoran continuamente, la evaluación automática de relevancia se beneficia de una supervisión humana en revisiones de alto impacto crítico.
+    
+    \item \textbf{Idioma}: El sistema está optimizado principalmente para literatura en inglés.
+    
+    \item \textbf{Escalabilidad}: Revisiones con volúmenes masivos de datos (más de 10,000 papers) podrían requerir particionamiento de grafos distribuidos.
+\end{enumerate}
+
+\subsection{Trabajo Futuro}
+
+Las direcciones futuras del proyecto priorizan la expansión de la ontología y la interoperabilidad:
+
+\begin{itemize}
+    \item \textbf{Expansión del SciGraph}: Incorporar inferencia lógica sobre el grafo para deducir nuevas hipótesis no explícitas en la literatura.
+    \item \textbf{Integración con LLMs Locales}: Implementar soporte para DeepSeek o Llama local vía Ollama para entornos offline.
+    \item \textbf{Soporte Multi-idioma}: Ajustar el pipeline de NLP para procesar literatura en español y portugués.
+    \item \textbf{Métricas de Confianza}: Desarrollar un sistema de puntuación que califique la certeza de cada extracción de información.
+    \item \textbf{Plugins de Edición}: Crear extensiones para Overleaf y VS Code que conecten directamente con el grafo de conocimiento.
+\end{itemize}
+
+\section{Conclusiones}
+
+Este trabajo presenta SciMind, un sistema innovador para la automatización de Revisiones Sistemáticas de Literatura. La implementación exitosa de una arquitectura basada en agentes y una base de datos de grafos (Neo4j) demuestra que:
+
+\begin{enumerate}
+    \item Es factible modelar el conocimiento científico complejo mediante una ontología de grafos jerárquica y semántica.
+    \item La orquestación de múltiples agentes de IA especializados supera las limitaciones de los enfoques monolíticos en tareas cognitivas largas.
+    \item La integración de RAG con almacenamiento vectorial y de grafos mejora sustancialmente la capacidad de síntesis y recuperación de información precisa.
+\end{enumerate}
+
+SciMind establece una base tecnológica sólida para la próxima generación de herramientas de investigación, donde la IA no solo busca información, sino que ayuda a estructurarla y comprenderla a un nivel semántico profundo.
+

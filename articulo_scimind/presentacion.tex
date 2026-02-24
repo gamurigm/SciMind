@@ -1,0 +1,288 @@
+% =============================================================================
+% PRESENTACIÓN - SciMind: Sistema Multi-Agente para RSL
+% Formato Beamer
+% =============================================================================
+
+\documentclass[aspectratio=169]{beamer}
+
+% --- Tema y colores ---
+\usetheme{Madrid}
+\usecolortheme{whale}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}[frame number]
+
+% --- Paquetes ---
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish]{babel}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tikz}
+\usetikzlibrary{shapes.geometric, arrows, positioning}
+
+% --- Colores personalizados ---
+\definecolor{espeblue}{RGB}{0, 51, 102}
+\definecolor{espegold}{RGB}{255, 193, 7}
+\setbeamercolor{structure}{fg=espeblue}
+\setbeamercolor{title}{fg=white, bg=espeblue}
+\setbeamercolor{frametitle}{fg=white, bg=espeblue}
+
+% --- Información del documento ---
+\title[SciMind]{SciMind: Sistema Multi-Agente para Automatización de RSL}
+\subtitle{Inteligencia Artificial aplicada a Revisiones Sistemáticas de Literatura}
+\author{Equipo de Desarrollo}
+\institute{Universidad de las Fuerzas Armadas ESPE\\Departamento de Ciencias de la Computación}
+\date{Enero 2026}
+
+\begin{document}
+
+% --- Portada ---
+\begin{frame}
+    \titlepage
+\end{frame}
+
+% --- Índice ---
+\begin{frame}{Contenido}
+    \tableofcontents
+\end{frame}
+
+% =============================================================================
+\section{Introducción}
+% =============================================================================
+
+\begin{frame}{Problemática}
+    \begin{columns}
+        \begin{column}{0.5\textwidth}
+            \textbf{Revisiones Sistemáticas de Literatura (RSL)}
+            \begin{itemize}
+                \item Metodología fundamental en investigación
+                \item Síntesis rigurosa del conocimiento existente
+                \item Proceso \textbf{manual, intensivo en tiempo}
+            \end{itemize}
+            
+            \vspace{0.5cm}
+            \textbf{Desafíos actuales:}
+            \begin{itemize}
+                \item 6 meses a 2 años por RSL
+                \item Búsqueda en múltiples bases de datos
+                \item Screening manual de cientos de artículos
+                \item Extracción y síntesis de información
+            \end{itemize}
+        \end{column}
+        \begin{column}{0.5\textwidth}
+            \centering
+            \begin{tikzpicture}[scale=0.8]
+                \node[draw, rectangle, fill=espeblue!20, minimum width=3cm, minimum height=1cm] (search) at (0,3) {Búsqueda};
+                \node[draw, rectangle, fill=espeblue!30, minimum width=3cm, minimum height=1cm] (screen) at (0,1.5) {Screening};
+                \node[draw, rectangle, fill=espeblue!40, minimum width=3cm, minimum height=1cm] (extract) at (0,0) {Extracción};
+                \node[draw, rectangle, fill=espeblue!50, minimum width=3cm, minimum height=1cm] (synth) at (0,-1.5) {Síntesis};
+                \draw[->, thick] (search) -- (screen);
+                \draw[->, thick] (screen) -- (extract);
+                \draw[->, thick] (extract) -- (synth);
+            \end{tikzpicture}
+        \end{column}
+    \end{columns}
+\end{frame}
+
+\begin{frame}{Solución: SciMind}
+    \begin{block}{¿Qué es SciMind?}
+        Sistema de software que \textbf{automatiza} el proceso de Revisiones Sistemáticas de Literatura utilizando \textbf{Inteligencia Artificial} y una arquitectura \textbf{multi-agente}.
+    \end{block}
+    
+    \vspace{0.5cm}
+    \textbf{Características principales:}
+    \begin{itemize}
+        \item 8 agentes de IA especializados
+        \item Recuperación Aumentada por Generación (RAG)
+        \item Generación automática de reportes IEEE LaTeX
+        \item Grafos de conocimiento interactivos
+        \item Interfaz web moderna (Next.js)
+    \end{itemize}
+\end{frame}
+
+% =============================================================================
+\section{Metodología}
+% =============================================================================
+
+\begin{frame}{Arquitectura del Sistema}
+    \centering
+    \begin{tikzpicture}[
+        node distance=1.5cm,
+        box/.style={draw, rectangle, minimum width=3cm, minimum height=0.8cm, fill=espeblue!20},
+        agent/.style={draw, ellipse, minimum width=2cm, fill=espegold!50}
+    ]
+        % Capas
+        \node[box, fill=espeblue!10] (ui) at (0,3) {UI (Next.js + React)};
+        \node[box, fill=espeblue!30] (api) at (0,1.5) {API (FastAPI + Python)};
+        \node[box, fill=espeblue!50] (db) at (0,0) {Datos (PostgreSQL + Neo4j)};
+        
+        % Agentes a la derecha
+        \node[agent, scale=0.7] (a1) at (4.5,3) {Search Agent};
+        \node[agent, scale=0.7] (a2) at (4.5,2) {Screener};
+        \node[agent, scale=0.7] (a3) at (4.5,1) {Graph Agent};
+        \node[agent, scale=0.7] (a4) at (4.5,0) {Writer};
+        
+        % Flechas
+        \draw[->, thick] (ui) -- (api);
+        \draw[->, thick] (api) -- (db);
+        \draw[<->, thick, dashed] (api) -- (a1);
+        \draw[<->, thick, dashed] (api) -- (a2);
+        \draw[<->, thick, dashed] (api) -- (a3);
+        \draw[<->, thick, dashed] (api) -- (a4);
+    \end{tikzpicture}
+\end{frame}
+
+\begin{frame}{Agentes de IA}
+    \begin{table}
+        \centering
+        \small
+        \begin{tabular}{ll}
+            \toprule
+            \textbf{Agente} & \textbf{Función} \\
+            \midrule
+            Search Query Generator & Genera consultas de búsqueda optimizadas \\
+            Search Agent & Busca en Semantic Scholar, arXiv, PubMed \\
+            Parser Agent & Extrae metadatos de artículos \\
+            Screener Agent & Aplica criterios de inclusión/exclusión \\
+            Question Improver & Mejora preguntas de investigación \\
+            Graph Agent & Construye grafos de conocimiento \\
+            Writer Agent & Genera reportes científicos \\
+            Supervisor Agent & Coordina el flujo de trabajo \\
+            \bottomrule
+        \end{tabular}
+    \end{table}
+\end{frame}
+
+\begin{frame}{Tecnologías}
+    \begin{columns}
+        \begin{column}{0.5\textwidth}
+            \textbf{Backend}
+            \begin{itemize}
+                \item FastAPI (Python 3.12)
+                \item NVIDIA NIM (LLMs)
+                \item PostgreSQL + pgvector
+                \item Neo4j (Grafos)
+                \item Logfire (Observabilidad)
+            \end{itemize}
+        \end{column}
+        \begin{column}{0.5\textwidth}
+            \textbf{Frontend}
+            \begin{itemize}
+                \item Next.js 15
+                \item React + TypeScript
+                \item TailwindCSS
+                \item Editor Markdown en vivo
+                \item Visor PDF integrado
+            \end{itemize}
+        \end{column}
+    \end{columns}
+    
+    \vspace{0.5cm}
+    \centering
+    \textbf{Patrones de Diseño:} Repository, Service, Factory, Dependency Injection
+\end{frame}
+
+% =============================================================================
+\section{Resultados}
+% =============================================================================
+
+\begin{frame}{Métricas del Proyecto}
+    \begin{columns}
+        \begin{column}{0.5\textwidth}
+            \begin{block}{Desarrollo}
+                \begin{itemize}
+                    \item \textbf{15 sprints} completados
+                    \item \textbf{8 agentes} de IA
+                    \item \textbf{16+ servicios} backend
+                    \item \textbf{25+ endpoints} API
+                    \item \textbf{19+ componentes} UI
+                \end{itemize}
+            \end{block}
+        \end{column}
+        \begin{column}{0.5\textwidth}
+            \begin{block}{Funcionalidades}
+                \begin{itemize}
+                    \item Búsqueda multi-fuente
+                    \item Screening automatizado
+                    \item Grafos de conocimiento
+                    \item Reportes IEEE LaTeX
+                    \item Diagramas PRISMA
+                \end{itemize}
+            \end{block}
+        \end{column}
+    \end{columns}
+\end{frame}
+
+\begin{frame}{Interfaz de Usuario}
+    \textbf{Características de la UI:}
+    \begin{itemize}
+        \item Diseño moderno con efectos glassmorphism
+        \item Dashboard de gestión de sesiones RSL
+        \item Editor Markdown en tiempo real
+        \item Explorador de grafos interactivo
+        \item Centro de documentación integrado
+        \item Sistema de notificaciones toast
+    \end{itemize}
+    
+    \vspace{0.5cm}
+    \centering
+    \textit{[Aquí insertar capturas de pantalla de la UI]}
+\end{frame}
+
+% =============================================================================
+\section{Conclusiones}
+% =============================================================================
+
+\begin{frame}{Conclusiones}
+    \begin{block}{Contribuciones}
+        \begin{enumerate}
+            \item Arquitectura multi-agente para automatización de RSL
+            \item Integración de RAG para mejor recuperación de información
+            \item Pipeline completo: búsqueda → síntesis → documento
+            \item Interfaz web accesible y moderna
+        \end{enumerate}
+    \end{block}
+    
+    \vspace{0.3cm}
+    \begin{block}{Trabajo Futuro}
+        \begin{itemize}
+            \item Modelos locales (Ollama) para reducir dependencia de APIs
+            \item Soporte multi-idioma
+            \item Colaboración multi-usuario en tiempo real
+            \item Integración con Zotero/Mendeley
+        \end{itemize}
+    \end{block}
+\end{frame}
+
+\begin{frame}{Cronograma Final}
+    \centering
+    \small
+    \begin{tabular}{|c|l|c|}
+        \hline
+        \textbf{Semana} & \textbf{Actividades} & \textbf{Estado} \\
+        \hline
+        1 & Revisión de código y optimizaciones & Completado \\
+        2 & Pruebas de integración & Completado \\
+        3 & Documentación técnica & En progreso \\
+        4 & Redacción artículo científico & En progreso \\
+        5 & Preparación de presentación & Pendiente \\
+        6 & Entrega final y defensa & Pendiente \\
+        \hline
+    \end{tabular}
+\end{frame}
+
+% --- Cierre ---
+\begin{frame}
+    \centering
+    \Huge \textbf{¡Gracias!}
+    
+    \vspace{1cm}
+    \Large \textbf{¿Preguntas?}
+    
+    \vspace{1cm}
+    \normalsize
+    \texttt{SciMind v3.1.0}\\
+    Universidad de las Fuerzas Armadas ESPE
+\end{frame}
+
+\end{document}

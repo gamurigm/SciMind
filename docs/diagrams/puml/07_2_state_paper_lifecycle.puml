@@ -1,0 +1,85 @@
+@startuml
+!theme toy
+skinparam backgroundColor white
+skinparam state {
+    BackgroundColor #E8F5E9
+    BorderColor #2E7D32
+    StartColor #1B5E20
+    EndColor #B71C1C
+    ArrowColor #263238
+    FontName Helvetica
+}
+skinparam stateAttributeFontColor #004D40
+
+title Lifecycle of a Research Paper in SciMind
+
+[*] --> Identified : Search & Scrape
+note right: Found via ArXiv/Google API
+
+state Identified {
+  [*] --> Downloading
+  state "Downloading PDF" as Downloading
+  state "Stored in MinIO/Disk" as PDF_Stored
+  state "Fetching SciHub Mirror" as Fallback_SciHub
+  state "HTML Text Extraction" as HTML_Only
+
+  Downloading --> PDF_Stored : [HTTP 200]
+  Downloading --> Fallback_SciHub : [HTTP 403/Captcha]
+  Fallback_SciHub --> PDF_Stored : [Valid PDF Found]
+  Fallback_SciHub --> HTML_Only : [Mirrors Failed]
+  
+  PDF_Stored : content_path = "/data/pdfs/..."
+  HTML_Only : content_path = "/data/raw_html/..."
+}
+
+Identified --> Screening : Sent to Queue
+
+state Screening {
+  state "Analyzing Abstract" as Analysing
+  state "Approved" as App
+  state "Rejected" as Rej
+  
+  Analysing : Model: Llama-3.1-8B
+  Analysing : Input: Abstract + Protocol
+  
+  [*] --> Analysing
+  Analysing --> App : Relevance > Threshold
+  Analysing --> Rej : Irrelevant
+}
+
+App --> Processing
+
+state Processing {
+  state "Parsing Structure" as Parsing
+  state "Vector Embedding" as Embedding
+  state "Graph Extraction" as GraphEx
+  
+  Parsing : Tool: Nemotron-Parse
+  Parsing --> Embedding : Text Chunks
+  Parsing --> GraphEx : Clean Text
+  
+  Embedding : Model: Nvidia-Embed-v2
+  GraphEx : Model: Llama-3.1-405B
+}
+
+Processing --> Integrated
+
+state Integrated {
+  state "Indexed in Neo4j" as Graph_Ready
+  state "Indexed in Postgres" as Vector_Ready
+  
+  Graph_Ready : Nodes: Paper, Author, Method
+  Vector_Ready : Table: document_chunks
+}
+
+Integrated --> Reporting : Requested by Writer Agent
+
+state Reporting #FFF3E0 {
+    state "Synthesized in Section" as Written
+    Written : Referenced in LaTeX
+}
+
+Reporting --> [*] : Final PDF Generated
+Rej --> [*] : Archived (Audit Trail)
+
+@enduml

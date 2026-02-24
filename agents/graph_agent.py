@@ -2,6 +2,7 @@
 Graph Agent - LangChain LLMGraphTransformer Integration for SciMind
 Refactored to use Repository, Service, and Factory patterns.
 """
+import asyncio
 import uuid
 import logging
 import time

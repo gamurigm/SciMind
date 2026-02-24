@@ -1,0 +1,198 @@
+% =============================================================================
+% METODOLOGÍA
+% =============================================================================
+
+\section{Metodología}
+
+Esta sección describe la arquitectura del sistema SciMind, los componentes principales y las tecnologías empleadas en su desarrollo.
+
+\subsection{Arquitectura del Sistema}
+
+SciMind implementa una arquitectura de tres capas siguiendo patrones de diseño empresarial (Fig.~\ref{fig:arquitectura}):
+
+\begin{enumerate}
+    \item \textbf{Capa de Presentación}: Interfaz web desarrollada en Next.js (React) con TypeScript, proporcionando una experiencia de usuario moderna y responsiva.
+    \item \textbf{Capa de Servicios}: API REST construida con FastAPI (Python), implementando patrones Repository, Service y Factory para modularidad y mantenibilidad.
+    \item \textbf{Capa de Datos}: PostgreSQL con extensión pgvector para almacenamiento vectorial, y Neo4j para grafos de conocimiento.
+\end{enumerate}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\columnwidth]{diagrams/arquitectura.png}
+    \caption{Arquitectura del sistema SciMind mostrando las tres capas principales, los agentes de IA y las APIs externas.}
+    \label{fig:arquitectura}
+\end{figure}
+
+\subsection{Sistema Multi-Agente}
+
+El núcleo de SciMind consiste en ocho agentes de IA especializados, cada uno responsable de una tarea específica dentro del flujo de trabajo de la RSL:
+
+\begin{table}[H]
+\centering
+\caption{Agentes de IA implementados en SciMind}
+\label{tab:agentes}
+\begin{tabular}{|p{3cm}|p{5cm}|}
+\hline
+\textbf{Agente} & \textbf{Función} \\
+\hline
+Search Query Generator & Genera consultas de búsqueda optimizadas a partir de preguntas de investigación. \\
+\hline
+Search Agent & Ejecuta búsquedas en bases de datos académicas (Semantic Scholar, arXiv, PubMed). \\
+\hline
+Parser Agent & Extrae metadatos estructurados de los artículos recuperados. \\
+\hline
+Screener Agent & Aplica criterios de inclusión/exclusión para filtrar estudios relevantes. \\
+\hline
+Question Improver & Refina y mejora las preguntas de investigación del usuario. \\
+\hline
+Graph Agent & Construye grafos de conocimiento a partir de los estudios seleccionados. \\
+\hline
+Writer Agent & Genera síntesis narrativas y reportes científicos. \\
+\hline
+Supervisor Agent & Coordina la ejecución de los demás agentes y gestiona el flujo de trabajo. \\
+\hline
+\end{tabular}
+\end{table}
+
+\subsection{Recuperación Aumentada por Generación (RAG)}
+
+El sistema implementa un pipeline RAG para mejorar la calidad de las respuestas generadas por los LLMs, basándose en la arquitectura propuesta por Lewis et al.~\cite{lewis2020retrieval}:
+
+\begin{enumerate}
+    \item \textbf{Indexación}: Los documentos PDF se procesan y dividen en chunks semánticos.
+    \item \textbf{Embedding}: Se generan vectores de embedding utilizando modelos de NVIDIA NIM.
+    \item \textbf{Almacenamiento}: Los vectores se almacenan en PostgreSQL/pgvector.
+    \item \textbf{Recuperación}: Ante una consulta, se recuperan los chunks más similares usando similitud coseno.
+    \item \textbf{Re-ranking}: Un modelo de re-ranking cognitivo ordena los resultados por relevancia.
+    \item \textbf{Generación}: El LLM genera respuestas contextualizadas usando los chunks recuperados.
+\end{enumerate}
+
+\subsection{Proceso de Definición de Protocolo}
+
+El sistema guía al usuario a través de un proceso estructurado para definir el protocolo de la RSL, asegurando la rigurosidad metodológica:
+
+\begin{enumerate}
+    \item \textbf{Mejora de Preguntas}: El agente \textit{Question Improver} analiza las preguntas iniciales del usuario y sugiere mejoras basadas en el paradigma PICO (Paciente/Problema, Intervención, Comparación, Outcome/Resultado)~\cite{schardt2007utilization}. Este marco permite descomponer la pregunta de investigación en cuatro componentes clave para facilitar búsquedas precisas:
+    \begin{itemize}
+        \item \textbf{P - Población/Problema}: Define el grupo o condición de interés (e.g., estudiantes universitarios).
+        \item \textbf{I - Intervención}: Especifica la tecnología o método a evaluar (e.g., herramientas IA de revisión).
+        \item \textbf{C - Comparación}: Establece la alternativa o grupo control (e.g., revisión manual tradicional).
+        \item \textbf{O - Outcome/Resultado}: Determina las métricas de éxito esperadas (e.g., reducción de tiempo, precisión).
+    \end{itemize}
+    La interfaz presentada en la Fig.~\ref{fig:preguntas} muestra cómo el sistema asiste de forma interactiva en el refinamiento de las preguntas de investigación aplicando esta estructura.
+    
+    \item \textbf{Criterios de Elegibilidad}: Definición de criterios de inclusión y exclusión que serán utilizados por el agente \textit{Screener}. La Fig.~\ref{fig:criterios} ilustra la interfaz intuitiva para configurar estos criterios en la plataforma. El sistema permite definir criterios basados en: tipo de publicación (artículos de revista, conferencias, tesis), rango temporal, idioma, disponibilidad de texto completo, y criterios de calidad metodológica. Cada criterio puede configurarse con operadores lógicos (AND, OR, NOT) para expresiones complejas.
+    
+    \item \textbf{Estrategia de Búsqueda}: El sistema genera cadenas de búsqueda óptimas para cada base de datos académica. La Fig.~\ref{fig:estrategia} demuestra cómo se configura la estrategia de búsqueda y se generan consultas académicas especializadas para cada fuente. El agente traduce automáticamente la pregunta PICO en queries optimizadas para IEEE Xplore, ACM Digital Library, PubMed, arXiv y Google Scholar, adaptando la sintaxis de cada motor de búsqueda.
+\end{enumerate}
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=0.85\columnwidth]{img/image copy.png}
+    \caption{Interfaz de refinamiento de preguntas de investigación asistida por IA.}
+    \label{fig:preguntas}
+\end{figure}
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=0.85\columnwidth]{img/image copy 2.png}
+    \caption{Definición de criterios de inclusión y exclusión en la plataforma.}
+    \label{fig:criterios}
+\end{figure}
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=0.85\columnwidth]{img/image copy 3.png}
+    \caption{Configuración de la estrategia de búsqueda y generación de queries académicas.}
+    \label{fig:estrategia}
+\end{figure}
+
+\subsection{Ejecución de la Revisión}
+
+Una vez definido el protocolo, el sistema inicia la ejecución paralela de los agentes de búsqueda y análisis. Durante esta fase, el usuario puede monitorear el progreso en tiempo real visualizando el estado de coordinación de los agentes (Fig.~\ref{fig:ejecucion}), permitiendo una revisión interactiva y transparente del flujo de trabajo. El sistema ejecuta las siguientes tareas concurrentemente: (1) búsqueda en múltiples bases de datos académicas, (2) descarga y parsing de PDFs, (3) screening automático de abstracts basado en criterios predefinidos, y (4) actualización incremental del grafo de conocimiento. El dashboard proporciona métricas en tiempo real: número de papers procesados, tasa de aceptación/rechazo, velocidad de procesamiento, y consumo de tokens de los modelos NIM. Esta transparencia permite al investigador intervenir manualmente si detecta sesgos o problemas en la estrategia de búsqueda.
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=0.85\columnwidth]{img/image copy 4.png}
+    \caption{Monitoreo del progreso de la revisión sistemática en tiempo real, mostrando la coordinación de agentes NIM.}
+    \label{fig:ejecucion}
+\end{figure}
+
+\subsection{Servicios Principales}
+
+La capa de servicios implementa la lógica de negocio del sistema:
+
+\begin{itemize}
+    \item \textbf{ResearchService}: Orquesta el flujo completo de la RSL.
+    \item \textbf{ProtocolService}: Gestiona los protocolos de revisión (PICO, preguntas, criterios).
+    \item \textbf{SearchOrchestrator}: Coordina búsquedas en múltiples fuentes académicas.
+    \item \textbf{RAGService}: Implementa el pipeline de recuperación semántica.
+    \item \textbf{GraphService}: Gestiona la creación y consulta de grafos de conocimiento.
+    \item \textbf{WriterService}: Genera reportes en formato Markdown y LaTeX.
+    \item \textbf{LaTeXService}: Compila documentos LaTeX a PDF con formato IEEE.
+    \item \textbf{VisualizationService}: Genera diagramas PRISMA, nubes de palabras y gráficos de tendencias.
+\end{itemize}
+
+\subsection{Modelos de Inteligencia Artificial}
+El sistema utiliza una arquitectura de modelos heterogénea orquestada a través de NVIDIA NIM (NVIDIA Inference Microservices) y servicios auxiliares, seleccionando el modelo óptimo para cada tarea específica según el equilibrio coste-rendimiento, tal como se configura en el entorno de producción (véase el archivo \texttt{.env}). La Tabla~\ref{tab:modelos_ia} detalla los modelos implementados:
+
+\begin{table*}[t]
+\centering
+\caption{Modelos de Inteligencia Artificial utilizados en SciMind}
+\label{tab:modelos_ia}
+\footnotesize
+\begin{tabular}{|l|l|p{7.5cm}|}
+\hline
+\textbf{Componente} & \textbf{Modelo} & \textbf{Función} \\
+\hline
+Razonamiento & \texttt{qwen/qwen3-next-80b-a3b-thinking} & Descomposición lógica de tareas complejas y planificación estratégica del Agente Supervisor \\
+\hline
+Redacción & \texttt{meta/llama-3.1-405b-instruct} & Generación de prosa académica de alta calidad con coherencia y tono formal (405B parámetros) \\
+\hline
+Orquestación & \texttt{meta/llama-3.1-70b-instruct} & Motor principal para toma de decisiones del agente y construcción de grafos de conocimiento \\
+\hline
+Screening & \texttt{meta/llama-3.1-8b-instruct} & Filtrado rápido y masivo de abstracts según criterios de inclusión/exclusión (8B parámetros) \\
+\hline
+Parsing & \texttt{nvidia/nemotron-parse} & Extracción estructurada de información desde PDFs y documentos no estructurados \\
+\hline
+Embeddings & \texttt{nvidia/nv-embedqa-e5-v5} & Generación de vectores semánticos de última generación para el sistema RAG \\
+\hline
+Auxiliar & \texttt{Google Gemini 1.5} & Modelo de respaldo con capacidades multimodales y ventanas de contexto extensas \\
+\hline
+\end{tabular}
+\end{table*}
+
+\subsection{Tecnologías Utilizadas}
+
+\begin{table}[H]
+\centering
+\caption{Stack tecnológico de SciMind}
+\label{tab:tecnologias}
+\begin{tabular}{|l|p{5cm}|}
+\hline
+\textbf{Componente} & \textbf{Tecnología} \\
+\hline
+Backend & FastAPI (Python 3.12) \\
+Frontend & Next.js 15, React, TypeScript \\
+Orquestación IA & NVIDIA NIM, OpenAI SDK \\
+Modelos LLM & Llama 3.1 (405B, 8B), Qwen, Nemotron \\
+Base de Datos & PostgreSQL + pgvector \\
+Grafos & Neo4j \\
+Observabilidad & Logfire \\
+Contenedores & Docker Compose \\
+Compilación & pdflatex, bibtex \\
+\hline
+\end{tabular}
+\end{table}
+
+\subsection{Proceso de Desarrollo}
+
+El desarrollo del sistema siguió una metodología ágil basada en sprints de 1-2 semanas. Se completaron 15 sprints cubriendo:
+
+\begin{itemize}
+    \item Sprint 1-3: Configuración inicial, arquitectura backend y servicios de análisis.
+    \item Sprint 4-6: Interfaz de usuario, sistema de artefactos y GraphRAG.
+    \item Sprint 7-9: Generación de PDF, limpieza de código y principios SOLID.
+    \item Sprint 10-12: Editor en vivo, alineación de calidad y debugging.
+    \item Sprint 13-15: Integración RAG, rediseño de navegación y optimización de rendimiento.
+\end{itemize}

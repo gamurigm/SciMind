@@ -24199,5 +24199,3184 @@
       }
     ],
     "artifacts": []
+  },
+  "slr_1dc3f1a1": {
+    "protocol": {
+      "research_topic": "Aplicacion en Medicina",
+      "research_title": "SLR: Aplicacion en Medicina",
+      "authors": [],
+      "research_questions": [
+        {
+          "id": "RQ1",
+          "question": "Como mejora la IA el diagnostico?",
+          "question_type": "primary",
+          "objective": "",
+          "keywords": [],
+          "population": null,
+          "intervention": null,
+          "comparison": null,
+          "outcome": null,
+          "context": null
+        }
+      ],
+      "objectives": [],
+      "criteria": {
+        "inclusion": [
+          {
+            "id": "IC1",
+            "description": "Artículos publicados en los últimos 5 años (2021-2026)"
+          },
+          {
+            "id": "IC2",
+            "description": "Trabajos académicos de fuentes primarias"
+          }
+        ],
+        "exclusion": [
+          {
+            "id": "EC1",
+            "description": "Artículos previos a 2021"
+          },
+          {
+            "id": "EC2",
+            "description": "Literatura gris o no académica"
+          }
+        ]
+      },
+      "quality_criteria": {
+        "criteria": [
+          {
+            "id": "Q1",
+            "question": "Is the research objective clearly stated?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q2",
+            "question": "Is the methodology adequately described?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q3",
+            "question": "Are the results clearly presented?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q4",
+            "question": "Are limitations discussed?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q5",
+            "question": "Are conclusions supported by data?",
+            "max_score": 1,
+            "weight": 1.0
+          }
+        ],
+        "min_score_threshold": 0.6
+      },
+      "search_strategy": {
+        "primary_terms": [
+          "medical_diagnosis",
+          "artificial_intelligence"
+        ],
+        "synonyms": {
+          "medical_diagnosis": [
+            "diagnosis",
+            "clinical_diagnosis"
+          ],
+          "artificial_intelligence": [
+            "machine_learning",
+            "deep_learning"
+          ]
+        },
+        "boolean_query": "(medical_diagnosis OR diagnosis OR clinical_diagnosis) AND (artificial_intelligence OR machine_learning OR deep_learning)",
+        "source_queries": [
+          {
+            "source": "arxiv",
+            "query_string": "(ti:medical_diagnosis OR abs:medical_diagnosis) AND (ti:artificial_intelligence OR abs:artificial_intelligence)",
+            "explanation": "Esta búsqueda busca mejorar el diagnóstico médico mediante la inteligencia artificial. Se buscan artículos que relacionen el diagnóstico médico con la inteligencia artificial, incluyendo términos como 'diagnóstico médico', 'inteligencia artificial', 'aprendizaje profundo' y 'salud'."
+          },
+          {
+            "source": "semantic_scholar",
+            "query_string": "\"medical diagnosis\" AND \"artificial intelligence\"",
+            "explanation": "Esta búsqueda busca mejorar el diagnóstico médico mediante la inteligencia artificial. Se buscan artículos que relacionen el diagnóstico médico con la inteligencia artificial, incluyendo términos como 'diagnóstico médico', 'inteligencia artificial', 'aprendizaje profundo' y 'salud'."
+          }
+        ]
+      },
+      "active_sources": [
+        "arxiv",
+        "semantic_scholar"
+      ],
+      "date_range": [
+        2021,
+        2026
+      ],
+      "languages": [
+        "en",
+        "es"
+      ]
+    },
+    "papers": [],
+    "prisma": {
+      "identification": {
+        "name": "Identification",
+        "count": 0,
+        "papers": []
+      },
+      "duplicates_removed": {
+        "name": "Duplicates Removed",
+        "count": 0,
+        "papers": []
+      },
+      "screening": {
+        "name": "Screening",
+        "count": 0,
+        "papers": []
+      },
+      "excluded_screening": {
+        "name": "Excluded (Screening)",
+        "count": 0,
+        "papers": []
+      },
+      "eligibility": {
+        "name": "Eligibility",
+        "count": 0,
+        "papers": []
+      },
+      "excluded_eligibility": {
+        "name": "Excluded (Eligibility)",
+        "count": 0,
+        "papers": []
+      },
+      "included": {
+        "name": "Included",
+        "count": 0,
+        "papers": []
+      }
+    },
+    "step": "criteria_defined",
+    "logs": [
+      "Sesión iniciada.",
+      "Protocolo de investigación creado."
+    ],
+    "progress": 5
+  },
+  "slr_46f47ba1": {
+    "protocol": {
+      "research_topic": "Aplicaci",
+      "research_title": "SLR: Aplicaci",
+      "authors": [],
+      "research_questions": [],
+      "objectives": [],
+      "criteria": {
+        "inclusion": [
+          {
+            "id": "IC1",
+            "description": "Artículos publicados en los últimos 5 años (2021-2026)"
+          },
+          {
+            "id": "IC2",
+            "description": "Trabajos académicos de fuentes primarias"
+          }
+        ],
+        "exclusion": [
+          {
+            "id": "EC1",
+            "description": "Artículos previos a 2021"
+          },
+          {
+            "id": "EC2",
+            "description": "Literatura gris o no académica"
+          }
+        ]
+      },
+      "quality_criteria": {
+        "criteria": [
+          {
+            "id": "Q1",
+            "question": "Is the research objective clearly stated?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q2",
+            "question": "Is the methodology adequately described?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q3",
+            "question": "Are the results clearly presented?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q4",
+            "question": "Are limitations discussed?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q5",
+            "question": "Are conclusions supported by data?",
+            "max_score": 1,
+            "weight": 1.0
+          }
+        ],
+        "min_score_threshold": 0.6
+      },
+      "search_strategy": {
+        "primary_terms": [
+          "aplicacion",
+          "aplicaciones"
+        ],
+        "synonyms": {
+          "aplicacion": [
+            "application",
+            "applications"
+          ],
+          "aplicaciones": [
+            "apps",
+            "software"
+          ]
+        },
+        "boolean_query": "(application OR applications) AND (software OR apps)",
+        "source_queries": [
+          {
+            "source": "arxiv",
+            "query_string": "(ti:\"application\" OR abs:\"application\") AND (ti:\"software\" OR abs:\"software\")",
+            "explanation": "Se buscan artículos de investigación en arXiv relacionados con aplicaciones y software, excluyendo tecnología."
+          },
+          {
+            "source": "semantic_scholar",
+            "query_string": "\"application\" \"software\"",
+            "explanation": "Se buscan artículos de investigación en Semantic Scholar relacionados con aplicaciones y software."
+          }
+        ]
+      },
+      "active_sources": [
+        "arxiv",
+        "semantic_scholar"
+      ],
+      "date_range": [
+        2021,
+        2026
+      ],
+      "languages": [
+        "en",
+        "es"
+      ]
+    },
+    "papers": [
+      {
+        "id": "139c1755",
+        "title": "Técnicas y aplicaciones del Machine Learning e Inteligencia Artificial en educación: una revisión sistemática",
+        "url": "https://www.redalyc.org/journal/3314/331475280017/331475280017.pdf",
+        "abstract": "… del contexto educativo a través de la aplicación de Machine Learning e inteligencia artificial. … e inteligencia artificial y múltiples aplicaciones que fueron implementadas en contextos …",
+        "authors": [
+          "W Forero-Corba",
+          "FN Bennasar"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "edca8089",
+        "title": "Neutrosofía y Plitogenia: fundamentos y aplicaciones",
+        "url": "https://books.google.com/books?hl=en&lr=&id=eC8_EQAAQBAJ&oi=fnd&pg=PA167&dq=Aplicaci&ots=OFr4effKaZ&sig=jlx6f9-nOVXKFVGjYhFLA8nujbw",
+        "abstract": "La Neutrosofía es una nueva rama de la filosofía la cual estudia el origen, naturaleza y alcance de las neutralidades, así como sus interacciones con diferentes espectros ideacionales (…",
+        "authors": [
+          "F Smarandache"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "2589a759",
+        "title": "El uso de aplicaciones móviles en el aprendizaje de las matemáticas: una revisión sistemática",
+        "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=8468978",
+        "abstract": "… El uso de aplicaciones móviles educativas en las aulas se … una descripción de estas aplicaciones móviles. Los resultados … tras el uso de las aplicaciones móviles educativas en el …",
+        "authors": [
+          "MR Cubillo",
+          "H del Castillo Fernández"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "1f724d41",
+        "title": "Las aplicaciones móviles y su impacto en la sociedad",
+        "url": "http://scielo.sld.cu/scielo.php?pid=S2218-36202022000200237&script=sci_arttext&tlng=en",
+        "abstract": "… para acceso a aplicaciones web y … Las aplicaciones móviles en lo que tiene que ver con salud han ido en crecimiento en el mundo y por qué no en el Ecuador, este tipo de aplicaciones …",
+        "authors": [
+          "JL Acosta Espinoza",
+          "AR Lenin León Yacelga"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "c9a27321",
+        "title": "Proceso de la investigación cualitativa: epistemología, metodología y aplicaciones",
+        "url": "https://books.google.com/books?hl=en&lr=&id=yr2CEAAAQBAJ&oi=fnd&pg=PT4&dq=Aplicaci&ots=1zM5nWOOGv&sig=KulWMqT6qGFtvKLFTeGVpncIsNU",
+        "abstract": "En la segunda edición del libro Proceso de la Investigación cualitativa se incluyen diversos métodos y técnicas útiles para indagar, comprender y enfrentar los problemas sociales …",
+        "authors": [
+          "NP Bautista"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "6786135f",
+        "title": "Modelo de desarrollo para la construcción de aplicaciones móviles educativas",
+        "url": "http://scielo.org.co/scielo.php?script=sci_arttext&pid=S0123-77992021000300110",
+        "abstract": "… de crecimiento y aplicación de prácticas innovadoras en los … No obstante, las aplicaciones móviles contenidas en estos … para el desarrollo de aplicaciones móviles educativas para …",
+        "authors": [
+          "JL Escobar-Reynel",
+          "R Baena-Navarro"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "9e5020ad",
+        "title": "Aplicaciones de aprendizaje automático en salud",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0716864022001195",
+        "abstract": "El presente trabajo tiene por objetivo mostrar algunas aplicaciones recientes de aprendizaje automático en el área de la salud. El aprendizaje automático o machine learning es una …",
+        "authors": [
+          "C Aracena",
+          "F Villena",
+          "F Arias",
+          "J Dunstan"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "9f3836fd",
+        "title": "La inteligencia artificial y sus aplicaciones en medicina II: importancia actual y aplicaciones prácticas",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0212656720301463",
+        "abstract": "… De esta manera existen proyectos en la actualidad dedicados a explorar las aplicaciones de … se comentan algunos ejemplos concretos en las diferentes áreas de aplicación sanitaria. …",
+        "authors": [
+          "JF Ávila-Tomás",
+          "MA Mayer-Pujadas"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "16e87f1d",
+        "title": "Implantación de aplicaciones web en entornos internet, intranet y extranet",
+        "url": "https://books.google.com/books?hl=en&lr=&id=GFJREQAAQBAJ&oi=fnd&pg=PP1&dq=Aplicaci&ots=6wwvsEeDjG&sig=0SRnYQrb_KB9nDWOaLPbC1X5xyQ",
+        "abstract": "En este libro aprenderemos a poner en funcionamiento, verificar y documentar aplicaciones web en entornos internet, extranet e intranet. Además, veremos cómo elaborar y mantener …",
+        "authors": [
+          "JV TALLEDO SAN MIGUEL"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "969a3f4d",
+        "title": "Las voces superpuestas: Fundamentos y aplicaciones didácticas",
+        "url": "https://e-spacio.uned.es/entities/publication/a748373b-89b8-471b-8302-abc4332a71c4",
+        "abstract": "El presente capítulo expone los principios básicos de la modalidad conocida como voces superpuestas, voces solapadas o voice-over y describe su posible aplicación didáctica al …",
+        "authors": [
+          "N Talaván Zanón"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "a708b100",
+        "title": "Desarrollo y Uso de Aplicaciones Móviles en el Contexto Ecuatoriano",
+        "url": "https://revistaczambos.utelvtsd.edu.ec/index.php/home/article/view/46",
+        "abstract": "… , las aplicaciones móviles se han vuelto esenciales en la vida cotidiana. Las aplicaciones … Las aplicaciones móviles han impactado positivamente en la educación, salud, comercio y …",
+        "authors": [
+          "VR García-Peña"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "f040fada",
+        "title": "Uso de aplicaciones móviles como herramienta de apoyo tecnológico para la enseñanza con metodología steam",
+        "url": "https://www.redalyc.org/journal/6078/607872732006/607872732006.pdf",
+        "abstract": "… Las aplicaciones móviles de tipo educativo han tomado … es demostrar cómo estas aplicaciones móviles pueden ser … positivo tras el uso de las aplicaciones en el rendimiento, la …",
+        "authors": [
+          "LAR Umaña",
+          "JEM Baquero"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "1101a6b8",
+        "title": "Comparativa de metodologías de desarrollo de aplicaciones móviles",
+        "url": "https://ruc.udc.es/items/8458ae31-6fe0-4681-833c-26b28df0e7a4",
+        "abstract": "… El incremento de aplicaciones móviles en el mercado oscila en un promedio de 4000 nuevas aplicaciones por día, lo cual refleja la alta demanda en la producción de aplicaciones …",
+        "authors": [
+          "JR Molina Ríos",
+          "JA Honores Tapia",
+          "N Pedreira Souto"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "fa35749b",
+        "title": "Bioquímica Vol. 2: Con Aplicaciones Clínicas",
+        "url": "https://books.google.com/books?hl=en&lr=&id=fCkvEAAAQBAJ&oi=fnd&pg=PR4&dq=Aplicaci&ots=GBMZwu87GR&sig=UTxtqdsBBMxBI7sic2jF9Vxxznw",
+        "abstract": "Desde su primera edición la contribución de este libro a la enseñanza de la bioquímica ha sido relevante, y ha tenido una influencia decisiva en la pedagogía de la asignatura, …",
+        "authors": [
+          "LL Stryer",
+          "JM Berg",
+          "JL Tymoczko"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "4d9c75a8",
+        "title": "Introducción a la inteligencia artificial: Conceptos básicos y aplicaciones cotidianas",
+        "url": "https://economicsocialresearch.com/index.php/home/article/view/93",
+        "abstract": "Este estudio ofrece una visión exhaustiva sobre la inteligencia artificial (IA), enfocándose en sus conceptos básicos y sus aplicaciones en la vida cotidiana, abarcando campos como la …",
+        "authors": [
+          "CL Montalván-Vélez"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "368655a4",
+        "title": "Aplicaciones web con Php",
+        "url": "https://books.google.com/books?hl=en&lr=&id=Zb0xEAAAQBAJ&oi=fnd&pg=PR14&dq=Aplicaci&ots=cuWP69Y7mt&sig=JRCi4sHIc-Cvlb-JjrVpFhEMrpE",
+        "abstract": "… Charts con Chartkick para la aplicación del caso de estudio … Chart con D3 para la aplicación del caso de estudio … Esta exposición se realiza mediante el desarrollo de aplicaciones que …",
+        "authors": [
+          "HF Fernández",
+          "JH Rodríguez"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "4470f08c",
+        "title": "Aplicaciones de las TIC en la educación",
+        "url": "https://reciamuc.com/index.php/RECIAMUC/article/view/644",
+        "abstract": "… Es por ello que su aplicación en los métodos de formación educativa de todo el mundo, … Se concluye que existe una inmensa variedad de aplicaciones a la disponibilidad de docentes …",
+        "authors": [
+          "GGG Macias",
+          "AJC Suarez",
+          "JAC Mayorga"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "c160c035",
+        "title": "La aplicación de entrevistas semiestructuradas en distintas modalidades durante el contexto de la pandemia",
+        "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=8474986",
+        "abstract": "Parte del diseño metodológico de toda investigación cualitativa puede variar en el devenir del proceso de investigación. En el presente estudio de caso se plantea la reflexión crítica en …",
+        "authors": [
+          "JV Puga",
+          "MC García"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "eb00d621",
+        "title": "Topografía: conceptos y aplicaciones",
+        "url": "https://books.google.com/books?hl=en&lr=&id=rOG9EAAAQBAJ&oi=fnd&pg=PA1&dq=Aplicaci&ots=3Lrdojt1OM&sig=el252A_vOEbox275gBKgUP6hskw",
+        "abstract": "A Topografia é uma ciência que avança a grandes velocidades ea cada dia os procesos são realizados com grande eficiência e maior precisão; os autores, como resultado de sua …",
+        "authors": [
+          "MAR Villalba"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "8d61aec4",
+        "title": "Aplicación de las ciencias neutrosóficas a la enseñanza del derecho",
+        "url": "https://books.google.com/books?hl=en&lr=&id=u9ekEAAAQBAJ&oi=fnd&pg=PA1&dq=Aplicaci&ots=UVB_-u-JHr&sig=LxlKC8cVtSMUsdDgx3CcBJV0vcw",
+        "abstract": "El derecho es una herramienta para lograr el cambio social. Debe estar a la altura de una sociedad moderna y progresista. La vida en la era moderna es más complicada que en la …",
+        "authors": [
+          "JE Ricardo",
+          "MYL Vázquez",
+          "FJC Banderas"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "google_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "fa9405bf",
+        "title": "Continuous Integration and Deployment Strategies for Streamlined DevOps in Software Engineering and Application Delivery",
+        "url": "https://www.semanticscholar.org/paper/Continuous-Integration-and-Deployment-Strategies-in/2c19cd3973129d18e546907a0c3f7d18bae213d7",
+        "abstract": "",
+        "authors": [],
+        "year": 2025,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "e847338b",
+        "title": "A total scoring system and software for complex modified GAPI (ComplexMoGAPI) application in the assessment of method greenness",
+        "url": "https://www.semanticscholar.org/paper/A-total-scoring-system-and-software-for-complex-in-Mansour-Omer/3a5833cd4dde03bac71649783dba6758ef092229",
+        "abstract": "",
+        "authors": [
+          "F. Mansour",
+          "Khalid M. Omer",
+          "Justyna Płotka-Wasylka"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "f9f302e9",
+        "title": "Implementation and Experimental Application of Industrial IoT Architecture Using Automation and IoT Hardware/Software",
+        "url": "https://www.semanticscholar.org/paper/Implementation-and-Experimental-Application-of-IoT-Calder%C3%B3n-Folgado/5e6aa98cfe555ca84c4c975ff12c7e7c4ce9f786",
+        "abstract": "This paper presents the experimental application of an IIoT architecture divided into four functional layers, namely, Sensing, Network, Middleware and Application layers, and special attention is put on the software Grafana, chosen in the top layer to deploy graphical user interfaces that are remotely accessible via web.\nExpand",
+        "authors": [
+          "David Calderón",
+          "Francisco Javier Folgado",
+          "Isaías González",
+          "A. J. Calderón"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "f271fbef",
+        "title": "Predicting test failures induced by software defects: A lightweight alternative to software defect prediction and its industrial application",
+        "url": "https://www.semanticscholar.org/paper/Predicting-test-failures-induced-by-software-A-to-Madeyski-Stradowski/b5ad325806944b95ebbb76c28634e213489e2ba5",
+        "abstract": "",
+        "authors": [
+          "L. Madeyski",
+          "Szymon Stradowski"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "c41237af",
+        "title": "ChatGPT application in Systematic Literature Reviews in Software Engineering: an evaluation of its accuracy to support the selection activity",
+        "url": "https://www.semanticscholar.org/paper/ChatGPT-application-in-Systematic-Literature-in-an-Felizardo-Lima/25c56d158a06683002708fb7df67c748c4ebdd24",
+        "abstract": "It is argued that ChatGPT can facilitate the analysis of extensive studies, saving time and effort, and it is not advisable to completely outsource the selection process to ChatGPT, which could be valuable as a support tool.\nExpand",
+        "authors": [
+          "K. Felizardo",
+          "M. Lima",
+          "Anderson Deizepe",
+          "T. Conte",
+          "Igor Steinmacher"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "5e3cfd39",
+        "title": "Application of Large Language Models to Software Engineering Tasks: Opportunities, Risks, and Implications",
+        "url": "https://www.semanticscholar.org/paper/Application-of-Large-Language-Models-to-Software-Ozkaya/4294a8399e549dc36b16c8f13156a0e0eb986396",
+        "abstract": "",
+        "authors": [
+          "Ipek Ozkaya"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "1381bf16",
+        "title": "A Comprehensive Research Analysis of Software Development Life Cycle (SDLC) Agile & Waterfall Model Advantages, Disadvantages, and Application Suitability in Software Quality Engineering",
+        "url": "https://www.semanticscholar.org/paper/A-Comprehensive-Research-Analysis-of-Software-Life-Pargaonkar/ad020b270ad222c71eaf16b7b70f00a356743e9c",
+        "abstract": "The research analyzes the advantages and disadvantages of prominent SDLC models and critically evaluates the inherent disadvantages of these models, focusing on potential shortcomings that may impact software quality engineering efforts.\nExpand",
+        "authors": [
+          "Shravan Pargaonkar"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "c3cae7a1",
+        "title": "Gaussian approximation potentials: Theory, software implementation and application examples.",
+        "url": "https://www.semanticscholar.org/paper/Gaussian-approximation-potentials%3A-Theory%2C-software-Klawohn-Darby/55ba189833a268020f1d68137235d9522f11d5f2",
+        "abstract": "Some recent developments to the GAP framework are reviewed, including Message Passing Interface parallelisation of the fitting code enabling its use on thousands of central processing unit cores and compression of descriptors to eliminate the poor scaling with the number of different chemical elements.\nExpand",
+        "authors": [
+          "Sascha Klawohn",
+          "James P Darby",
+          "J. Kermode",
+          "Gábor Csányi",
+          "Miguel A. Caro",
+          "Albert P. Bart'ok"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "422b4be1",
+        "title": "NIST Mass Spectrometry Data Center standard reference libraries and software tools: Application to seized drug analysis",
+        "url": "https://www.semanticscholar.org/paper/NIST-Mass-Spectrometry-Data-Center-standard-and-to-Wallace-Moorthy/9042e13e68470d384e45f0efe2a80c3641f2387e",
+        "abstract": "",
+        "authors": [
+          "William E Wallace",
+          "Arun S. Moorthy"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "5ff06d60",
+        "title": "Application of Software and Hardware-Based Technologies in Leaks and Burst Detection in Water Pipe Networks: A Literature Review",
+        "url": "https://www.semanticscholar.org/paper/Application-of-Software-and-Hardware-Based-in-Leaks-Joseph-Sharma/7bacf5fe564cc0f471ccca51580021ca4c730497",
+        "abstract": "This review aims to investigate the existing literature on the subject and to analyse the key leak detection systems in the water industry, and serves as a valuable resource for researchers, engineers, and practitioners working in the field of water distribution systems.\nExpand",
+        "authors": [
+          "K. Joseph",
+          "Ashok K. Sharma",
+          "R. van Staden",
+          "P. Wasantha",
+          "J. Cotton",
+          "Sharna Small"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": null,
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "4f5ba89a",
+        "title": "Knowledge-Guided Multi-Agent Framework for Application-Level Software Code Generation",
+        "url": "https://arxiv.org/pdf/2510.19868v1",
+        "abstract": "Automated code generation driven by Large Lan- guage Models (LLMs) has enhanced development efficiency, yet generating complex application-level software code remains challenging. Multi-agent frameworks show potential, but existing methods perform inadequately in large-scale application-level software code generation, failing to ensure reasonable orga- nizational structures of project code and making it difficult to maintain the code generation process. To address this, this paper envisions a Knowledge-Guided Application-Level Code Generation framework named KGACG, which aims to trans- form software requirements specification and architectural design document into executable code through a collaborative closed- loop of the Code Organization & Planning Agent (COPA), Coding Agent (CA), and Testing Agent (TA), combined with a feedback mechanism. We demonstrate the collaborative process of the agents in KGACG in a Java Tank Battle game case study while facing challenges. KGACG is dedicated to advancing the automation of application-level software development.",
+        "authors": [
+          "Qian Xiong",
+          "Bo Yang",
+          "Weisong Sun",
+          "Yiran Zhang",
+          "Tianlin Li",
+          "Yang Liu",
+          "Zhi Jin"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "arxiv",
+        "content": null,
+        "structure_data": {
+          "categories": [
+            "cs.SE"
+          ],
+          "primary_category": "cs.SE",
+          "comment": null
+        },
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "b1447628",
+        "title": "Towards a standardised strategy to collect and distribute application software artifacts",
+        "url": "https://arxiv.org/pdf/2103.03473v1",
+        "abstract": "Reference sets contain known content that are used to identify relevant or filter irrelevant content. Application profiles are a type of reference set that contain digital artifacts associated with application software. An application profile can be compared against a target data set to identify relevant evidence of application usage in a variety of investigation scenarios. The research objective is to design and implement a standardised strategy to collect and distribute application software artifacts using application profiles. An advanced technique for creating application profiles was designed using a formalised differential analysis strategy. The design was implemented in a live differential forensic analysis tool, LiveDiff, to automate and simplify data collection. A storage mechanism was designed based on a previously standardised forensic data abstraction. The design was implemented in a new data abstraction, Application Profile XML (APXML), to provide storage, distribution and automated processing of collected artifacts.",
+        "authors": [
+          "Thomas Laurenson",
+          "Stephen MacDonell",
+          "Hank Wolfe"
+        ],
+        "year": 2021,
+        "doi": "10.4225/75/57b3f5cffb889",
+        "source": "arxiv",
+        "content": null,
+        "structure_data": {
+          "categories": [
+            "cs.SE"
+          ],
+          "primary_category": "cs.SE",
+          "comment": "Conference paper, 6 pages, 3 tables, 4 figures"
+        },
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "896b5ee5",
+        "title": "Image processing Application Development on Software Configurable Processor Array",
+        "url": "https://arxiv.org/pdf/2505.06847v1",
+        "abstract": "The software configurable processor finds best use in the embedded systems. These processors have onchip logic like FPGA (Field Programmable Gate Array) and thus can be configured to implement custom hardware functionality. The digital computing tasks that need to accelerate in hardware can be compiled down to a configuration file or bit stream that contains the information on how the logic components are configured and wired together. Video and image processing applications perform repeated pixel transformation and thus consume more power and the processing time. Software configurable processor best accelerates such compute intensive applications. This paper mainly focuses on the implementation of an image processing application called median filtering on a single processor and colour conversion algorithm on array of SCPs(Software Configurable Processors). Median filtering result on Digital Video Recorder (DVR) is discussed as a realtime application of SCP.",
+        "authors": [
+          "Ganesh Prabhu",
+          "Steevan Rodrigues",
+          "Niranjan Chiplunkar",
+          "Niranjan U. C"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "arxiv",
+        "content": null,
+        "structure_data": {
+          "categories": [
+            "cs.AR"
+          ],
+          "primary_category": "cs.AR",
+          "comment": null
+        },
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      },
+      {
+        "id": "58c8936a",
+        "title": "PerfDetectiveAI -- Performance Gap Analysis and Recommendation in Software Applications",
+        "url": "https://arxiv.org/pdf/2306.06566v1",
+        "abstract": "PerfDetectiveAI, a conceptual framework for performance gap analysis and suggestion in software applications is introduced in this research. For software developers, retaining a competitive edge and providing exceptional user experiences depend on maximizing application speed. But investigating cutting-edge approaches is necessary due to the complexity involved in determining performance gaps and creating efficient improvement tactics. Modern machine learning (ML) and artificial intelligence (AI) techniques are used in PerfDetectiveAI to monitor performance measurements and identify areas of underperformance in software applications. With the help of the framework, software developers and performance engineers should be able to enhance application performance and raise system productivity. It does this by utilizing sophisticated algorithms and utilizing sophisticated data analysis methodologies. Drawing on theoretical foundations from the fields of AI, ML and software engineering, PerfDetectiveAI envisions a sophisticated system capable of uncovering subtle performance discrepancies and identifying potential bottlenecks. PerfDetectiveAI aims to provide practitioners with data-driven recommendations to guide their decision-making processes by integrating advanced algorithms, statistical modelling, and predictive analytics. While PerfDetectiveAI is currently at the conceptual stage, this paper outlines the framework's fundamental principles, underlying methodologies and envisioned workflow. We want to encourage more research and development in the area of AI-driven performance optimization by introducing this conceptual framework, setting the foundation for the next developments in the quest for software excellence.",
+        "authors": [
+          "Vivek Basavegowda Ramu"
+        ],
+        "year": 2023,
+        "doi": "10.14445/23488387/IJCSE-V10I5P106",
+        "source": "arxiv",
+        "content": null,
+        "structure_data": {
+          "categories": [
+            "cs.SE",
+            "cs.PF"
+          ],
+          "primary_category": "cs.SE",
+          "comment": "7 pages, 2 figures"
+        },
+        "pdf_path": null,
+        "status": "pending",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.0,
+        "relevance_reason": ""
+      }
+    ],
+    "prisma": {
+      "identification": {
+        "name": "Identification",
+        "count": 34,
+        "papers": [
+          "139c1755",
+          "edca8089",
+          "2589a759",
+          "1f724d41",
+          "c9a27321",
+          "6786135f",
+          "9e5020ad",
+          "9f3836fd",
+          "16e87f1d",
+          "969a3f4d",
+          "a708b100",
+          "f040fada",
+          "1101a6b8",
+          "fa35749b",
+          "4d9c75a8",
+          "368655a4",
+          "4470f08c",
+          "c160c035",
+          "eb00d621",
+          "8d61aec4",
+          "fa9405bf",
+          "e847338b",
+          "f9f302e9",
+          "f271fbef",
+          "c41237af",
+          "5e3cfd39",
+          "1381bf16",
+          "c3cae7a1",
+          "422b4be1",
+          "5ff06d60",
+          "4f5ba89a",
+          "b1447628",
+          "896b5ee5",
+          "58c8936a"
+        ]
+      },
+      "duplicates_removed": {
+        "name": "Duplicates Removed",
+        "count": 0,
+        "papers": []
+      },
+      "screening": {
+        "name": "Screening",
+        "count": 0,
+        "papers": []
+      },
+      "excluded_screening": {
+        "name": "Excluded (Screening)",
+        "count": 0,
+        "papers": []
+      },
+      "eligibility": {
+        "name": "Eligibility",
+        "count": 0,
+        "papers": []
+      },
+      "excluded_eligibility": {
+        "name": "Excluded (Eligibility)",
+        "count": 0,
+        "papers": []
+      },
+      "included": {
+        "name": "Included",
+        "count": 0,
+        "papers": []
+      }
+    },
+    "step": "error",
+    "logs": [
+      "Sesión iniciada.",
+      "Protocolo de investigación creado.",
+      "Iniciando flujo de trabajo con LangGraph (v3)...",
+      "Ejecutando agentes: Screener -> Parser -> Graphiti -> Writer...",
+      "Error crítico durante la generación: ",
+      "Iniciando flujo de trabajo con LangGraph (v3)...",
+      "Ejecutando agentes: Screener -> Parser -> Graphiti -> Writer...",
+      "Error crítico durante la generación: "
+    ],
+    "progress": 30
+  },
+  "slr_08118efe": {
+    "protocol": {
+      "research_topic": "MAchine Learning en ciber seguridad",
+      "research_title": "SLR: MAchine Learning en ciber seguridad",
+      "authors": [],
+      "research_questions": [],
+      "objectives": [],
+      "criteria": {
+        "inclusion": [
+          {
+            "id": "IC1",
+            "description": "Artículos publicados en los últimos 5 años (2021-2026)"
+          },
+          {
+            "id": "IC2",
+            "description": "Trabajos académicos de fuentes primarias"
+          }
+        ],
+        "exclusion": [
+          {
+            "id": "EC1",
+            "description": "Artículos previos a 2021"
+          },
+          {
+            "id": "EC2",
+            "description": "Literatura gris o no académica"
+          }
+        ]
+      },
+      "quality_criteria": {
+        "criteria": [
+          {
+            "id": "Q1",
+            "question": "Is the research objective clearly stated?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q2",
+            "question": "Is the methodology adequately described?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q3",
+            "question": "Are the results clearly presented?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q4",
+            "question": "Are limitations discussed?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q5",
+            "question": "Are conclusions supported by data?",
+            "max_score": 1,
+            "weight": 1.0
+          }
+        ],
+        "min_score_threshold": 0.6
+      },
+      "search_strategy": {
+        "primary_terms": [
+          "machine learning",
+          "cybersecurity"
+        ],
+        "synonyms": {
+          "machine learning": [
+            "ml",
+            "mls",
+            "machine intelligence"
+          ],
+          "cybersecurity": [
+            "infosecurity",
+            "information security"
+          ]
+        },
+        "boolean_query": "(machine learning OR ml OR machine intelligence) AND (cybersecurity OR infosecurity OR information security)",
+        "source_queries": [
+          {
+            "source": "arxiv",
+            "query_string": "(ti:\"machine learning\" OR abs:\"machine learning\") AND (ti:security OR abs:security)",
+            "explanation": "Se buscan artículos de investigación sobre aprendizaje automático en ciberseguridad en la base de datos de arXiv."
+          },
+          {
+            "source": "semantic_scholar",
+            "query_string": "\"machine learning\" cybersecurity",
+            "explanation": "Se buscan artículos de investigación sobre aprendizaje automático en ciberseguridad en la base de datos de Semantic Scholar."
+          }
+        ]
+      },
+      "active_sources": [
+        "arxiv",
+        "semantic_scholar"
+      ],
+      "date_range": [
+        2021,
+        2026
+      ],
+      "languages": [
+        "en",
+        "es"
+      ]
+    },
+    "papers": [
+      {
+        "id": "8f25c370",
+        "title": "Una revisión del aprendizaje profundo aplicado a la ciberseguridad",
+        "url": "http://scielo.senescyt.gob.ec/scielo.php?pid=S1390-76972022000200057&script=sci_arttext",
+        "abstract": "… Como era de esperar, el número total de algoritmos basados en Deep Learning (DL) es considerablemente menor que los basados en Machine Learning (ML); de hecho, las …",
+        "authors": [
+          "DI Quirumbay Yagual"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … Como era de esperar, el número total de algoritmos basados en Deep Learning (DL) es considerablemente menor que los basados en Machine Learning (ML); de hecho, las …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "b6c872d9",
+        "title": "Tendencias investigativas en el uso de Machine Learning en la ciberseguridad",
+        "url": "https://search.proquest.com/openview/c9bf3f3b2192c011f0620adce0649ab3/1?pq-origsite=gscholar&cbl=1006393",
+        "abstract": "… sobre el uso de Machine Learning en la ciberseguridad en los últimos … presentado sobre Machine Learning en la ciberseguridad? … referentes a Machine Learning en la ciberseguridad? …",
+        "authors": [
+          "DMR Ramírez",
+          "LF Garcés-Giraldo"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … sobre el uso de Machine Learning en la ciberseguridad en los últimos … presentado sobre Machine Learning en la ciberseguridad? … referentes a Machine Learning en la ciberseguridad? …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "f455586f",
+        "title": "Técnicas de Aprendizaje Automático para la detección y prevención de amenazas de ciberseguridad. Proyecciones futuras.",
+        "url": "https://search.ebscohost.com/login.aspx?direct=true&profile=ehost&scope=site&authtype=crawler&jrnl=19941536&asa=N&AN=174090846&h=Dt5PvObx51mUG1kKjOTagSuGZ5uaNzujvdypGhMu%2Fe2ZhDOx4yk%2FusdTnM8EyD7XpYUNCUyp33Ja%2BTuqxQSO%2FQ%3D%3D&crl=c",
+        "abstract": "… En resumen, proteger los modelos de machine learning contra ataques adversarios en ciberseguridad es esencial para garantizar la precisión y la eficacia de la solución. Las técnicas …",
+        "authors": [
+          "DG Reyes",
+          "HRG Brito",
+          "Y Zulueta Veliz"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … En resumen, proteger los modelos de machine learning contra ataques adversarios en ciberseguridad es esencial para garantizar la precisión y la eficacia de la solución. Las técnicas …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "ec2878c1",
+        "title": "Aplicación del machine learning en la detección de intrusiones para ciberseguridad",
+        "url": "https://e-spacio.uned.es/entities/publication/1d6011b1-3eb9-4d3c-9e6b-22e2d788e5ef",
+        "abstract": "… In response, this project proposes the use of machine learning algorithms to enhance the detection of … In this work, different machine learning algorithms with various approaches will be …",
+        "authors": [
+          "J Moreno Ruiz"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … In response, this project proposes the use of machine learning algorithms to enhance the detection of … In this work, different machine learning algorithms with various approaches will be …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "48d91efa",
+        "title": "… basado en técnicas de Machine Learning para la priorización de vulnerabilidades y la optimización en la etapa de mitigación de riesgos operativos de ciberseguridad",
+        "url": "https://repositorio.esan.edu.pe/items/f20bc843-411f-4745-9fbb-6fadce6a38ba",
+        "abstract": "El presente estudio tiene como objetivo desarrollar un modelo predictivo utilizando técnicas de Machine Learning para priorizar eficazmente las vulnerabilidades en el proceso de …",
+        "authors": [
+          "JC Camasca Huaman",
+          "KP Gave Cardenas"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: El presente estudio tiene como objetivo desarrollar un modelo predictivo utilizando técnicas de Machine Learning para priorizar eficazmente las vulnerabilidades en el proceso de …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "0223abd1",
+        "title": "Ataques de denegación de servicio: estudio y aplicación de técnicas de Machine Learning aplicadas a la Ciberseguridad para su detección y análisis",
+        "url": "https://oa.upm.es/id/eprint/68267",
+        "abstract": "… Este Proyecto de Fin de Grado estudia los distintos clasificadores de Machine Learning para poder detectar ataques DoS, de tal forma que se pueda impedir el paso de datos …",
+        "authors": [
+          "Á Carrizosa Muñoz"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … Este Proyecto de Fin de Grado estudia los distintos clasificadores de Machine Learning para poder detectar ataques DoS, de tal forma que se pueda impedir el paso de datos …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "ac465cbf",
+        "title": "Técnicas analíticas para detectar los problemas de ciberseguridad",
+        "url": "https://riull.ull.es/xmlui/bitstream/handle/915/33778/Tecnicas%20analiticas%20para%20detectar%20los%20problemas%20de%20ciberseguridad.pdf?sequence=1",
+        "abstract": "… a la aplicación de Quantum Machine Learning para el mismo objetivo, de la que … ciberseguridad y algunas medidas que se utilizan para resolverlos, relacionadas con Machine …",
+        "authors": [
+          "N Reyes Dorta",
+          "PT Caballero Gil",
+          "CB Rosa Remedios"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full extracted content of Técnicas analíticas para detectar los problemas de ciberseguridad. Source: verified PDF.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ],
+          "db_file_id": 19
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "ddebf1fd",
+        "title": "Herramienta para la verificación automática de URLs mediante machine learning en el contexto de ciberseguridad",
+        "url": "https://repositorio.upct.es/entities/publication/1b58f06f-313a-4a26-8e3a-467677a41a4b",
+        "abstract": "… del contexto de la ciberseguridad, utilizando modelos de Machine Learning (ML) como … ) within the context of cybersecurity, utilizing Machine Learning (ML) models such as Random …",
+        "authors": [
+          "Á Truque Contreras"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … del contexto de la ciberseguridad, utilizando modelos de Machine Learning (ML) como … ) within the context of cybersecurity, utilizing Machine Learning (ML) models such as Random …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "8879042b",
+        "title": "Intercambio de datos anónimos basado en Blockchain con Machine Learning para la ciberseguridad en los sistemas de control industrial para Internet de las cosas.",
+        "url": "http://fs.unm.edu/NCML2/index.php/112/article/view/878",
+        "abstract": "… anonymous data exchange systems with Machine Learning techniques. The methodology … called IoT, network, Blockchain and Machine Learning was designed, to detect anomalies …",
+        "authors": [
+          "MA Quiroz-Martinez",
+          "OJM Reyes"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … anonymous data exchange systems with Machine Learning techniques. The methodology … called IoT, network, Blockchain and Machine Learning was designed, to detect anomalies …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "ad317c9b",
+        "title": "… de machine learning dentro de la IA para uso en la búsqueda de patrones de ciberataques y mitigación de Evaluación del desempeño de algoritmos de machine …",
+        "url": "http://repositorio.uisrael.edu.ec/handle/47000/4132",
+        "abstract": "… Evaluar el desempeño de algoritmos y modelos de machine learning capaces de encontrar patrones … eficacia de los algoritmos de machine learning aplicados a la ciberseguridad, para …",
+        "authors": [
+          "WV Obregón Martínez"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … Evaluar el desempeño de algoritmos y modelos de machine learning capaces de encontrar patrones … eficacia de los algoritmos de machine learning aplicados a la ciberseguridad, para …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "4b1b27f5",
+        "title": "Introducción a la Inteligencia Artificial y el Aprendizaje Automático en Ciberseguridad",
+        "url": "https://revistas.up.ac.pa/index.php/revista_colon_ctn/article/view/6824",
+        "abstract": "… y machine learning en temas de ciberseguridad en Panamá, la resistencia de las compañías al cambio en temas de su ciberseguridad. … artificial y el machine learning representan un …",
+        "authors": [
+          "AAA Ariza",
+          "M Vargas-Lombardo"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … y machine learning en temas de ciberseguridad en Panamá, la resistencia de las compañías al cambio en temas de su ciberseguridad. … artificial y el machine learning representan un …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "d356a32d",
+        "title": "Sistema de detección de intrusiones en el entorno de ciberseguridad en redes",
+        "url": "",
+        "abstract": "",
+        "authors": [
+          "FZ Chriki"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: ",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "0c8e44c0",
+        "title": "Análisis comparativo y evaluación de la aplicación de técnicas deep learning a datasets de ciberseguridad.",
+        "url": "https://search.ebscohost.com/login.aspx?direct=true&profile=ehost&scope=site&authtype=crawler&jrnl=00127361&AN=152216817&h=Z%2BmNnLUcvui1MKSuMtHYUJbFdmdLH%2BK34LN9fEy%2FCxMaKDUxNhg3H4c3dtBgYXDClJfpJRmnKpk6WCExFL9Few%3D%3D&crl=c",
+        "abstract": "… of machine learning techniques for real traffic classification, intending to identify possible attacks. The study has been carried out using machine learning tools applying deep learning …",
+        "authors": [
+          "X Larriva-Novo",
+          "M Vega-Barbas"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … of machine learning techniques for real traffic classification, intending to identify possible attacks. The study has been carried out using machine learning tools applying deep learning …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "e3684642",
+        "title": "Desarrollo de un componente software inteligente aplicando técnicas de Deep Learning al campo de la ciberseguridad para la detección de ataques de red en …",
+        "url": "https://oa.upm.es/id/eprint/68215",
+        "abstract": "… Actualmente, se está buscando cómo detectar en tiempo real los ataques que comprometen estos datos dentro del tráfico de red a través de técnicas de Machine Learning, las cuales …",
+        "authors": [
+          "J García Velázquez"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … Actualmente, se está buscando cómo detectar en tiempo real los ataques que comprometen estos datos dentro del tráfico de red a través de técnicas de Machine Learning, las cuales …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "a1c701af",
+        "title": "Detección de amenazas de seguridad en una red corporativa utilizando algoritmos de machine learning",
+        "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=8955447",
+        "abstract": "… de machine learning. Para esto se realizó una revisión de la literatura en revistas científicas y libros para detallar los conceptos relacionados a la ciberseguridad … de machine learning. …",
+        "authors": [
+          "AG Rodríguez",
+          "GCJ Morales"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … de machine learning. Para esto se realizó una revisión de la literatura en revistas científicas y libros para detallar los conceptos relacionados a la ciberseguridad … de machine learning. …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "27f4f8e8",
+        "title": "Machine learning en la seguridad informática de las pymes: una revisión sistemática",
+        "url": "https://repositorio.autonoma.edu.pe/handle/20.500.13067/3569",
+        "abstract": "… ha hecho que la incorporación del Machine Learning a la ciberseguridad de las PYME sea … con el fin de mejorar su nivel de ciberseguridad. Comúnmente, las soluciones como la …",
+        "authors": [
+          "AM Tucto Valerio",
+          "L Chinchay Vasquez"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … ha hecho que la incorporación del Machine Learning a la ciberseguridad de las PYME sea … con el fin de mejorar su nivel de ciberseguridad. Comúnmente, las soluciones como la …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "bed1f48e",
+        "title": "Estudio de técnicas de aprendizaje automático utilizadas en ciberseguridad",
+        "url": "https://dspace.ups.edu.ec/handle/123456789/26498",
+        "abstract": "… [8] JM Quesada Dueñas, “Aplicación de técnicas de machine learning a la ciberseguridad: … de decisión”, Aplicación de técnicas de machine learning a la ciberseguridad, p. 61, 2020, […",
+        "authors": [
+          "WA Villavicencio Benalcázar"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … [8] JM Quesada Dueñas, “Aplicación de técnicas de machine learning a la ciberseguridad: … de decisión”, Aplicación de técnicas de machine learning a la ciberseguridad, p. 61, 2020, […",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "132cf768",
+        "title": "Técnicas de detección y mitigación de ransomware basadas en machine learning",
+        "url": "https://uvadoc.uva.es/handle/10324/79283",
+        "abstract": "… como uno de los mayores retos en ciberseguridad en la actualidad debido a su capacidad … ante uno de los ataques más perjudiciales en el ámbito actual de la ciberseguridad [34]. …",
+        "authors": [
+          "A Sanz Martín"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … como uno de los mayores retos en ciberseguridad en la actualidad debido a su capacidad … ante uno de los ataques más perjudiciales en el ámbito actual de la ciberseguridad [34]. …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "8f2d2bb8",
+        "title": "Inteligencia artificial y el aprendizaje automático en la ciberseguridad",
+        "url": "",
+        "abstract": "",
+        "authors": [
+          "CF Montes Vallejo"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: ",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "712dbe1a",
+        "title": "Estrategias avanzadas para la identificación proactiva de tácticas empleadas en ciberataques mediante el uso de Machine Learning",
+        "url": "https://gredos.usal.es/handle/10366/158033",
+        "abstract": "… ciberseguridad. En este capítulo se definirán los conceptos y términos más relevantes para la ciberseguridad … útiles para la aplicación de algoritmos de Machine Learning. Para ello, en …",
+        "authors": [
+          "A Sánchez del Monte"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … ciberseguridad. En este capítulo se definirán los conceptos y términos más relevantes para la ciberseguridad … útiles para la aplicación de algoritmos de Machine Learning. Para ello, en …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "4ac5d4de",
+        "title": "Machine Learning for Cybersecurity Issues : A systematic Review",
+        "url": "https://www.semanticscholar.org/paper/Machine-Learning-for-Cybersecurity-Issues-%3A-A-Alshuaibi-Almaayah/da9cf6a698e059b36066440e77e00f1652c2889f",
+        "abstract": "Results show that machine learning are positively change the cybersecurity field by mapping major machine learning algorithms with cyber-attacks and discuss the effectiveness of each algorithm for corresponding attack.\nExpand",
+        "authors": [
+          "Aseel Alshuaibi",
+          "Mohammed Almaayah",
+          "Aitizaz Ali"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: Results show that machine learning are positively change the cybersecurity field by mapping major machine learning algorithms with cyber-attacks and discuss the effectiveness of each algorithm for corresponding attack.\nExpand",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "f402e941",
+        "title": "Integrating sustainability into cybersecurity: insights from machine learning based topic modeling",
+        "url": "https://www.semanticscholar.org/paper/Integrating-sustainability-into-cybersecurity%3A-from-Achuthan-Sankaran/d4d6838be903222290939addb7811f01528cafe4",
+        "abstract": "This study investigates the integration of environmental sustainability into cybersecurity practices by identifying six pivotal themes through a textual analysis of related publications via machine learning based topic modeling, which highlights the convergence of cybersecurity with sustainable development goals (SDGs).\nExpand",
+        "authors": [
+          "K. Achuthan",
+          "S. Sankaran",
+          "Swapnoneel Roy",
+          "R. Raman"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: This study investigates the integration of environmental sustainability into cybersecurity practices by identifying six pivotal themes through a textual analysis of related publications via machine learning based topic modeling, which highlights the convergence of cybersecurity with sustainable development goals (SDGs).\nExpand",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "5eda3169",
+        "title": "Cybersecurity in the AI era: analyzing the impact of machine learning on intrusion detection",
+        "url": "https://www.semanticscholar.org/paper/Cybersecurity-in-the-AI-era%3A-analyzing-the-impact-Dong-Kotenko/864fb94170ecda75d489fa6ff5cefa6c00fe49fe",
+        "abstract": "This survey systematically reviews the use of ML techniques in IDS for cybersecurity, categorizing them into traditional ML-based, single-task deep learning (DL)-based, and multi-task DL-based approaches.\nExpand",
+        "authors": [
+          "Huiyao Dong",
+          "I. Kotenko"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: This survey systematically reviews the use of ML techniques in IDS for cybersecurity, categorizing them into traditional ML-based, single-task deep learning (DL)-based, and multi-task DL-based approaches.\nExpand",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "edc51249",
+        "title": "Comprehensive Exploration of Ensemble Machine Learning Techniques for IoT Cybersecurity Across Multi-Class and Binary Classification Tasks",
+        "url": "https://www.semanticscholar.org/paper/Comprehensive-Exploration-of-Ensemble-Machine-for-%C3%87etin-%C3%96zt%C3%BCrk/f672b73c12617dcda8888f5492c237e683efd917",
+        "abstract": "This study presents a significant innovation in the cybersecurity field by introducing an innovative approach to eliminating the disadvantages of single-model methods.\nExpand",
+        "authors": [
+          "Aziz Çetin",
+          "Sıtkı Öztürk"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: This study presents a significant innovation in the cybersecurity field by introducing an innovative approach to eliminating the disadvantages of single-model methods.\nExpand",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "34fa1da9",
+        "title": "Machine Learning: Algorithms, Real-World Applications and Research Directions",
+        "url": "https://www.semanticscholar.org/paper/Machine-Learning%3A-Algorithms%2C-Real-World-and-Sarker/7872f34e2a164c5cf3c34a7a7433dc3342b6c7ea",
+        "abstract": "This study explains the principles of different machine learning techniques and their applicability in various real-world application domains, such as cybersecurity systems, smart cities, healthcare, e-commerce, agriculture, and many more.\nExpand",
+        "authors": [
+          "Iqbal H. Sarker"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: This study explains the principles of different machine learning techniques and their applicability in various real-world application domains, such as cybersecurity systems, smart cities, healthcare, e-commerce, agriculture, and many more.\nExpand",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "103656fe",
+        "title": "Adversarial Machine Learning in Cybersecurity: Attacks and Defenses",
+        "url": "https://www.semanticscholar.org/paper/Adversarial-Machine-Learning-in-Cybersecurity%3A-and-Ke-Xu/be145356147859167bdc2bd66426233ce4d43514",
+        "abstract": "By deeply studying the interplay between adversarial attacks and defenses, the robustness and reliability of cybersecurity systems can be effectively enhanced, laying the foundation for future AI development in cybersecurity.\nExpand",
+        "authors": [
+          "Hu Ke",
+          "Jian Xu",
+          "Yong Wang",
+          "Heyao Chen",
+          "Zepeng Shen"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: By deeply studying the interplay between adversarial attacks and defenses, the robustness and reliability of cybersecurity systems can be effectively enhanced, laying the foundation for future AI development in cybersecurity.\nExpand",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "43687325",
+        "title": "Advanced Machine Learning Techniques for Cybersecurity: Enhancing Threat Detection in US Firms",
+        "url": "https://www.semanticscholar.org/paper/Advanced-Machine-Learning-Techniques-for-Enhancing-Khatun-Oyshi/00b1d51562e114085d7b130ccd4c6bd55a4c0971",
+        "abstract": "How machine learning can enhance threat detection systems, enabling enterprises to move from reactive to proactive defense strategies is described, and the need for accountability, transparency and ethical governance in deploying these technologies is emphasized.\nExpand",
+        "authors": [
+          "Mita Khatun",
+          "Mahjabin Siddika Oyshi"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: How machine learning can enhance threat detection systems, enabling enterprises to move from reactive to proactive defense strategies is described, and the need for accountability, transparency and ethical governance in deploying these technologies is emphasized.\nExpand",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "eee18787",
+        "title": "Harnessing adversarial machine learning for advanced threat detection: AI-driven strategies in cybersecurity risk assessment and fraud prevention",
+        "url": "https://www.semanticscholar.org/paper/Harnessing-adversarial-machine-learning-for-threat-Peter-Ijiga/3bc1d69fd6b8010e220f2dbb53f01f14bac3dfcc",
+        "abstract": "A comprehensive framework that leverages AI to dynamically assess cybersecurity risks and detect fraudulent activities with unprecedented accuracy and speed is presented, and a novel adaptive risk assessment methodology that incorporates real-time data analysis, machine learning algorithms, and predictive modeling to accurately identify and prioritize threats is introduced.\nExpand",
+        "authors": [
+          "Idoko Peter",
+          "Onuh Matthew Ijiga",
+          "Chukwunonso Ukaegbu"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: A comprehensive framework that leverages AI to dynamically assess cybersecurity risks and detect fraudulent activities with unprecedented accuracy and speed is presented, and a novel adaptive risk assessment methodology that incorporates real-time data analysis, machine learning algorithms, and predictive modeling to accurately identify and prioritize threats is introduced.\nExpand",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "1c94bdd4",
+        "title": "Machine learning in cybersecurity: A review of threat detection and defense mechanisms",
+        "url": "https://www.semanticscholar.org/paper/Machine-learning-in-cybersecurity%3A-A-review-of-and-Abrahams-Okoli/e1ba19c3a819a79b5979cd57289011ba905bad70",
+        "abstract": "The significance of ML in the field of cybersecurity is examined, with a special emphasis on the identification of threats and the implementation of protective measures, and the obstacles and ethical issues related to the adoption of ML in cybersecurity.\nExpand",
+        "authors": [
+          "Temitayo Oluwaseun Abrahams",
+          "U. Okoli",
+          "Ogugua Chimezie Obi",
+          "Adebunmi Okechukwu Adewusi"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: The significance of ML in the field of cybersecurity is examined, with a special emphasis on the identification of threats and the implementation of protective measures, and the obstacles and ethical issues related to the adoption of ML in cybersecurity.\nExpand",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "c43ff215",
+        "title": "Enhanced detection of obfuscated malware in memory dumps: a machine learning approach for advanced cybersecurity",
+        "url": "https://www.semanticscholar.org/paper/Enhanced-detection-of-obfuscated-malware-in-memory-Hossain-Islam/669245c6043b3074dbd982c0fc30fe51dee53ef3",
+        "abstract": "A novel machine learning-based framework designed to enhance the detection and analytical capabilities against such elusive threats for binary and multi type's malware, demonstrating a detection accuracy exceeding 99% across all cases, surpassing the performance of all existing models in the realm of malware detection.\nExpand",
+        "authors": [
+          "M. Hossain",
+          "Md Saiful Islam"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: A novel machine learning-based framework designed to enhance the detection and analytical capabilities against such elusive threats for binary and multi type's malware, demonstrating a detection accuracy exceeding 99% across all cases, surpassing the performance of all existing models in the realm of malware detection.\nExpand",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "e21f08dc",
+        "title": "CrypTen: Secure Multi-Party Computation Meets Machine Learning",
+        "url": "https://arxiv.org/pdf/2109.00984v2",
+        "abstract": "Secure multi-party computation (MPC) allows parties to perform computations on data while keeping that data private. This capability has great potential for machine-learning applications: it facilitates training of machine-learning models on private data sets owned by different parties, evaluation of one party's private model using another party's private data, etc. Although a range of studies implement machine-learning models via secure MPC, such implementations are not yet mainstream. Adoption of secure MPC is hampered by the absence of flexible software frameworks that \"speak the language\" of machine-learning researchers and engineers. To foster adoption of secure MPC in machine learning, we present CrypTen: a software framework that exposes popular secure MPC primitives via abstractions that are common in modern machine-learning frameworks, such as tensor computations, automatic differentiation, and modular neural networks. This paper describes the design of CrypTen and measure its performance on state-of-the-art models for text classification, speech recognition, and image classification. Our benchmarks show that CrypTen's GPU support and high-performance communication between (an arbitrary number of) parties allows it to perform efficient private evaluation of modern machine-learning models under a semi-honest threat model. For example, two parties using CrypTen can securely predict phonemes in speech recordings using Wav2Letter faster than real-time. We hope that CrypTen will spur adoption of secure MPC in the machine-learning community.",
+        "authors": [
+          "Brian Knott",
+          "Shobha Venkataraman",
+          "Awni Hannun",
+          "Shubho Sengupta",
+          "Mark Ibrahim",
+          "Laurens van der Maaten"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "arxiv",
+        "content": "Full extracted content of CrypTen: Secure Multi-Party Computation Meets Machine Learning. Source: verified PDF.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ],
+          "db_file_id": 20
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "5674c690",
+        "title": "Distributed and Secure Kernel-Based Quantum Machine Learning",
+        "url": "https://arxiv.org/pdf/2408.10265v3",
+        "abstract": "Quantum computing promises to revolutionize machine learning, offering significant efficiency gains in tasks such as clustering and distance estimation. Additionally, it provides enhanced security through fundamental principles like the measurement postulate and the no-cloning theorem, enabling secure protocols such as quantum teleportation and quantum key distribution. While advancements in secure quantum machine learning are notable, the development of secure and distributed quantum analogues of kernel-based machine learning techniques remains underexplored.   In this work, we present a novel approach for securely computing common kernels, including polynomial, radial basis function (RBF), and Laplacian kernels, when data is distributed, using quantum feature maps. Our methodology introduces a robust framework that leverages quantum teleportation to ensure secure and distributed kernel learning. The proposed architecture is validated using IBM's Qiskit Aer Simulator on various public datasets.",
+        "authors": [
+          "Arjhun Swaminathan",
+          "Mete Akgün"
+        ],
+        "year": 2024,
+        "doi": "10.5281/zenodo.15482311",
+        "source": "arxiv",
+        "content": "Full extracted content of Distributed and Secure Kernel-Based Quantum Machine Learning. Source: verified PDF.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ],
+          "db_file_id": 22
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "8d63cdd3",
+        "title": "MLSMM: Machine Learning Security Maturity Model",
+        "url": "https://arxiv.org/pdf/2306.16127v1",
+        "abstract": "Assessing the maturity of security practices during the development of Machine Learning (ML) based software components has not gotten as much attention as traditional software development. In this Blue Sky idea paper, we propose an initial Machine Learning Security Maturity Model (MLSMM) which organizes security practices along the ML-development lifecycle and, for each, establishes three levels of maturity. We envision MLSMM as a step towards closer collaboration between industry and academia.",
+        "authors": [
+          "Felix Jedrzejewski",
+          "Davide Fucci",
+          "Oleksandr Adamov"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "arxiv",
+        "content": "Full extracted content of MLSMM: Machine Learning Security Maturity Model. Source: verified PDF.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ],
+          "db_file_id": 21
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "cd44cb81",
+        "title": "Machine Learning Security in Industry: A Quantitative Survey",
+        "url": "https://arxiv.org/pdf/2207.05164v2",
+        "abstract": "Despite the large body of academic work on machine learning security, little is known about the occurrence of attacks on machine learning systems in the wild. In this paper, we report on a quantitative study with 139 industrial practitioners. We analyze attack occurrence and concern and evaluate statistical hypotheses on factors influencing threat perception and exposure. Our results shed light on real-world attacks on deployed machine learning. On the organizational level, while we find no predictors for threat exposure in our sample, the amount of implement defenses depends on exposure to threats or expected likelihood to become a target. We also provide a detailed analysis of practitioners' replies on the relevance of individual machine learning attacks, unveiling complex concerns like unreliable decision making, business information leakage, and bias introduction into models. Finally, we find that on the individual level, prior knowledge about machine learning security influences threat perception. Our work paves the way for more research about adversarial machine learning in practice, but yields also insights for regulation and auditing.",
+        "authors": [
+          "Kathrin Grosse",
+          "Lukas Bieringer",
+          "Tarek Richard Besold",
+          "Battista Biggio",
+          "Katharina Krombholz"
+        ],
+        "year": 2022,
+        "doi": "10.1109/TIFS.2023.3251842",
+        "source": "arxiv",
+        "content": "Full extracted content of Machine Learning Security in Industry: A Quantitative Survey. Source: verified PDF.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ],
+          "db_file_id": 24
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "8fc6e7cb",
+        "title": "When Secure Isn't: Assessing the Security of Machine Learning Model Sharing",
+        "url": "https://arxiv.org/pdf/2509.06703v2",
+        "abstract": "The rise of model-sharing through frameworks and dedicated hubs makes Machine Learning significantly more accessible. Despite their benefits, these tools expose users to underexplored security risks, while security awareness remains limited among both practitioners and developers. To enable a more security-conscious culture in Machine Learning model sharing, in this paper we evaluate the security posture of frameworks and hubs, assess whether security-oriented mechanisms offer real protection, and survey how users perceive the security narratives surrounding model sharing. Our evaluation shows that most frameworks and hubs address security risks partially at best, often by shifting responsibility to the user. More concerningly, our analysis of frameworks advertising security-oriented settings and complete model sharing uncovered six 0-day vulnerabilities enabling arbitrary code execution. Through this analysis, we debunk the misconceptions that the model-sharing problem is largely solved and that its security can be guaranteed by the file format used for sharing. As expected, our survey shows that the surrounding security narrative leads users to consider security-oriented settings as trustworthy, despite the weaknesses shown in this work. From this, we derive takeaways and suggestions to strengthen the security of model-sharing ecosystems.",
+        "authors": [
+          "Gabriele Digregorio",
+          "Marco Di Gennaro",
+          "Stefano Zanero",
+          "Stefano Longari",
+          "Michele Carminati"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "arxiv",
+        "content": "Full extracted content of When Secure Isn't: Assessing the Security of Machine Learning Model Sharing. Source: verified PDF.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ],
+          "db_file_id": 23
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "f8f5422c",
+        "title": "Security Concerns in Quantum Machine Learning as a Service",
+        "url": "https://arxiv.org/pdf/2408.09562v1",
+        "abstract": "Quantum machine learning (QML) is a category of algorithms that employ variational quantum circuits (VQCs) to tackle machine learning tasks. Recent discoveries have shown that QML models can effectively generalize from limited training data samples. This capability has sparked increased interest in deploying these models to address practical, real-world challenges, resulting in the emergence of Quantum Machine Learning as a Service (QMLaaS). QMLaaS represents a hybrid model that utilizes both classical and quantum computing resources. Classical computers play a crucial role in this setup, handling initial pre-processing and subsequent post-processing of data to compensate for the current limitations of quantum hardware. Since this is a new area, very little work exists to paint the whole picture of QMLaaS in the context of known security threats in the domain of classical and quantum machine learning. This SoK paper is aimed to bridge this gap by outlining the complete QMLaaS workflow, which encompasses both the training and inference phases and highlighting significant security concerns involving untrusted classical or quantum providers. QML models contain several sensitive assets, such as the model architecture, training/testing data, encoding techniques, and trained parameters. Unauthorized access to these components could compromise the model's integrity and lead to intellectual property (IP) theft. We pinpoint the critical security issues that must be considered to pave the way for a secure QMLaaS deployment.",
+        "authors": [
+          "Satwik Kundu",
+          "Swaroop Ghosh"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "arxiv",
+        "content": "Full extracted content of Security Concerns in Quantum Machine Learning as a Service. Source: verified PDF.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ],
+          "db_file_id": 25
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "3bb3c01c",
+        "title": "Machine Learning-Based Security Policy Analysis",
+        "url": "https://arxiv.org/pdf/2501.00085v2",
+        "abstract": "Security-Enhanced Linux (SELinux) is a robust security mechanism that enforces mandatory access controls (MAC), but its policy language's complexity creates challenges for policy analysis and management. This research investigates the automation of SELinux policy analysis using graph-based techniques combined with machine learning approaches to detect policy anomalies. The study addresses two key questions: Can SELinux policy analysis be automated through graph analysis, and how do different anomaly detection models compare in analyzing SELinux policies? We will be comparing different machine learning models by evaluating their effectiveness in detecting policy violations and anomalies. Our approach utilizes Neo4j for graph representation of policies, with Node2vec transforming these graph structures into meaningful vector embeddings that can be processed by our machine learning models. In our results, the MLP Neural Network consistently demonstrated superior performance across different dataset sizes, achieving 95% accuracy with balanced precision and recall metrics, while both Random Forest and SVM models showed competitive but slightly lower performance in detecting policy violations. This combination of graph-based modeling and machine learning provides a more sophisticated and automated approach to understanding and analyzing complex SELinux policies compared to traditional manual analysis methods.",
+        "authors": [
+          "Krish Jain",
+          "Joann Sum",
+          "Pranav Kapoor",
+          "Amir Eaman"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "arxiv",
+        "content": "Full extracted content of Machine Learning-Based Security Policy Analysis. Source: verified PDF.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ],
+          "db_file_id": 26
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "3cefef3c",
+        "title": "A Survey On Secure Machine Learning",
+        "url": "https://arxiv.org/pdf/2505.15124v1",
+        "abstract": "In this survey, we will explore the interaction between secure multiparty computation and the area of machine learning. Recent advances in secure multiparty computation (MPC) have significantly improved its applicability in the realm of machine learning (ML), offering robust solutions for privacy-preserving collaborative learning. This review explores key contributions that leverage MPC to enable multiple parties to engage in ML tasks without compromising the privacy of their data. The integration of MPC with ML frameworks facilitates the training and evaluation of models on combined datasets from various sources, ensuring that sensitive information remains encrypted throughout the process. Innovations such as specialized software frameworks and domain-specific languages streamline the adoption of MPC in ML, optimizing performance and broadening its usage. These frameworks address both semi-honest and malicious threat models, incorporating features such as automated optimizations and cryptographic auditing to ensure compliance and data integrity. The collective insights from these studies highlight MPC's potential in fostering collaborative yet confidential data analysis, marking a significant stride towards the realization of secure and efficient computational solutions in privacy-sensitive industries. This paper investigates a spectrum of SecureML libraries that includes cryptographic protocols, federated learning frameworks, and privacy-preserving algorithms. By surveying the existing literature, this paper aims to examine the efficacy of these libraries in preserving data privacy, ensuring model confidentiality, and fortifying ML systems against adversarial attacks. Additionally, the study explores an innovative application domain for SecureML techniques: the integration of these methodologies in gaming environments utilizing ML.",
+        "authors": [
+          "Taobo Liao",
+          "Taoran Li",
+          "Prathamesh Nadkarni"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "arxiv",
+        "content": "Full extracted content of A Survey On Secure Machine Learning. Source: verified PDF.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ],
+          "db_file_id": 27
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "9437d434",
+        "title": "Props for Machine-Learning Security",
+        "url": "https://arxiv.org/pdf/2410.20522v1",
+        "abstract": "We propose protected pipelines or props for short, a new approach for authenticated, privacy-preserving access to deep-web data for machine learning (ML). By permitting secure use of vast sources of deep-web data, props address the systemic bottleneck of limited high-quality training data in ML development. Props also enable privacy-preserving and trustworthy forms of inference, allowing for safe use of sensitive data in ML applications. Props are practically realizable today by leveraging privacy-preserving oracle systems initially developed for blockchain applications.",
+        "authors": [
+          "Ari Juels",
+          "Farinaz Koushanfar"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "arxiv",
+        "content": "Full extracted content of Props for Machine-Learning Security. Source: verified PDF.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ],
+          "db_file_id": 28
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      }
+    ],
+    "prisma": {
+      "identification": {
+        "name": "Identification",
+        "count": 39,
+        "papers": [
+          "8f25c370",
+          "b6c872d9",
+          "f455586f",
+          "ec2878c1",
+          "48d91efa",
+          "0223abd1",
+          "ac465cbf",
+          "ddebf1fd",
+          "8879042b",
+          "ad317c9b",
+          "4b1b27f5",
+          "d356a32d",
+          "0c8e44c0",
+          "e3684642",
+          "a1c701af",
+          "27f4f8e8",
+          "bed1f48e",
+          "132cf768",
+          "8f2d2bb8",
+          "712dbe1a",
+          "4ac5d4de",
+          "f402e941",
+          "5eda3169",
+          "edc51249",
+          "34fa1da9",
+          "103656fe",
+          "43687325",
+          "eee18787",
+          "1c94bdd4",
+          "c43ff215",
+          "e21f08dc",
+          "5674c690",
+          "8d63cdd3",
+          "cd44cb81",
+          "8fc6e7cb",
+          "f8f5422c",
+          "3bb3c01c",
+          "3cefef3c",
+          "9437d434"
+        ]
+      },
+      "duplicates_removed": {
+        "name": "Duplicates Removed",
+        "count": 0,
+        "papers": []
+      },
+      "screening": {
+        "name": "Screening",
+        "count": 0,
+        "papers": []
+      },
+      "excluded_screening": {
+        "name": "Excluded (Screening)",
+        "count": 0,
+        "papers": []
+      },
+      "eligibility": {
+        "name": "Eligibility",
+        "count": 0,
+        "papers": []
+      },
+      "excluded_eligibility": {
+        "name": "Excluded (Eligibility)",
+        "count": 0,
+        "papers": []
+      },
+      "included": {
+        "name": "Included",
+        "count": 0,
+        "papers": []
+      }
+    },
+    "step": "graph_completed",
+    "logs": [
+      "Sesión iniciada.",
+      "Protocolo de investigación creado.",
+      "Iniciando flujo de trabajo con LangGraph (v3)...",
+      "Ejecutando agentes: Screener -> Parser -> Graphiti -> Writer...",
+      "Error crítico durante la generación: ",
+      "Iniciando flujo de trabajo con LangGraph (v3)...",
+      "Ejecutando agentes: Screener -> Parser -> Graphiti -> Writer...",
+      "Error crítico durante la generación: ",
+      "Iniciando flujo de trabajo con LangGraph (v3)...",
+      "Ejecutando agentes: Screener -> Parser -> Graphiti -> Writer...",
+      "Error crítico durante la generación: ",
+      "Iniciando flujo de trabajo con LangGraph (v3)...",
+      "Ejecutando agentes: Screener -> Parser -> Graphiti -> Writer...",
+      "Procesamiento completado y reporte generado."
+    ],
+    "progress": 100,
+    "result_synthesis": "",
+    "documents": [
+      {
+        "id": "draft_md_graph_slr_08118efe",
+        "type": "markdown",
+        "title": "Draft Report - A Systematic Literature Review on Machine Learning Applications in Cyber Security",
+        "path": "outputs\\graph_slr_08118efe\\draft_report.md",
+        "created_at": "2026-01-11T14:21:39.425857",
+        "metadata": {}
+      },
+      {
+        "id": "pdf_graph_slr_08118efe",
+        "type": "pdf",
+        "title": "Final Report - A Systematic Literature Review on Machine Learning Applications in Cyber Security",
+        "path": "C:\\Users\\gamur\\OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE\\SciMind\\SciMind\\outputs\\graph_slr_08118efe\\final_report.pdf",
+        "created_at": "2026-01-11T14:21:39.425857",
+        "metadata": {}
+      }
+    ],
+    "artifacts": []
+  },
+  "slr_cd472be6": {
+    "protocol": {
+      "research_topic": "DISEÑO Y MODELADO DE UN ENTORNO VIRTUAL INMERSIVO PARA LA EVALUACIÓN DE LA RESPUESTA FISIOLÓGICA Y CONDUCTUAL ANTE ESCENARIOS DE EMERGENCIA MÉDICA, MEDIANTE TECNOLOGÍAS DE REALIDAD VIRTUAL E IOT.",
+      "research_title": "SLR: DISEÑO Y MODELADO DE UN ENTORNO VIRTUAL INMERSIVO PARA LA EVALUACIÓN DE LA RESPUESTA FISIOLÓGICA Y CONDUCTUAL ANTE ESCENARIOS DE EMERGENCIA MÉDICA, MEDIANTE TECNOLOGÍAS DE REALIDAD VIRTUAL E IOT.",
+      "authors": [],
+      "research_questions": [
+        {
+          "id": "RQ1",
+          "question": "crementar el nivel de inmersión y realismo del escenario. Paralelamente, se diseñará y construirá un prototipo de adquisición de señales fisiológicas basado en un microcontrolador ESP32, integrando sensores biomédicos para el monitoreo del ritmo cardíaco, oxigenación, movimiento y orientación corporal de la persona inmersa en el entorno virtual. Las señales obtenidas serán procesadas y visualizadas en tiempo real mediante un sistema de visualización tipo Head Up Display (HUD) en el entorno virtual. ",
+          "question_type": "primary",
+          "objective": "",
+          "keywords": [],
+          "population": null,
+          "intervention": null,
+          "comparison": null,
+          "outcome": null,
+          "context": null
+        }
+      ],
+      "objectives": [],
+      "criteria": {
+        "inclusion": [
+          {
+            "id": "IC1",
+            "description": "Artículos publicados en los últimos 5 años (2021-2026)"
+          },
+          {
+            "id": "IC2",
+            "description": "Trabajos académicos de fuentes primarias"
+          }
+        ],
+        "exclusion": [
+          {
+            "id": "EC1",
+            "description": "Artículos previos a 2021"
+          },
+          {
+            "id": "EC2",
+            "description": "Literatura gris o no académica"
+          }
+        ]
+      },
+      "quality_criteria": {
+        "criteria": [
+          {
+            "id": "Q1",
+            "question": "Is the research objective clearly stated?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q2",
+            "question": "Is the methodology adequately described?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q3",
+            "question": "Are the results clearly presented?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q4",
+            "question": "Are limitations discussed?",
+            "max_score": 1,
+            "weight": 1.0
+          },
+          {
+            "id": "Q5",
+            "question": "Are conclusions supported by data?",
+            "max_score": 1,
+            "weight": 1.0
+          }
+        ],
+        "min_score_threshold": 0.6
+      },
+      "search_strategy": {
+        "primary_terms": [
+          "virtual reality",
+          "emergency medical scenarios",
+          "physiological response",
+          "behavioral response",
+          "IoT",
+          "signal processing",
+          "microcontroller ESP32",
+          "biomedical sensors",
+          "heart rate monitoring",
+          "oxygenation monitoring",
+          "movement tracking",
+          "orientation tracking"
+        ],
+        "synonyms": {
+          "virtual reality": [
+            "VR",
+            "augmented reality",
+            "mixed reality"
+          ],
+          "emergency medical scenarios": [
+            "medical emergency",
+            "emergency response",
+            "critical care"
+          ],
+          "physiological response": [
+            "fisiológica",
+            "biológica"
+          ],
+          "behavioral response": [
+            "conductual",
+            "comportamiento"
+          ],
+          "signal processing": [
+            "procesamiento de señales",
+            "análisis de señales"
+          ],
+          "microcontroller ESP32": [
+            "ESP32",
+            "microcontrolador"
+          ],
+          "biomedical sensors": [
+            "sensores biomédicos",
+            "dispositivos de monitoreo"
+          ],
+          "heart rate monitoring": [
+            "monitoreo del ritmo cardíaco",
+            "frecuencia cardíaca"
+          ],
+          "oxygenation monitoring": [
+            "monitoreo de la oxigenación",
+            "oxígeno en sangre"
+          ],
+          "movement tracking": [
+            "monitoreo del movimiento",
+            "movimiento corporal"
+          ],
+          "orientation tracking": [
+            "monitoreo de la orientación",
+            "orientación corporal"
+          ]
+        },
+        "boolean_query": "(virtual reality OR augmented reality OR mixed reality) AND (emergency medical scenarios OR medical emergency OR emergency response OR critical care) AND (physiological response OR fisiológica OR biológica) AND (behavioral response OR conductual OR comportamiento)",
+        "source_queries": [
+          {
+            "source": "arxiv",
+            "query_string": "(ti:\"virtual reality\" OR abs:\"virtual reality\") AND (ti:\"emergency medical scenarios\" OR abs:\"emergency medical scenarios\") AND (ti:\"physiological response\" OR abs:\"physiological response\") AND (ti:\"behavioral response\" OR abs:\"behavioral response\")",
+            "explanation": "Se busca en arXiv artículos relacionados con la realidad virtual, escenarios médicos de emergencia, respuesta fisiológica y conductual. Se incluyen términos relacionados con la adquisición y procesamiento de señales, así como la visualización en tiempo real."
+          },
+          {
+            "source": "semantic_scholar",
+            "query_string": "\"virtual reality\" AND \"emergency medical scenarios\" AND \"physiological response\" AND \"behavioral response\"",
+            "explanation": "Se busca en Semantic Scholar artículos relacionados con la realidad virtual, escenarios médicos de emergencia, respuesta fisiológica y conductual. Se incluyen términos relacionados con la adquisición y procesamiento de señales, así como la visualización en tiempo real."
+          }
+        ]
+      },
+      "active_sources": [
+        "arxiv",
+        "semantic_scholar"
+      ],
+      "date_range": [
+        2021,
+        2026
+      ],
+      "languages": [
+        "en",
+        "es"
+      ]
+    },
+    "papers": [
+      {
+        "id": "6b6a9e9b",
+        "title": "Experiencias de la realidad virtual háptica En la simulación de procedimientos de cateterismo cardiológico",
+        "url": "https://repositorio.ucaldas.edu.co/bitstream/ucaldas/16274/3/CarlosEduardo_MartinezNino_2021.pdf",
+        "abstract": "… Para las ciencias médicas, la imagen se ha constituido en un … , el diseño y las ciencias de la salud para la realización de … la inmersión de escenarios virtuales que permiten el manejo …",
+        "authors": [
+          "CE Martínez Niño"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … Para las ciencias médicas, la imagen se ha constituido en un … , el diseño y las ciencias de la salud para la realización de … la inmersión de escenarios virtuales que permiten el manejo …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "0df9af76",
+        "title": "… un ambiente virtual interactivo con tecnología de realidad virtual médica orientado al aprendizaje funcionamiento y evaluación de un fantoma cardio-respiratorio para …",
+        "url": "http://dspace.unach.edu.ec/handle/51000/13048",
+        "abstract": "… un entorno virtual interactivo con tecnología realidad virtual … posibilita la creación de escenarios compuestos por varios … (VR), Inteligencia Artificial (IA), Internet de las Cosas (IoT), …",
+        "authors": [
+          "FI Noriega Bosquez"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … un entorno virtual interactivo con tecnología realidad virtual … posibilita la creación de escenarios compuestos por varios … (VR), Inteligencia Artificial (IA), Internet de las Cosas (IoT), …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "b88636be",
+        "title": "Manejo de entornos de simulación, con tecnologías emergentes, para la adquisición de habilidades prácticas en enfermería y ciencias afines",
+        "url": "https://gredos.usal.es/handle/10366/156156",
+        "abstract": "… Introducción: Las intervenciones conductuales son … , en escenarios de primera atención en emergencias para la … médicos familiarizados con el caso en grupos de 35-40 alumnos. …",
+        "authors": [
+          "JA Juanes Méndez",
+          "A Yurrebaso Macho"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … Introducción: Las intervenciones conductuales son … , en escenarios de primera atención en emergencias para la … médicos familiarizados con el caso en grupos de 35-40 alumnos. …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "c8a3d70b",
+        "title": "Validación de un prototipo de simulación virtual e inmersiva para el entrenamiento de habilidades y destrezas en reanimación neonatal",
+        "url": "https://ru.dgb.unam.mx/bitstreams/14ebfa9e-0739-4571-95b4-5d371910360e/download",
+        "abstract": "… aérea de presión positiva y la IOT o ML. Proporciona sonidos … en un entorno inmersivo que reproduce un escenario clínico … necesarias para dicha tarea entre los médicos residentes de …",
+        "authors": [
+          "AK González Hernández"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full extracted content of Validación de un prototipo de simulación virtual e inmersiva para el entrenamiento de habilidades y destrezas en reanimación neonatal. Source: verified PDF.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ],
+          "db_file_id": 62
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "8314a504",
+        "title": "Dra. Ana Karen González Hernández",
+        "url": "https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000859464/3/0859464.pdf",
+        "abstract": "… aérea de presión positiva y la IOT o ML. Proporciona sonidos … en un entorno inmersivo que reproduce un escenario clínico … necesarias para dicha tarea entre los médicos residentes de …",
+        "authors": [
+          "RMO Flores"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "Full extracted content of Dra. Ana Karen González Hernández. Source: verified PDF.",
+        "structure_data": {
+          "sections": [
+            "Introduction",
+            "Methods",
+            "Results"
+          ],
+          "db_file_id": 63
+        },
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing"
+      },
+      {
+        "id": "5d13099d",
+        "title": "Autismo y Nuevas Tecnologías. Herramientas para una vida de calidad",
+        "url": "https://books.google.com/books?hl=en&lr=&id=kVfsEAAAQBAJ&oi=fnd&pg=PT4&dq=DISE%C3%91O+Y+MODELADO+DE+UN+ENTORNO+VIRTUAL+INMERSIVO+PARA+LA+EVALUACI%C3%93N+DE+LA+RESPUESTA+FISIOL%C3%93GICA+Y+CONDUCTUAL+ANTE+ESCENARIOS+DE+EMERGENCIA+M%C3%89DICA,+MEDIANTE+TECNOLOG%C3%8DAS+DE+REALIDAD+VIRTUAL+E+IOT.&ots=H1Ih2s-ELW&sig=5sOTZ_z4JSgS3Id3X_5n28eUkAI",
+        "abstract": "… electrónicos por telemetría, IoT e Inteligencia Artificial. … y realidad virtual con videojuegos y escenarios deportivos y … Concretamente, se superponen objetos y entornos virtuales …",
+        "authors": [
+          "CNC Cortes",
+          "JRC León"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … electrónicos por telemetría, IoT e Inteligencia Artificial. … y realidad virtual con videojuegos y escenarios deportivos y … Concretamente, se superponen objetos y entornos virtuales …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "08559f1e",
+        "title": "Usos y beneficios de la realidad virtual como herramienta preventiva de hipoacusia exposicional en docentes virtuales. Revisión sistemática",
+        "url": "https://repositorio.unbosque.edu.co/items/aaa745a0-ad53-487a-9445-cdb363e8495b",
+        "abstract": "",
+        "authors": [
+          "SP Ovalle Fernandez"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: ",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "44a3e1b6",
+        "title": "Resolución de conflictos en el metaverso: Nuevas reglas para mercados, propiedad, consumidores y trabajadores en las nuevas realidades virtuales",
+        "url": "https://books.google.com/books?hl=en&lr=&id=438uEQAAQBAJ&oi=fnd&pg=PA15&dq=DISE%C3%91O+Y+MODELADO+DE+UN+ENTORNO+VIRTUAL+INMERSIVO+PARA+LA+EVALUACI%C3%93N+DE+LA+RESPUESTA+FISIOL%C3%93GICA+Y+CONDUCTUAL+ANTE+ESCENARIOS+DE+EMERGENCIA+M%C3%89DICA,+MEDIANTE+TECNOLOG%C3%8DAS+DE+REALIDAD+VIRTUAL+E+IOT.&ots=eGLZBSJyAQ&sig=yCsW3EvzoFPSCkG7p4UHiI4OnQg",
+        "abstract": "… el entorno virtual mediante avatares personalizados. Estos … y profesionales para escenarios médicos específicos, reducir … de tecnologías como IoT (Internet de las cosas), AR (realidad …",
+        "authors": [
+          "AML Rodríguez"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … el entorno virtual mediante avatares personalizados. Estos … y profesionales para escenarios médicos específicos, reducir … de tecnologías como IoT (Internet de las cosas), AR (realidad …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "befd9777",
+        "title": "Enseñanza basada en tecnologías interactivas digitales aplicadas al entrenamiento de trabajo en alturas",
+        "url": "https://books.google.com/books?hl=en&lr=&id=w7atEAAAQBAJ&oi=fnd&pg=PA43&dq=DISE%C3%91O+Y+MODELADO+DE+UN+ENTORNO+VIRTUAL+INMERSIVO+PARA+LA+EVALUACI%C3%93N+DE+LA+RESPUESTA+FISIOL%C3%93GICA+Y+CONDUCTUAL+ANTE+ESCENARIOS+DE+EMERGENCIA+M%C3%89DICA,+MEDIANTE+TECNOLOG%C3%8DAS+DE+REALIDAD+VIRTUAL+E+IOT.&ots=pOm1D9I78l&sig=GNIuo3y6T35eqpJUEZb4qhfnamk",
+        "abstract": "… tecnología virtual e inmersiva como un recurso que permite mejorar la rapidez, ubicación y creación de escenarios … colectiva, en habilidades para desempeñarse en emergencias, y en …",
+        "authors": [
+          "CM Oropesa",
+          "RM de la Caridad Martínez"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … tecnología virtual e inmersiva como un recurso que permite mejorar la rapidez, ubicación y creación de escenarios … colectiva, en habilidades para desempeñarse en emergencias, y en …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "fc88b48f",
+        "title": "Inmersión",
+        "url": "https://www.researchgate.net/profile/Felipe-Gertrudix-Barrio/publication/274511772_Actas_del_II_Congreso_Internacional_Sociedad_Digital_Vol_1/links/5530c28e0cf20ea0a06f8b53/Actas-del-II-Congreso-Internacional-Sociedad-Digital-Vol-1.pdf",
+        "abstract": "… cómo estamos en un escenario de generación de riqueza, … en el entorno virtual que proporcionan las tecnologías. A partir … debido al uso de la tecnología inmersiva. La subsistencia …",
+        "authors": [
+          "AA García",
+          "MG Barrio",
+          "FG Barrio"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … cómo estamos en un escenario de generación de riqueza, … en el entorno virtual que proporcionan las tecnologías. A partir … debido al uso de la tecnología inmersiva. La subsistencia …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "caea3aac",
+        "title": "Desarrollo de un entorno de realidad virtual para la simulación de la aplicación de sedación en endoscopia guiada por un sistema de soporte de decisión",
+        "url": "",
+        "abstract": "",
+        "authors": [
+          "CA Castaño Arbelaez"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: ",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "b0fb8d99",
+        "title": "Estudio de la percepción de señales de evacuación en la simulación de una situación de emergencia utilizando realidad virtual inmersiva",
+        "url": "",
+        "abstract": "",
+        "authors": [
+          "X Jiang"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: ",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "df7043af",
+        "title": "Resumen de tesis. Inteligencia Artificial y Derecho del Consumo: la Directiva 85/374/CEE en materia de responsabilidad por los daños causados por productos …",
+        "url": "https://gredos.usal.es/handle/10366/153299",
+        "abstract": "… es el Metaverso: un universo inmersivo multisensorial y … Ante ese abrumador escenario principalmente marcado por el … de asistencia por voz, es el sistema de emergencias médicas …",
+        "authors": [
+          "CC Danesi"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … es el Metaverso: un universo inmersivo multisensorial y … Ante ese abrumador escenario principalmente marcado por el … de asistencia por voz, es el sistema de emergencias médicas …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "c8ce5ef6",
+        "title": "… de información, educación y comunicación para la gestión del riesgo de intoxicaciones por productos químicos de uso agrícola en contextos escolares rurales",
+        "url": "https://repository.ces.edu.co/items/da417f84-850b-4345-92e2-5dc80563ff93",
+        "abstract": "",
+        "authors": [
+          "E Ruiz Lopera"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: ",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "154f1c6e",
+        "title": "QUANTUM MARKET UNA NUEVA INFRAESTRUTURA DE MERCADO FINANCIERO",
+        "url": "https://www.researchgate.net/profile/Ignacio-Ozcariz/publication/393793982_TESIS_DOCTORAL_QUANTUM_MARKET_UNA_NUEVA_INFRAESTRUTURA_DE_MERCADO_FINANCIERO_D_IGNACIO_MARIA_OZCARIZ_ARRAIZA_PROGRAMA_DE_DOCTORADO_EN_INGENIERIAS_INDUSTRIALES/links/687a83a5ba8eac4f17277ebc/TESIS-DOCTORAL-QUANTUM-MARKET-UNA-NUEVA-INFRAESTRUTURA-DE-MERCADO-FINANCIERO-D-IGNACIO-MARIA-OZCARIZ-ARRAIZA-PROGRAMA-DE-DOCTORADO-EN-INGENIERIAS-INDUSTRIALES.pdf",
+        "abstract": "El campo de las redes neuronales ha experimentado un crecimiento exponencial en las últimas décadas, transformando fundamentalmente nuestra comprensión de la inteligencia …",
+        "authors": [
+          "DIMO ARRAIZA"
+        ],
+        "year": null,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: El campo de las redes neuronales ha experimentado un crecimiento exponencial en las últimas décadas, transformando fundamentalmente nuestra comprensión de la inteligencia …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "5eb1333e",
+        "title": "Resumen de ponencias. III Congreso de Estudiantes de Doctorado de Iberus Connect (CEDIC)",
+        "url": "https://zaguan.unizar.es/record/164141",
+        "abstract": "… del espacio y el cuerpo en entornos virtuales. En la fase de … cine inmersivo, orientado al desarrollo del objeto de estudio. … de monitorización mediante wearables y sensores IoT, …",
+        "authors": [
+          "N Oto-Millera",
+          "Ó Martínez-Parés",
+          "S Valero-Tapia"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "google_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: … del espacio y el cuerpo en entornos virtuales. En la fase de … cine inmersivo, orientado al desarrollo del objeto de estudio. … de monitorización mediante wearables y sensores IoT, …",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "d7e41e8b",
+        "title": "Assessing the impact of cinematic virtual reality simulations on young drivers: behavior and physiological responses",
+        "url": "https://www.semanticscholar.org/paper/Assessing-the-impact-of-cinematic-virtual-reality-Giglio-Evangelista/e9a8d673cf473e2f092b404e3a6bfd75e3fb6c12",
+        "abstract": "",
+        "authors": [
+          "Vito De Giglio",
+          "Alessandro Evangelista",
+          "V. Manghisi"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: ",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "8230ddfe",
+        "title": "Enhancing ADHD Diagnostic Assessments with Virtual Reality integrated with Biofeedback and Artificial Intelligence",
+        "url": "https://www.semanticscholar.org/paper/Enhancing-ADHD-Diagnostic-Assessments-with-Virtual-Garg-Reza/513605f15520a19a6b0fe3e1231247c26e56386d",
+        "abstract": "This paper explores the integration of biofeedback mechanisms with Virtual Reality (VR) and then applies Artificial Intelligence (AI) to generate reports to enhance ADHD diagnostic assessments to create a standardized yet personalized diagnostic framework.\nExpand",
+        "authors": [
+          "Anmol Garg",
+          "S. Reza",
+          "Dara E. Babinski"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: This paper explores the integration of biofeedback mechanisms with Virtual Reality (VR) and then applies Artificial Intelligence (AI) to generate reports to enhance ADHD diagnostic assessments to create a standardized yet personalized diagnostic framework.\nExpand",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "53af6959",
+        "title": "Enhancing Human-Robot Interaction Research by Using a Virtual Reality Lab Approach",
+        "url": "https://www.semanticscholar.org/paper/Enhancing-Human-Robot-Interaction-Research-by-Using-Arntz-Helgert/ee7e9d54cdea2b3e9a62a72f3e27655f9fd9beea",
+        "abstract": "A VR lab as a research tool that provides a virtual model of the robot Pepper along with interfaces for easy navigation and adaptive robot behavior is presented and the presented Wizard of Oz dashboard allows to flexibly react to the scenery by allowing the manipulation of several robot parameters during runtime.\nExpand",
+        "authors": [
+          "Alexander Arntz",
+          "André Helgert",
+          "Carolin Strassmann",
+          "S. Eimler"
+        ],
+        "year": 2024,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: A VR lab as a research tool that provides a virtual model of the robot Pepper along with interfaces for easy navigation and adaptive robot behavior is presented and the presented Wizard of Oz dashboard allows to flexibly react to the scenery by allowing the manipulation of several robot parameters during runtime.\nExpand",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "9f58e05e",
+        "title": "Application of virtual reality to assess thermal, visual perception, and users' adaptive behaviors for sedentary activities",
+        "url": "https://www.semanticscholar.org/paper/Application-of-virtual-reality-to-assess-thermal%2C-Arowoiya-Moehler/1ad742990fb750109cf12caac629dd5a110350ff",
+        "abstract": "The results revealed significant differences in the same modal effects, however, no significant differences in cross-modal effects were observed regarding the influence of visual stimuli on thermal sensations, preferences, and comfort.\nExpand",
+        "authors": [
+          "V. Arowoiya",
+          "R. Moehler",
+          "Yihai Fang"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: The results revealed significant differences in the same modal effects, however, no significant differences in cross-modal effects were observed regarding the influence of visual stimuli on thermal sensations, preferences, and comfort.\nExpand",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "2b69be5a",
+        "title": "Assessing Perceived Safety of Non Motorized Travel with Virtual Reality",
+        "url": "https://www.semanticscholar.org/paper/Assessing-Perceived-Safety-of-Non-Motorized-Travel-Balali-Fathi/26d4cd55d173424bb48e5e0136f5f31786316789",
+        "abstract": "",
+        "authors": [
+          "Vahid Balali",
+          "Sahand Fathi"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: ",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "89ca52b2",
+        "title": "Promoting Self-Efficacy of Individuals With Autism in Practicing Social Skills in the Workplace Using Virtual Reality and Physiological Sensors: Mixed Methods Study",
+        "url": "https://www.semanticscholar.org/paper/Promoting-Self-Efficacy-of-Individuals-With-Autism-Kim-Jang/0c033c6cd76985698a9f4396d31d7bfb5c11ec96",
+        "abstract": "WorkplaceVR’s effectiveness in enhancing social skills and self-efficacy among individuals with autism is revealed and the potential of VR simulations enriched with physiological and behavioral sensing as a valuable tool for augmenting self-efficacy in workplace social interactions for individuals with autism is highlighted.\nExpand",
+        "authors": [
+          "Sung-In Kim",
+          "So-youn Jang",
+          "Jennifer G. Kim"
+        ],
+        "year": 2023,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: WorkplaceVR’s effectiveness in enhancing social skills and self-efficacy among individuals with autism is revealed and the potential of VR simulations enriched with physiological and behavioral sensing as a valuable tool for augmenting self-efficacy in workplace social interactions for individuals with autism is highlighted.\nExpand",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "0a5e1193",
+        "title": "8.1: Invited Paper: Visual Evoked Potentials Study in Binocular Disparity and Stereoscopic Visual Fatigue with Virtual Reality Environment",
+        "url": "https://www.semanticscholar.org/paper/8.1%3A-Invited-Paper%3A-Visual-Evoked-Potentials-Study-Liu/bd8964c3020ef5461752cf771a024f553f76e697",
+        "abstract": "Visual evoked potentials (VEPs), which are typically extracted from the scalp-recorded EEG, are linked in time with a specific visual sensory and perception event with millisecond precision, thus becoming one of the most informative and dynamic methods for investigating the relationship between neural activity in the brain and visual perception.\nExpand",
+        "authors": [
+          "Yue Liu"
+        ],
+        "year": 2022,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: Visual evoked potentials (VEPs), which are typically extracted from the scalp-recorded EEG, are linked in time with a specific visual sensory and perception event with millisecond precision, thus becoming one of the most informative and dynamic methods for investigating the relationship between neural activity in the brain and visual perception.\nExpand",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "50e4b47c",
+        "title": "An Immersive Virtual Reality Game for Predicting Risk Taking through the Use of Implicit Measures",
+        "url": "https://www.semanticscholar.org/paper/An-Immersive-Virtual-Reality-Game-for-Predicting-of-de-Juan-Ripoll-Llanes-Jurado/8ff9683cc6218eaeba2e9a892d86149f52eb0049",
+        "abstract": "The results support the use of AEMIN as an ecological assessment tool to measure RT, since it brings to light behaviors that allow to classify the subjects into high/low risk-related psychological constructs.\nExpand",
+        "authors": [
+          "Carla de-Juan-Ripoll",
+          "Jose Llanes-Jurado",
+          "I. A. C. Giglioli",
+          "J. Marín-Morales",
+          "M. Alcañiz"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: The results support the use of AEMIN as an ecological assessment tool to measure RT, since it brings to light behaviors that allow to classify the subjects into high/low risk-related psychological constructs.\nExpand",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "0488dd97",
+        "title": "Cross-Sectional Study Using Virtual Reality to Measure Cognition",
+        "url": "https://www.semanticscholar.org/paper/Cross-Sectional-Study-Using-Virtual-Reality-to-Jung-Dingwell/bf2460d320cc3066beb60fa91d8efe39020451a9",
+        "abstract": "Walking can optimize the motor-cognitive dual-task performance, compared to standing, and the findings suggest that it is feasible to use VR to assess the effects of dual- task conditions.\nExpand",
+        "authors": [
+          "Yeonhak Jung",
+          "J. Dingwell",
+          "B. Baker",
+          "Preeti Chopra",
+          "D. Castelli"
+        ],
+        "year": 2021,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: Walking can optimize the motor-cognitive dual-task performance, compared to standing, and the findings suggest that it is feasible to use VR to assess the effects of dual- task conditions.\nExpand",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      },
+      {
+        "id": "ba51cdb8",
+        "title": "Perception of an AI Teammate in an Embodied Control Task Affects Team Performance, Reflected in Human Teammates' Behaviors and Physiological Responses",
+        "url": "https://www.semanticscholar.org/paper/Perception-of-an-AI-Teammate-in-an-Embodied-Control-Qin-Lee/eb669b7b4c3548f276d8983cdaf38beb68baf126",
+        "abstract": "Findings challenge prevailing assumptions about the benefits of AI in team settings and highlight the critical need for human-centered AI design to mitigate adverse physiological and behavioral impacts, ensuring more effective human-AI collaboration.\nExpand",
+        "authors": [
+          "Yinuo Qin",
+          "Richard Lee",
+          "Paul Sajda"
+        ],
+        "year": 2025,
+        "doi": null,
+        "source": "semantic_scholar",
+        "content": "PDF Download Failed. Analysis based on Abstract: Findings challenge prevailing assumptions about the benefits of AI in team settings and highlight the critical need for human-centered AI design to mitigate adverse physiological and behavioral impacts, ensuring more effective human-AI collaboration.\nExpand",
+        "structure_data": null,
+        "pdf_path": null,
+        "status": "approved",
+        "screening": null,
+        "quality": null,
+        "relevance_score": 0.5,
+        "relevance_reason": "Automatic approval due to error: 3 validation errors for ScreeningResult\nrelevant\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nscore\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing\nreason\n  Field required [type=missing, input_value={}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.12/v/missing",
+        "content_source": "abstract_only",
+        "error_msg": "Could not retrieve PDF from direct URL or Sci-Hub"
+      }
+    ],
+    "prisma": {
+      "identification": {
+        "name": "Identification",
+        "count": 26,
+        "papers": [
+          "6b6a9e9b",
+          "0df9af76",
+          "b88636be",
+          "c8a3d70b",
+          "8314a504",
+          "5d13099d",
+          "08559f1e",
+          "44a3e1b6",
+          "befd9777",
+          "fc88b48f",
+          "caea3aac",
+          "b0fb8d99",
+          "df7043af",
+          "c8ce5ef6",
+          "154f1c6e",
+          "5eb1333e",
+          "d7e41e8b",
+          "8230ddfe",
+          "53af6959",
+          "9f58e05e",
+          "2b69be5a",
+          "89ca52b2",
+          "0a5e1193",
+          "50e4b47c",
+          "0488dd97",
+          "ba51cdb8"
+        ]
+      },
+      "duplicates_removed": {
+        "name": "Duplicates Removed",
+        "count": 0,
+        "papers": []
+      },
+      "screening": {
+        "name": "Screening",
+        "count": 0,
+        "papers": []
+      },
+      "excluded_screening": {
+        "name": "Excluded (Screening)",
+        "count": 0,
+        "papers": []
+      },
+      "eligibility": {
+        "name": "Eligibility",
+        "count": 0,
+        "papers": []
+      },
+      "excluded_eligibility": {
+        "name": "Excluded (Eligibility)",
+        "count": 0,
+        "papers": []
+      },
+      "included": {
+        "name": "Included",
+        "count": 0,
+        "papers": []
+      }
+    },
+    "step": "graph_completed",
+    "logs": [
+      "Sesión iniciada.",
+      "Protocolo de investigación creado.",
+      "Iniciando flujo de trabajo con LangGraph (v3)...",
+      "Ejecutando agentes: Screener -> Parser -> Graphiti -> Writer...",
+      "Error crítico durante la generación: ",
+      "Iniciando flujo de trabajo con LangGraph (v3)...",
+      "Ejecutando agentes: Screener -> Parser -> Graphiti -> Writer...",
+      "Error crítico durante la generación: ",
+      "Iniciando flujo de trabajo con LangGraph (v3)...",
+      "Ejecutando agentes: Screener -> Parser -> Graphiti -> Writer...",
+      "Error crítico durante la generación: ",
+      "Iniciando flujo de trabajo con LangGraph (v3)...",
+      "Ejecutando agentes: Screener -> Parser -> Graphiti -> Writer...",
+      "Procesamiento completado y reporte generado."
+    ],
+    "progress": 100,
+    "result_synthesis": "",
+    "documents": [
+      {
+        "id": "draft_md_graph_slr_cd472be6",
+        "type": "markdown",
+        "title": "Draft Report - Design and Modeling of Immersive Virtual Environments for Medical Emergency Response Evaluation: A Systematic Literature Review",
+        "path": "outputs\\graph_slr_cd472be6\\draft_report.md",
+        "created_at": "2026-01-18T20:37:25.362676",
+        "metadata": {}
+      },
+      {
+        "id": "pdf_graph_slr_cd472be6",
+        "type": "pdf",
+        "title": "Final Report - Design and Modeling of Immersive Virtual Environments for Medical Emergency Response Evaluation: A Systematic Literature Review",
+        "path": "C:\\Users\\gamur\\OneDrive - UNIVERSIDAD DE LAS FUERZAS ARMADAS ESPE\\SciMind\\SciMind\\outputs\\graph_slr_cd472be6\\final_report.pdf",
+        "created_at": "2026-01-18T20:37:25.363358",
+        "metadata": {}
+      }
+    ],
+    "artifacts": []
   }
 }

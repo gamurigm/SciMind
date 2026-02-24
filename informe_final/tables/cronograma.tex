@@ -1,0 +1,23 @@
+% =============================================================================
+% CRONOGRAMA DE ACTIVIDADES - FORMATO ESTRUCTURADO
+% =============================================================================
+
+\section{Cronograma de Actividades}
+
+\begin{table*}[htbp]
+\centering
+\caption{Cronograma de Desarrollo e Implementación del Proyecto SciMind (15 Sprints)}
+\label{tab:cronograma_scimind}
+\small
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{|c|p{10cm}|c|}
+\hline
+\textbf{Sprint} & \textbf{Objetivo Principal / Actividades Clave} & \textbf{Duración (Est.)} \\ \hline
+1-3 & \textbf{Cimientos y Arquitectura Backend}: Configuración del entorno, diseño de base de datos PostgreSQL, implementación de servicios core (Autenticación, Gestión de Usuarios). & 3 Semanas \\ \hline
+4-6 & \textbf{Agentes de IA y Orquestación}: Desarrollo de los primeros agentes (Search Agent, Parser Agent), integración con NVIDIA NIM y Llama 3.1. & 3 Semanas \\ \hline
+7-9 & \textbf{Motor de Búsqueda y RAG}: Implementación del pipeline RAG con pgvector, integración de APIs académicas (Semantic Scholar, arXiv). & 3 Semanas \\ \hline
+10-12 & \textbf{Grafo de Conocimiento y Frontend}: Diseño e implementación del esquema en Neo4j, desarrollo de la interfaz de usuario en Next.js, visualización de grafos. & 3 Semanas \\ \hline
+13-15 & \textbf{Generación de Reportes y Optimización}: Desarrollo del Writer Agent, compilación LaTeX automática, pruebas de integración y optimización de rendimiento. & 3 Semanas \\ \hline
+\multicolumn{2}{|r|}{\textbf{TIEMPO TOTAL DE DESARROLLO}} & \textbf{15 Semanas} \\ \hline
+\end{tabular}
+\end{table*}

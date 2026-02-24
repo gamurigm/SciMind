@@ -1,0 +1,82 @@
+@startuml
+skinparam backgroundColor white
+skinparam handwritten false
+skinparam shadowing false
+skinparam roundcorner 5
+skinparam sequence {
+    ArrowColor #263238
+    ArrowThickness 1.5
+    LifeLineBorderColor #455A64
+    LifeLineBackgroundColor #ECEFF1
+    ParticipantBorderColor #0277BD
+    ParticipantBackgroundColor #E1F5FE
+    ActorBorderColor #EF6C00
+    ActorBackgroundColor #FFF3E0
+}
+skinparam note {
+    BackgroundColor #FFF9C4
+    BorderColor #FBC02d
+}
+
+actor "User\n(Investigador)" as User
+participant "API Endpoint\n/rag/query" as API
+participant "RAGService\n(Logic)" as Service
+participant "VectorRepository\n(Postgres pgvector)" as VectorDB
+participant "GraphRepository\n(Neo4j)" as GraphDB
+participant "NVIDIA NIM\n(LLM Service)" as LLM
+
+box "SciMind Backend" #FAFAFA
+    participant API
+    participant Service
+    participant VectorDB
+    participant GraphDB
+end box
+
+box "External AI" #F1F8E9
+    participant LLM
+end box
+
+User -> API: POST /query\n{ "text": "transformers in healthcare",\n  "session_id": "sess_123" }
+activate API
+
+API -> Service: retrieve("transformers in...", mode="hybrid")
+activate Service
+
+par Hybrid Retrieval
+    group Vector Path
+        Service -> Service: generate_embedding(text)
+        Service -> VectorDB: search_vectors(embedding, top_k=5)
+        activate VectorDB
+        VectorDB --> Service: List[DocumentChunk]\n(5 chunks, score > 0.7)
+        deactivate VectorDB
+    end
+
+else Graph Path
+    group Neo4j Path
+        Service -> LLM: generate_cypher_query(text)
+        activate LLM
+        note right: Model: llama-3.1-405b\nPrompt: Text-to-Cypher
+        LLM --> Service: "MATCH (p:Paper)-[:DISCUSSES]->(c:Concept)..."
+        deactivate LLM
+        
+        Service -> GraphDB: execute_cypher(query)
+        activate GraphDB
+        GraphDB --> Service: List[GraphResult]\n(Entities + Relations)
+        deactivate GraphDB
+    end
+end
+
+Service -> Service: rerank_results(vectors + graph)\n(Weighted Score: 0.7*V + 0.3*G)
+
+Service -> LLM: synthesize_answer(context, question)
+activate LLM
+note right: Context Window filled with\nTop-Ranked Chunks & Triples
+LLM --> Service: "Transformers have revolutionized..."\n(Citations included)
+deactivate LLM
+
+Service --> API: RAGResponse\n{ answer: str, sources: List[Source] }
+deactivate Service
+
+API --> User: 200 OK (JSON)
+deactivate API
+@enduml

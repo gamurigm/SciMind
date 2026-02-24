@@ -1,0 +1,146 @@
+Help on class OpenAIModel in module pydantic_ai.models.openai:
+
+class OpenAIModel(OpenAIChatModel)
+ |  OpenAIModel(*args, **kwargs)
+ |
+ |  Deprecated alias for `OpenAIChatModel`.
+ |
+ |  Method resolution order:
+ |      OpenAIModel
+ |      OpenAIChatModel
+ |      pydantic_ai.models.Model
+ |      abc.ABC
+ |      builtins.object
+ |
+ |  Methods defined here:
+ |
+ |  __eq__(self, other)
+ |      Return self==value.
+ |
+ |  __init_subclass__(...) from OpenAIModel
+ |      This method is called when a class is subclassed.
+ |
+ |      The default implementation does nothing. It may be
+ |      overridden to extend subclasses.
+ |
+ |  __repr__(self)
+ |      Return repr(self).
+ |
+ |  ----------------------------------------------------------------------
+ |  Static methods defined here:
+ |
+ |  __new__(*args, **kwargs) from object
+ |      Create and return a new object.  See help(type) for accurate signature.
+ |
+ |  ----------------------------------------------------------------------
+ |  Data and other attributes defined here:
+ |
+ |  __abstractmethods__ = frozenset()
+ |
+ |  __annotations__ = {}
+ |
+ |  __dataclass_fields__ = {'_model_name': Field(name='_model_name',type='...
+ |
+ |  __dataclass_params__ = _DataclassParams(init=False,repr=True,eq=True,o...
+ |
+ |  __deprecated__ = "`OpenAIModel` was renamed to `OpenAIChatModel` t...t...
+ |
+ |  __hash__ = None
+ |
+ |  __match_args__ = ('client', '_model_name', '_provider')
+ |
+ |  ----------------------------------------------------------------------
+ |  Methods inherited from OpenAIChatModel:
+ |
+ |  __init__(self, model_name: 'OpenAIModelName', *, provider: "OpenAIChatCompatibleProvider | Literal['openai', 'openai-chat', 'gateway'] | Provider[AsyncOpenAI]" = 'openai', profile: 'ModelProfileSpec | None' = None, system_prompt_role: 'OpenAISystemPromptRole | None' = None, settings: 'ModelSettings | None' = None)
+ |      Initialize an OpenAI model.
+ |
+ |      Args:
+ |          model_name: The name of the OpenAI model to use. List of model names available
+ |              [here](https://github.com/openai/openai-python/blob/v1.54.3/src/openai/types/chat_model.py#L7)
+ |              (Unfortunately, despite being ask to do so, OpenAI do not provide `.inv` files for their API).
+ |          provider: The provider to use. Defaults to `'openai'`.
+ |          profile: The model profile to use. Defaults to a profile picked by the provider based on the model name.
+ |          system_prompt_role: The role to use for the system prompt message. If not provided, defaults to `'system'`.
+ |              In the future, this may be inferred from the model name.
+ |          settings: Default model settings for this model instance.
+ |
+ |  prepare_request(self, model_settings: 'ModelSettings | None', model_request_parameters: 'ModelRequestParameters') -> 'tuple[ModelSettings | None, ModelRequestParameters]'
+ |      Prepare request inputs before they are passed to the provider.
+ |
+ |      This merges the given `model_settings` with the model's own `settings` attribute and ensures
+ |      `customize_request_parameters` is applied to the resolved
+ |      [`ModelRequestParameters`][pydantic_ai.models.ModelRequestParameters]. Subclasses can override this method if
+ |      they need to customize the preparation flow further, but most implementations should simply call
+ |      `self.prepare_request(...)` at the start of their `request` (and related) methods.
+ |
+ |  profile = <functools.cached_property object>
+ |      The model profile.
+ |
+ |      WebSearchTool is only supported if openai_chat_supports_web_search is True.
+ |
+ |  async request(self, messages: 'list[ModelMessage]', model_settings: 'ModelSettings | None', model_request_parameters: 'ModelRequestParameters') -> 'ModelResponse'
+ |      Make a request to the model.
+ |
+ |      This is ultimately called by `pydantic_ai._agent_graph.ModelRequestNode._make_request(...)`.
+ |
+ |  request_stream(self, messages: 'list[ModelMessage]', model_settings: 'ModelSettings | None', model_request_parameters: 'ModelRequestParameters', run_context: 'RunContext[Any] | None' = None) -> 'AsyncIterator[StreamedResponse]'
+ |      Make a request to the model and return a streaming response.
+ |
+ |  ----------------------------------------------------------------------
+ |  Class methods inherited from OpenAIChatModel:
+ |
+ |  supported_builtin_tools() -> 'frozenset[type[AbstractBuiltinTool]]'
+ |      Return the set of builtin tool types this model can handle.
+ |
+ |  ----------------------------------------------------------------------
+ |  Readonly properties inherited from OpenAIChatModel:
+ |
+ |  base_url
+ |      The base URL for the provider API, if available.
+ |
+ |  model_name
+ |      The model name.
+ |
+ |  system
+ |      The model provider.
+ |
+ |  system_prompt_role
+ |
+ |  ----------------------------------------------------------------------
+ |  Methods inherited from pydantic_ai.models.Model:
+ |
+ |  async count_tokens(self, messages: 'list[ModelMessage]', model_settings: 'ModelSettings | None', model_request_parameters: 'ModelRequestParameters') -> 'RequestUsage'
+ |      Make a request to the model for counting tokens.
+ |
+ |  customize_request_parameters(self, model_request_parameters: 'ModelRequestParameters') -> 'ModelRequestParameters'
+ |      Customize the request parameters for the model.
+ |
+ |      This method can be overridden by subclasses to modify the request parameters before sending them to the model.
+ |      In particular, this method can be used to make modifications to the generated tool JSON schemas if necessary
+ |      for vendor/model-specific reasons.
+ |
+ |  ----------------------------------------------------------------------
+ |  Readonly properties inherited from pydantic_ai.models.Model:
+ |
+ |  label
+ |      Human-friendly display label for the model.
+ |
+ |      Handles common patterns:
+ |      - gpt-5 -> GPT 5
+ |      - claude-sonnet-4-5 -> Claude Sonnet 4.5
+ |      - gemini-2.5-pro -> Gemini 2.5 Pro
+ |      - meta-llama/llama-3-70b -> Llama 3 70b (OpenRouter style)
+ |
+ |  settings
+ |      Get the model settings.
+ |
+ |  ----------------------------------------------------------------------
+ |  Data descriptors inherited from pydantic_ai.models.Model:
+ |
+ |  __dict__
+ |      dictionary for instance variables
+ |
+ |  __weakref__
+ |      list of weak references to the object
+

@@ -1,0 +1,79 @@
+@startuml
+!theme toy
+skinparam componentStyle uml2
+skinparam backgroundColor white
+skinparam linetype ortho
+
+package "Frontend Layer (Client)" {
+    component "Next.js UI" as UI #E3F2FD {
+        [Pages]
+        [Components]
+        [Hooks]
+    }
+}
+
+package "Backend Layer (Docker Container)" {
+    component "FastAPI Server" as Server #FFF3E0 {
+        port "8000" as P8000
+        
+        package "API Routers" {
+            [GraphRouter]
+            [SearchRouter]
+            [RAGRouter]
+        }
+        
+        package "Service Layer" {
+            component "GraphService" as GS #B3E5FC
+            component "WriterService" as WS #FFCCBC
+            component "RAGService" as RS #C8E6C9
+        }
+        
+        package "Data Access" {
+            interface "IGraphRepository" as IG
+            interface "IVectorRepository" as IV
+        }
+    }
+}
+
+package "Infrastructure Data Layer" {
+    database "Neo4j Dictionary" as Neo4j #E1F5FE {
+        port "7687" as Bolt
+        component "Graph Native Store"
+    }
+    
+    database "PostgreSQL" as Postgres #F3E5F5 {
+        port "5432" as PGPort
+        component "pgvector extension"
+        component "Tables: sessions, users"
+    }
+}
+
+cloud "NVIDIA AI Cloud" as Nvidia #F9FBE7 {
+  [NIM Inference Microservices]
+  note right
+    Models:
+    - meta/llama-3.1-405b-instruct
+    - nvidia/embed-v2
+    - nvidia/parse
+  end note
+}
+
+' Connections
+UI ..> P8000 : JSON/REST
+P8000 --> GraphRouter
+P8000 --> SearchRouter
+
+GraphRouter --> GS
+RAGRouter --> RS
+
+GS --> IG
+RS --> IG
+RS --> IV
+
+IG ..> Bolt : Bolt/TCP
+IV ..> PGPort : AsyncPG/TCP
+
+GS --> Nvidia : HTTPS (Inference)
+WS --> Nvidia
+
+@enduml

@@ -48,6 +48,8 @@ def main():
     print("   [1/3] Checking Databases status...")
     db_skip = is_port_open(7687) or is_port_open(54320)
     
+
+    
     if db_skip:
         print("   [!] Databases detected. Skipping launch.")
     else:

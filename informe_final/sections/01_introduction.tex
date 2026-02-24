@@ -1,0 +1,48 @@
+% =============================================================================
+% INTRODUCCIÓN
+% =============================================================================
+
+\section{Introducción}
+
+\subsection{Contexto y Problemática}
+
+Las Revisiones Sistemáticas de Literatura (RSL) constituyen una metodología fundamental en la investigación científica, permitiendo a los investigadores sintetizar de manera rigurosa y reproducible el conocimiento existente sobre un tema específico~\cite{kitchenham2009systematic}. Este enfoque metodológico es ampliamente utilizado en diversas disciplinas, desde la medicina hasta la ingeniería de software, para identificar brechas de conocimiento, evaluar evidencia y fundamentar decisiones basadas en datos.
+
+Sin embargo, el proceso tradicional de conducir una RSL presenta desafíos significativos. Los investigadores deben invertir un tiempo considerable en la formulación de protocolos de búsqueda, la recuperación de estudios de múltiples bases de datos académicas, el filtrado de artículos relevantes basado en criterios de inclusión y exclusión, la extracción de datos, y finalmente la síntesis de hallazgos~\cite{brereton2007lessons}. Se estima que una RSL típica puede requerir entre 6 meses y 2 años de trabajo, dependiendo de la amplitud del tema y el volumen de literatura disponible.
+
+\subsection{Estado del Arte}
+
+En los últimos años, han surgido diversas herramientas para asistir en el proceso de RSL. Plataformas como Covidence, Rayyan y ASReview ofrecen funcionalidades para la gestión de referencias y el screening asistido por machine learning~\cite{van2021open}. No obstante, estas soluciones presentan limitaciones:
+
+\begin{itemize}
+    \item Requieren intervención manual significativa en cada etapa del proceso.
+    \item No integran capacidades avanzadas de procesamiento de lenguaje natural.
+    \item Carecen de sistemas de síntesis automática de información.
+    \item No generan reportes estructurados de forma automatizada.
+\end{itemize}
+
+El advenimiento de los Modelos de Lenguaje de Gran Escala (LLMs) como GPT-4, Claude y Mistral ha abierto nuevas posibilidades para la automatización de tareas cognitivas complejas~\cite{brown2020language}. Estos modelos demuestran capacidades notables en comprensión y generación de texto, razonamiento, y extracción de información, habilidades directamente aplicables al proceso de RSL.
+
+\subsection{Propuesta: SciMind}
+
+Este trabajo presenta \textbf{SciMind}, un sistema de software diseñado para automatizar el proceso completo de Revisiones Sistemáticas de Literatura utilizando una arquitectura multi-agente basada en Inteligencia Artificial. A diferencia de las herramientas existentes, SciMind:
+
+\begin{enumerate}
+    \item Implementa ocho agentes de IA especializados que colaboran en diferentes fases de la RSL.
+    \item Utiliza Recuperación Aumentada por Generación (RAG) para mejorar la precisión y relevancia de las respuestas.
+    \item Genera automáticamente reportes científicos en formato LaTeX/IEEE.
+    \item Construye grafos de conocimiento para visualizar relaciones entre conceptos y estudios.
+    \item Proporciona una interfaz web moderna e intuitiva para la interacción del usuario.
+\end{enumerate}
+
+\subsection{Objetivos}
+
+El objetivo principal de este trabajo es desarrollar y evaluar un sistema automatizado para la conducción de RSL que reduzca significativamente el tiempo y esfuerzo requerido, manteniendo estándares de calidad metodológica. Los objetivos específicos incluyen:
+
+\begin{itemize}
+    \item Diseñar una arquitectura de software modular y escalable basada en microservicios.
+    \item Implementar agentes de IA especializados para cada fase del proceso de RSL.
+    \item Integrar técnicas de RAG para mejorar la precisión de la recuperación de información.
+    \item Desarrollar capacidades de generación automática de documentos científicos.
+    \item Evaluar la efectividad del sistema mediante casos de uso reales.
+\end{itemize}

@@ -1,0 +1,101 @@
+@startuml
+!theme toy
+skinparam backgroundColor white
+skinparam class {
+    BackgroundColor #FFFDE7
+    ArrowColor #F57F17
+    BorderColor #FBC02D
+    HeaderBackgroundColor #FFF9C4
+}
+
+title "SciMind Domain Model (Detallado)"
+
+namespace Users {
+    class User {
+        +UUID id
+        +String email
+        +String hashed_password
+        +DateTime created_at
+        +create_project()
+    }
+}
+
+namespace Research {
+    class Session {
+        +UUID id
+        +String topic
+        +Protocol protocol
+        +SessionStatus status
+        +start_search()
+        +generate_graph()
+    }
+
+    class Protocol {
+        +List<String> research_questions
+        +List<String> inclusion_criteria
+        +List<String> exclusion_criteria
+        +Int min_year
+        +Int max_year
+    }
+    
+    enum SessionStatus {
+        CREATED
+        SEARCHING
+        SCREENING
+        GRAPH_BUILDING
+        WRITING
+        COMPLETED
+    }
+}
+
+namespace Papers {
+    class Paper {
+        +String id
+        +String title
+        +String abstract
+        +Int year
+        +String doi
+        +String pdf_path
+        +PaperStatus status
+        +Json metadata
+    }
+    
+    class Author {
+        +String name
+        +String affiliation
+    }
+    
+    enum PaperStatus {
+        FOUND
+        DOWNLOADING
+        SCREENING_PENDING
+        APPROVED
+        REJECTED
+        PROCESSED
+    }
+}
+
+namespace Graph {
+    class GraphNode {
+        +String id
+        +String label (e.g., Method, Metric)
+        +Map properties
+    }
+    
+    class Relationship {
+        +String source_id
+        +String target_id
+        +String type (e.g., USES, EVALUATES)
+    }
+}
+
+' Relationships
+Users.User "1" -- "*" Research.Session : owns >
+Research.Session "1" *-- "1" Research.Protocol : defined by >
+Research.Session "1" o-- "*" Papers.Paper : contains >
+
+Papers.Paper "*" -- "*" Papers.Author : written by >
+Papers.Paper "1" *-- "*" Graph.GraphNode : extracted from >
+
+Graph.GraphNode "1" -- "*" Graph.Relationship : source/target
+@enduml

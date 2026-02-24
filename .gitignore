@@ -1,74 +1,38 @@
-.venv/
-venv/
-env/
-ENV/
+# ========================
+# OS Generated Files
+# ========================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ========================
+# IDEs and Editors
+# ========================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.vs/
+.project
+.classpath
+.qodo/
+
+# ========================
+# Python
+# ========================
+# Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
 *$py.class
-
-# Byte-compiled / optimized / DLL files
 *.so
 
 # Distribution / packaging
-build/
-dist/
-*.egg-info/
-pip-wheel-metadata/
-
-# Project directories to ignore
-outputs/
-logs/
-tmp/
-cache/
-downloads/
-
-# Tests / tooling
-.pytest_cache/
-.mypy_cache/
-
-# IDEs and editors
-.vscode/
-.idea/
-*.sublime-project
-*.sublime-workspace
-
-# OS files
-.DS_Store
-Thumbs.db
-
-# Jupyter
-.ipynb_checkpoints/
-
-# Environment / credentials
-.env
-.env.*
-secrets.json
-credentials.json
-*.pem
-*.key
-*.crt
-
-# Databases
-*.db
-*.sqlite
-
-# Generated artifacts (docs, images, reports)
-*.pdf
-*.png
-*.jpg
-*.jpeg
-
-# Logs
-*.log
-
-# Local config
-.local/
-# Python
-__pycache__/
-*.py[cod]
-*$py.class
-*.so
-.Python
 build/
 develop-eggs/
 dist/
@@ -81,61 +45,129 @@ parts/
 sdist/
 var/
 wheels/
+share/python-wheels/
 *.egg-info/
 .installed.cfg
 *.egg
+MANIFEST
 
-# Virtual environments
+# Virtual Environments
 .venv/
 venv/
 ENV/
+env/
+env.bak/
+venv.bak/
 
-# IDE
-.idea/
-.vscode/
-*.swp
-*.swo
+# ========================
+# Testing & Coverage
+# ========================
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+pytestdebug.log
 
-# Environment variables
+# ========================
+# Environment Variables (Secrets)
+# ========================
 .env
-.env.local
-.env.*.local
+.env.*
+!.env.example
 
-# Downloads (papers) - but keep folder structure if empty
-downloads/*
-!downloads/.keep
+# ========================
+# Node.js / Web (If applicable)
+# ========================
+node_modules/
+npm-debug.log
+yarn-error.log
+.next/
+out/
+dist/
 
-# Logs
+# ========================
+# LaTeX (TeX) Build Files
+# ========================
+# Archivos generados temporalmente por LaTeX al compilar
+*.aux
+*.bbl
+*.blg
+*.brf
+*.bcf
+*.cb
+*.cb2
+*.cpt
+*.fls
+*.fmt
+*.fot
+*.idx
+*.ilg
+*.ind
+*.lof
 *.log
+*.lot
+*.out
+*.toc
+*.xml
+*.fdb_latexmk
+*.synctex
+*.synctex(busy)
+*.synctex.gz
+*.synctex.gz(busy)
+*.pdfsync
+*-blx.bib
+*.run.xml
+
+# Descomentar si no quieres versionar los PDF generados
+# *.pdf
+
+# ========================
+# Jupyter Notebooks
+# ========================
+.ipynb_checkpoints/
+
+# ========================
+# Project Specific (Data, Logs, Cache)
+# ========================
+# Ignore cache folders
+cache/
+.cache/
+
+# Ignore outputs and temporary files
+outputs/
+tmp/
+temp/
+
+# Ignore local data containing sensitive or large sets
+data/
+!data/.gitkeep
+
+# Ignore logs
 logs/
 
-# OS
-.DS_Store
-Thumbs.db
+# ========================
+# Graph & Neo4j Data
+# ========================
+graph/
+graphs/
+graph_data/
+neo4j/
+neo4j_data/
+*.db
+*.graphml
+*.gml
 
-# Testing
-.pytest_cache/
-.coverage
-htmlcov/
-
-# Logfire
-.logfire/
-
-# Docker Data
-data/postgres/
-data/neo4j/
-
-# App Outputs (Session specifics)
-outputs/session_*/
-!outputs/.keep
-
-# Generic Cache
-.cache/
-tmp/
-node_modules/
-.next/
-
-
-#dirs
-docs/
-
+# ========================
+# Miscellaneous
+# ========================
+*.bak
+*.rar
+*.zip
+*.tar.gz

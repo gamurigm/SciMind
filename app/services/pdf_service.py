@@ -145,11 +145,15 @@ class PDFService:
 
         if not content: return "download_failed", {"error": "Could not retrieve PDF from direct URL or Sci-Hub"}
 
-        # 5. Store
+        # 5. Store (optional - may fail if DB unavailable)
         filename = "".join(x for x in title if x.isalnum())[:20] + ".pdf"
         file_id = await self.repo.store_pdf(session_id, filename, content, doi, url)
         
-        return "success", {"db_id": file_id, "source": "download", "local_path": filename}
+        if file_id:
+            return "success", {"db_id": file_id, "source": "download", "local_path": filename}
+        else:
+            # DB unavailable, but download succeeded - still return success
+            return "success", {"source": "download_no_cache", "local_path": filename}
 # Global instance
 from app.repositories.document_repository import document_repo
 pdf_service = PDFService(document_repo)

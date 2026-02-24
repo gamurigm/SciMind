@@ -1,0 +1,119 @@
+% =============================================================================
+% RESULTADOS
+% =============================================================================
+
+\section{Resultados}
+
+Esta sección presenta los resultados obtenidos durante el desarrollo y evaluación del sistema SciMind. Tras finalizar el flujo de trabajo, el sistema confirma la indexación exitosa de los hallazgos en el grafo de conocimiento, permitiendo la visualización de la pantalla de confirmación (Fig.~\ref{fig:completada}) que indica el procesamiento completado de todos los artículos.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\columnwidth]{img/image copy 6.png}
+    \caption{Confirmación de éxito al finalizar el procesamiento de artículos e indexación en Neo4j.}
+    \label{fig:completada}
+\end{figure}
+
+\subsection{Sistema Desarrollado}
+
+Se desarrolló exitosamente un sistema funcional que automatiza el proceso de Revisiones Sistemáticas de Literatura. Las principales capacidades implementadas incluyen:
+
+\begin{enumerate}
+    \item \textbf{Generación automática de protocolos}: El sistema genera protocolos de RSL incluyendo preguntas de investigación mejoradas, criterios PICO, y estrategias de búsqueda.
+    
+    \item \textbf{Búsqueda multi-fuente}: Integración con tres bases de datos académicas principales:
+    \begin{itemize}
+        \item Semantic Scholar
+        \item arXiv
+        \item PubMed
+    \end{itemize}
+    
+    \item \textbf{Screening automatizado}: El agente Screener aplica criterios de inclusión/exclusión utilizando herramientas de evaluación cualitativa estandarizadas como CASP~\cite{casp2018} y JBI~\cite{jbi2020}.
+    
+    \item \textbf{Grafos de conocimiento}: Construcción automática de grafos que representan relaciones entre conceptos, autores y hallazgos.
+    
+    \item \textbf{Generación de reportes}: Producción de documentos científicos en formato IEEE LaTeX con bibliografía BibTeX.
+    
+    \item \textbf{Visualizaciones}: Generación automática de diagramas PRISMA conforme al estándar Moher et al.~\cite{moher2009preferred}, nubes de palabras y gráficos de tendencias temporales.
+\end{enumerate}
+
+\subsection{Métricas de Desarrollo}
+
+El desarrollo del sistema se completó en 15 sprints, abarcando las siguientes métricas:
+
+\begin{table}[H]
+\centering
+\caption{Métricas del proyecto SciMind}
+\label{tab:metricas}
+\begin{tabular}{|l|c|}
+\hline
+\textbf{Métrica} & \textbf{Valor} \\
+\hline
+Sprints completados & 15 \\
+Agentes de IA & 8 \\
+Servicios backend & 16+ \\
+Endpoints API & 25+ \\
+Componentes UI & 19+ \\
+Bases de datos integradas & 3 \\
+\hline
+\end{tabular}
+\end{table}
+
+\subsection{Arquitectura Implementada}
+
+La arquitectura final implementa los siguientes patrones de diseño:
+
+\begin{itemize}
+    \item \textbf{Repository Pattern}: Abstracción del acceso a datos en PostgreSQL y Neo4j.
+    \item \textbf{Service Layer}: Encapsulación de lógica de negocio.
+    \item \textbf{Factory Pattern}: Creación flexible de clientes de modelos de IA.
+    \item \textbf{Dependency Injection}: Desacoplamiento de componentes mediante interfaces abstractas.
+    \item \textbf{Router Modularization}: Separación de endpoints en módulos funcionales.
+\end{itemize}
+
+\subsection{Interfaz de Usuario}
+
+Se desarrolló una interfaz web moderna con las siguientes características:
+
+\begin{itemize}
+    \item Diseño responsivo con efectos glassmorphism.
+    \item Dashboard interactivo para gestión de sesiones de RSL.
+    \item Editor en vivo de Markdown con preview en tiempo real.
+    \item Visualizador de PDF integrado.
+    \item Explorador de grafos de conocimiento.
+    \item Sistema de notificaciones toast.
+    \item Centro de documentación con guías de usuario.
+\end{itemize}
+
+La interfaz implementa un flujo intuitivo que comienza con el panel de control principal (Fig.~\ref{fig:dashboard}) donde los usuarios inician nuevos proyectos de revisión sistemática. El sistema proporciona visualización de artículos recuperados de múltiples fuentes académicas como Semantic Scholar y arXiv (Fig.~\ref{fig:articulos}), facilitando el análisis de resultados. Finalmente, un editor integrado permite redactar y previsualizar reportes en LaTeX compilado en tiempo real (Fig.~\ref{fig:editor}), integrando el flujo completo de generación de documentos científicos con diagramas automáticos.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\columnwidth]{img/scimind_dashboard.png}
+    \caption{Panel principal de SciMind (Dashboard) donde se inicia el proceso de definición del protocolo de investigación.}
+    \label{fig:dashboard}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\columnwidth]{img/image copy 5.png}
+    \caption{Visualización de los artículos académicos identificados y recuperados de múltiples fuentes (Semantic Scholar, arXiv).}
+    \label{fig:articulos}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\columnwidth]{img/image copy 7.png}
+    \caption{Editor en vivo de SciMind mostrando el borrador en Markdown a la izquierda y la previsualización del reporte LaTeX compilado a la derecha, incluyendo diagramas automáticos.}
+    \label{fig:editor}
+\end{figure}
+
+\subsection{Rendimiento}
+
+Las optimizaciones de rendimiento implementadas incluyen:
+
+\begin{itemize}
+    \item Procesamiento paralelo de papers mediante \texttt{asyncio.gather}.
+    \item Control de concurrencia con semáforos para APIs externas.
+    \item Caché de embeddings vectoriales.
+    \item Observabilidad completa con Logfire.
+\end{itemize}

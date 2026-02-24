@@ -1,0 +1,82 @@
+% =============================================================================
+% DISCUSIÓN Y CONCLUSIONES
+% =============================================================================
+
+\section{Discusión}
+
+\subsection{Análisis de Resultados}
+
+El desarrollo de SciMind demuestra la viabilidad de aplicar sistemas multi-agente basados en IA para automatizar procesos de investigación científica tradicionalmente manuales. La arquitectura implementada (Fig.~\ref{fig:arquitectura}) logra integrar exitosamente múltiples agentes especializados que colaboran para ejecutar las distintas fases de una Revisión Sistemática de Literatura.
+
+La adopción de patrones de diseño empresarial (Repository, Service, Factory) junto con principios SOLID permite que el sistema sea modular, mantenible y extensible. Esta decisión arquitectónica facilita la incorporación de nuevas fuentes de datos, modelos de IA y funcionalidades sin modificar el núcleo del sistema. El resultado es una plataforma robusta que integra interfaces intuitivas (Fig.~\ref{fig:dashboard}, Fig.~\ref{fig:editor}) con lógica de procesamiento compleja.
+
+\subsection{Comparación con Soluciones Existentes}
+
+A diferencia de herramientas como Covidence o Rayyan, SciMind ofrece:
+
+\begin{itemize}
+    \item Automatización end-to-end del proceso de RSL, desde la formulación de preguntas hasta la generación del reporte final.
+    \item Integración nativa de LLMs para comprensión y síntesis de texto científico.
+    \item Generación automática de documentos en formato IEEE LaTeX.
+    \item Grafos de conocimiento para exploración visual de relaciones.
+\end{itemize}
+
+\subsection{Limitaciones}
+
+El sistema presenta las siguientes limitaciones:
+
+\begin{enumerate}
+    \item \textbf{Dependencia de APIs externas}: El sistema requiere acceso a NVIDIA NIM y bases de datos académicas, lo que implica costos y dependencia de servicios de terceros.
+    
+    \item \textbf{Calidad del screening}: Aunque los LLMs mejoran continuamente, la evaluación automática de relevancia puede requerir supervisión humana para RSL de alto rigor.
+    
+    \item \textbf{Idioma}: El sistema está optimizado para literatura en inglés; el soporte para otros idiomas requiere adaptaciones adicionales.
+    
+    \item \textbf{Escalabilidad}: Revisiones con miles de artículos pueden requerir optimizaciones adicionales de rendimiento.
+    
+    \item \textbf{Validación con usuarios}: El sistema aún no ha sido evaluado con un grupo significativo de usuarios reales. Se requieren estudios de usabilidad, pruebas de aceptación y validación con investigadores en entornos académicos diversos para confirmar su efectividad y adopción práctica.
+\end{enumerate}
+
+\subsection{Trabajo Futuro}
+
+Las direcciones futuras del proyecto incluyen:
+
+\begin{itemize}
+    \item Fase II: Diseño metodológico de investigación experimental para validación formal del sistema con usuarios reales.
+    \item Fase III: Inferencia estadística, análisis de datos cuantitativos y cualitativos, discusión de hallazgos y redacción de conclusiones para artículo científico final.
+    \item Integración con bases de datos adicionales como Scopus y Web of Science.
+    \item Integración de modelos de IA locales (Ollama) para reducir dependencia de APIs cloud.
+    \item Soporte multi-idioma para literatura en español y otros idiomas.
+    \item Implementación de métricas de confianza para el screening automatizado.
+    \item Colaboración multi-usuario en tiempo real.
+    \item Integración con gestores de referencias (Zotero, Mendeley).
+    \item Desarrollo de plugins para editores de texto científico.
+\end{itemize}
+
+\section{Conclusiones}
+
+Este trabajo presenta SciMind, un sistema innovador para la automatización de Revisiones Sistemáticas de Literatura mediante Inteligencia Artificial. Las principales contribuciones incluyen:
+
+\begin{enumerate}
+    \item El diseño e implementación de una arquitectura multi-agente con ocho agentes especializados de IA.
+    \item La integración de técnicas de RAG para mejorar la precisión en la recuperación y síntesis de información.
+    \item El desarrollo de un pipeline completo desde la búsqueda hasta la generación de documentos científicos.
+    \item Una interfaz web moderna que democratiza el acceso a herramientas avanzadas de investigación.
+\end{enumerate}
+
+SciMind representa un paso significativo hacia la democratización de las Revisiones Sistemáticas de Literatura, permitiendo que investigadores con recursos limitados puedan conducir revisiones rigurosas en menor tiempo.
+
+\subsection{Limitaciones del Estudio Actual}
+
+Es importante señalar que este proyecto se encuentra en fase de desarrollo avanzado y \textbf{no ha sido validado con usuarios finales en entornos reales de investigación}. Las siguientes actividades de validación están pendientes:
+
+\begin{itemize}
+    \item Pruebas de usabilidad con investigadores y estudiantes de pregrado y posgrado.
+    \item Evaluación comparativa de la calidad de las RSL generadas versus revisiones manuales.
+    \item Estudios de caso con proyectos de investigación reales.
+    \item Medición de métricas de precisión, recall y F1-score en el screening automatizado.
+    \item Encuestas de satisfacción y adopción del sistema.
+\end{itemize}
+
+Estas validaciones son fundamentales para confirmar la efectividad práctica del sistema y se planifican como trabajo inmediato posterior a la finalización del desarrollo técnico (ver Cronograma de Actividades).
+
